@@ -31,7 +31,7 @@ env:
 
 on:
   push:
-    branches: [ main ]
+    branches: [ main, dev ]
 
 
 permissions:
@@ -42,6 +42,7 @@ jobs:
     if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: windows-latest
     env:
+      IS_DEV_PUSH: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
       IS_MAIN_PUSH: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
       HAS_SIGNING_SECRETS: ${{ secrets.SNK_FILE != '' && secrets.PFX_FILE != '' && secrets.PFX_PASSWORD != '' }}
     steps:
@@ -168,9 +169,8 @@ jobs:
             Write-Host "Updated $path"
           }
 
-          # Update the first Version attribute in the first WXS file found
-          $wxsFile = Get-ChildItem -Path . -Recurse -File -Filter *.wxs -ErrorAction SilentlyContinue |
-            Select-Object -First 1
+          # Update the MSI version read by the Burn project
+          $wxsFile = Get-Item -LiteralPath "${{ env.APP_NAME }}.Setup/Product.wxs" -ErrorAction SilentlyContinue
 
           if ($wxsFile) {
             $wxsText = Get-Content -Raw -LiteralPath $wxsFile.FullName
@@ -244,7 +244,6 @@ jobs:
       - name: Pack the MSI with signed EXE
         run: |
           cd ${{ env.APP_NAME }}.Setup
-          Remove-Item -Force -ErrorAction SilentlyContinue "bin/x86/Release/*.msi"
 
           $project = Get-ChildItem -Filter "*.wixproj" | Select-Object -First 1
           if (-not $project) {
@@ -268,14 +267,6 @@ jobs:
             exit $LASTEXITCODE
           }
 
-          $msi = Get-ChildItem "bin/x86/Release" -Filter "*.msi" |
-            Sort-Object LastWriteTime -Descending |
-            Select-Object -First 1
-          if (-not $msi) {
-            throw "The WiX build did not produce an MSI."
-          }
-
-          Rename-Item -LiteralPath $msi.FullName -NewName "${{ env.APP_NAME }}_v${{ steps.increment.outputs.version }}.msi"
           cd $env:GITHUB_WORKSPACE
 
       - name: Pack the release with signed EXE
@@ -293,18 +284,33 @@ jobs:
           $pfxBytes = [System.Convert]::FromBase64String("${{ secrets.PFX_FILE }}")
           [System.IO.File]::WriteAllBytes("${{ env.APP_NAME }}/MyCert.pfx", $pfxBytes)
 
-      - name: Sign MSI with PFX
-        if: env.IS_MAIN_PUSH == 'true' && env.HAS_SIGNING_SECRETS == 'true'
+      - name: Build and sign the installer bundle
+        env:
+          SETUP_SIGNING_PASSWORD: ${{ secrets.PFX_PASSWORD }}
         run: |
-          $msi = Get-ChildItem "${{ env.APP_NAME }}.Setup/bin/x86/Release" -Filter "*.msi" |
-            Sort-Object LastWriteTime -Descending |
-            Select-Object -First 1
-          if (-not $msi) {
-            throw "The WiX build did not produce an MSI."
+          $setup = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Setup"
+          $msi = Join-Path $setup "bin/x86/Release/${{ env.APP_NAME }}.Setup.msi"
+          $bundleProject = Join-Path $setup "Bundle/${{ env.APP_NAME }}.Bundle.wixproj"
+          $bundle = Join-Path $setup "Bundle/bin/x86/Release/${{ env.APP_NAME }}.Setup.exe"
+          $signed = ($env:IS_DEV_PUSH -eq 'true' -or $env:IS_MAIN_PUSH -eq 'true') -and $env:HAS_SIGNING_SECRETS -eq 'true'
+          $env:SETUP_SIGNING_CERTIFICATE = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}/MyCert.pfx"
+          try {
+            if ($signed) {
+              & signtool.exe sign /f $env:SETUP_SIGNING_CERTIFICATE /p $env:SETUP_SIGNING_PASSWORD /tr http://timestamp.digicert.com /td sha256 /fd sha256 $msi
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            }
+            & msbuild $bundleProject /restore /p:Configuration=Release /p:Platform=x86 "/p:SignOutput=$signed"
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+            $release = Join-Path $setup 'bin/x86/Release'
+            $version = '${{ steps.increment.outputs.version }}'
+            Copy-Item -LiteralPath $msi -Destination (Join-Path $release "${{ env.APP_NAME }}_v$version.msi") -Force
+            Copy-Item -LiteralPath $bundle -Destination (Join-Path $release "${{ env.APP_NAME }}_Setup_v$version.exe") -Force
+          } finally {
+            if ($signed) {
+              Remove-Item -LiteralPath $env:SETUP_SIGNING_CERTIFICATE -Force
+            }
           }
-          & signtool.exe sign /f ${{ env.APP_NAME }}/MyCert.pfx /p ${{ secrets.PFX_PASSWORD }} /tr http://timestamp.digicert.com /td sha256 /fd sha256 $msi.FullName
-          Write-Host $msi
-          Remove-Item -Force -Verbose -ErrorAction SilentlyContinue "${{ env.APP_NAME }}/MyCert.pfx"
        
       # certificate creation in powershell:
       # "C:\Program Files\Git\usr\bin\openssl.exe" req -x509 -newkey rsa:4096 -keyout MeinSchluessel.key -out MeinZertifikat.crt -days 1825 -nodes -subj "/CN=..."
@@ -333,8 +339,7 @@ jobs:
             }
           }
 
-          $wxsFile = Get-ChildItem -Path . -Recurse -File -Filter *.wxs -ErrorAction SilentlyContinue |
-            Select-Object -First 1
+          $wxsFile = Get-Item -LiteralPath "${{ env.APP_NAME }}.Setup/Product.wxs" -ErrorAction SilentlyContinue
           if ($wxsFile -ne $null) {
             $files += $wxsFile
           }
@@ -383,12 +388,15 @@ jobs:
           name: ${{ env.APP_NAME }}-v${{ steps.increment.outputs.version }}
           path: ${{ env.APP_NAME }}/bin/*v${{ steps.increment.outputs.version }}.zip
 
-      - name: Upload built msi archive(s) as workflow artifact(s)
+      - name: Upload the installer bundle and MSI
         if: env.IS_MAIN_PUSH == 'true'
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ env.APP_NAME }}-v${{ steps.increment.outputs.version }}-msi
-          path: ${{ env.APP_NAME }}.Setup/bin/x86/Release/*v${{ steps.increment.outputs.version }}.msi
+          name: ${{ env.APP_NAME }}-v${{ steps.increment.outputs.version }}-installer
+          path: |
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_v${{ steps.increment.outputs.version }}.msi
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_Setup_v${{ steps.increment.outputs.version }}.exe
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.cmd
 
       - name: Generate release notes (commits since last tag and same major.minor)
         if: env.IS_MAIN_PUSH == 'true'
@@ -501,7 +509,7 @@ jobs:
 
       # Creates a tag for the next release
       - name: Create and push tag
-        if: env.IS_MAIN_PUSH == 'true'
+        if: env.IS_MAIN_PUSH == 'true' || env.IS_DEV_PUSH == 'true'
         shell: pwsh
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
@@ -614,11 +622,13 @@ jobs:
           $pattern = Join-Path -Path $app -ChildPath "bin/*v$version.zip"
           Write-Host "Searching for files matching: $pattern"
 
-          $pattern2 = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/*v$version.msi"
+          $pattern2 = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/${app}_v$version.msi"
           Write-Host "Searching for files matching: $pattern2"
 
           $files = Get-ChildItem -Path $pattern -File -ErrorAction SilentlyContinue
-          $files2 = Get-ChildItem -Path $pattern2 -File -ErrorAction SilentlyContinue
+          $bundlePath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/${app}_Setup_v$version.exe"
+          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.cmd"
+          $files2 = Get-ChildItem -LiteralPath $pattern2, $bundlePath, $launcherPath -File -ErrorAction SilentlyContinue
 
           if ((-not $files -or $files.Count -eq 0) -and
               (-not $files2 -or $files2.Count -eq 0)){
@@ -646,7 +656,7 @@ jobs:
             Write-Host "Uploading $($f.FullName) to $uri"
             $bytes = [System.IO.File]::ReadAllBytes($f.FullName)
             try {
-              Invoke-RestMethod -Uri $uri -Method Post -Headers @{ Authorization = "token $env:GITHUB_TOKEN"; "Content-Type" = "application/zip" } -Body $bytes
+              Invoke-RestMethod -Uri $uri -Method Post -Headers @{ Authorization = "token $env:GITHUB_TOKEN"; "Content-Type" = "application/octet-stream" } -Body $bytes
               Write-Host "Uploaded $name"
             } catch {
               Write-Error ("Failed to upload ${name}: " + $_.Exception.Message)
