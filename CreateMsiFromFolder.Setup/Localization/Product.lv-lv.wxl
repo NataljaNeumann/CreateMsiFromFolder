@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="lv-LV">
+  <String Id="ProductLanguage" Value="1062" />
+  <String Id="ProductCodepage" Value="1257" />
+  <String Id="DowngradeError" Value="Jaunāka [ProductName] versija jau ir instalēta." />
+  <String Id="ShortcutName" Value="Izveidot MSI no mapes" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

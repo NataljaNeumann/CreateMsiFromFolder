@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ln-CD" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Tyá" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Nandimi mibeko ya ndingisa" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Boyokani ya ndingisa" />
+  <String Id="BrowseDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Luká" />
+  <String Id="BrowseDlgDescription" Value="Poná dosye mosusu" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Dosye ya sika" />
+  <String Id="BrowseDlgPathLabel" Value="Nkombo ya dosye" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Poná dosye mosusu" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Likoló" />
+  <String Id="CancelDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="CancelDlgText" Value="Olingi kotika botyi?" />
+  <String Id="CustomizeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Luká" />
+  <String Id="CustomizeDlgDescription" Value="Poná biteni ya kotya" />
+  <String Id="CustomizeDlgDiskCost" Value="Esika na disiki" />
+  <String Id="CustomizeDlgLocationLabel" Value="Dosye ya botyi" />
+  <String Id="CustomizeDlgReset" Value="Zongisá ndéngé ya liboso" />
+  <String Id="CustomizeDlgText" Value="Salelá elembo pembeni ya eteni mokomoko mpo na kopona ndenge ya kotya yango." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Poná biteni ya kotya" />
+  <String Id="CustomizeDlgTree" Value="Poná biteni ya kotya" />
+  <String Id="DiskCostDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Esika na disiki" />
+  <String Id="DiskCostDlgText" Value="Talá esika ya mpamba mpe esika oyo esengeli na disiki mokomoko." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Esika na disiki" />
+  <String Id="DowngradeError" Value="Verisyo ya sika ya [ProductName] etyami deja." />
+  <String Id="ErrorDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Kotya [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Silisa" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Esili" />
+  <String Id="FatalError_Title" Value="Kotya [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Silisa" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Mosala elongi te" />
+  <String Id="FeaturesDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Bongola" />
+  <String Id="FeaturesDlgDescription" Value="Poná biteni ya kotya" />
+  <String Id="FeaturesDlgInstall" Value="Tyá" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Poná biteni ya kotya" />
+  <String Id="FeaturesDlgTree" Value="Poná biteni ya kotya" />
+  <String Id="FilesInUse_Title" Value="Kotya [ProductName]" />
+  <String Id="FilesInUseExit" Value="Kangá" />
+  <String Id="InstallDirDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Bongola…" />
+  <String Id="InstallDirDlgDescription" Value="Poná «Koba» mpo na kosalela dosye oyo, to «Bongola» mpo na kopona mosusu." />
+  <String Id="InstallDirDlgFolderLabel" Value="Dosye ya botyi" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Dosye ya botyi" />
+  <String Id="InstallScopeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Bongola" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Dosye ya botyi" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Tyá na ordinatɛrɛ oyo" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Maponi" />
+  <String Id="InvalidDirDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Poná dosye mosusu" />
+  <String Id="LicenseAgreementDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Tángá malamumalamu mibeko ya ndingisa." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Nandimi mibeko ya ndingisa" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Boyokani ya ndingisa" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Bongola" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Bongola" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Bongola" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Maponi" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Longolá" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Longolá" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Longolá" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Bongisá" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Bongisá" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Bongisá" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Bobateli" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Bobateli" />
+  <String Id="MsiRMFilesInUse_Title" Value="Kotya [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Esika ya mpamba na disiki ekoki te." />
+  <String Id="OutOfDiskDlgText" Value="Esika ya mpamba na disiki ekoki te." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Esika na disiki" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Esika ya mpamba na disiki ekoki te." />
+  <String Id="OutOfRbDiskDlgText" Value="Esika ya mpamba na disiki ekoki te." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Esika na disiki" />
+  <String Id="PrepareDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Botyi ezali kokende" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Boyei malamu na mosungi ya botyi" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 4096 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Botyi ezali kokende" />
+  <String Id="ProgressDlgStatusLabel" Value="Ezaleli" />
+  <String Id="ProgressDlgTextInstalling" Value="Botyi ezali kokende" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Botyi ezali kokende" />
+  <String Id="ResumeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Tyá" />
+  <String Id="ResumeDlgInstall" Value="Tyá" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Kotya [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Nyonso" />
+  <String Id="SetupTypeDlgCustomButton" Value="Ya kopona" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Maponi" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Ya momeseno" />
+  <String Id="ShortcutName" Value="Salá MSI uta na dosye" />
+  <String Id="UITextMenuAbsent" Value="Kotyá te" />
+  <String Id="UITextMenuAdvertise" Value="Tyá soki esengeli" />
+  <String Id="UITextMenuAllCD" Value="Salelá uta na CD" />
+  <String Id="UITextMenuAllLocal" Value="Tyá eteni mpe biteni na yango nyonso" />
+  <String Id="UITextMenuAllNetwork" Value="Salelá uta na réseau" />
+  <String Id="UITextMenuCD" Value="Salelá uta na CD" />
+  <String Id="UITextMenuLocal" Value="Tyá na ordinatɛrɛ oyo" />
+  <String Id="UITextMenuNetwork" Value="Salelá uta na réseau" />
+  <String Id="UITextNewFolder" Value="Dosye ya botyi|Dosye ya sika" />
+  <String Id="UITextSelAbsentAbsent" Value="Kotyá te" />
+  <String Id="UITextSelAbsentAdvertise" Value="Tyá soki esengeli" />
+  <String Id="UITextSelAbsentCD" Value="Salelá uta na CD" />
+  <String Id="UITextSelAbsentLocal" Value="Tyá na ordinatɛrɛ oyo" />
+  <String Id="UITextSelAbsentNetwork" Value="Salelá uta na réseau" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Kotyá te" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Tyá soki esengeli" />
+  <String Id="UITextSelAdvertiseCD" Value="Salelá uta na CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Tyá na ordinatɛrɛ oyo" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Salelá uta na réseau" />
+  <String Id="UITextSelCDAbsent" Value="Kotyá te" />
+  <String Id="UITextSelCDAdvertise" Value="Tyá soki esengeli" />
+  <String Id="UITextSelCDCD" Value="Salelá uta na CD" />
+  <String Id="UITextSelCDLocal" Value="Tyá na ordinatɛrɛ oyo" />
+  <String Id="UITextSelLocalAbsent" Value="Kotyá te" />
+  <String Id="UITextSelLocalAdvertise" Value="Tyá soki esengeli" />
+  <String Id="UITextSelLocalCD" Value="Salelá uta na CD" />
+  <String Id="UITextSelLocalLocal" Value="Tyá na ordinatɛrɛ oyo" />
+  <String Id="UITextSelLocalNetwork" Value="Salelá uta na réseau" />
+  <String Id="UITextSelNetworkAbsent" Value="Kotyá te" />
+  <String Id="UITextSelNetworkAdvertise" Value="Tyá soki esengeli" />
+  <String Id="UITextSelNetworkLocal" Value="Tyá na ordinatɛrɛ oyo" />
+  <String Id="UITextSelNetworkNetwork" Value="Salelá uta na réseau" />
+  <String Id="UITextVolumeCostAvailable" Value="Esika ya mpamba" />
+  <String Id="UITextVolumeCostDifference" Value="Bokeseni" />
+  <String Id="UITextVolumeCostRequired" Value="Esengeli" />
+  <String Id="UITextVolumeCostSize" Value="Bonene" />
+  <String Id="UITextVolumeCostVolume" Value="Disiki" />
+  <String Id="UserExit_Title" Value="Kotya [ProductName]" />
+  <String Id="UserExitDescription2" Value="Silisa" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Tika" />
+  <String Id="VerifyReadyDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Bongola" />
+  <String Id="VerifyReadyDlgInstall" Value="Tyá" />
+  <String Id="VerifyReadyDlgInstallText" Value="Tyá" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Kotya [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Longolá" />
+  <String Id="VerifyReadyDlgRepair" Value="Bongisá" />
+  <String Id="WaitForCostingDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Zonga" />
+  <String Id="WelcomeDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Mosungi oyo akotya [ProductName] na aparɛyi na yo." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Boyei malamu na mosungi ya botyi" />
+  <String Id="WelcomeEulaDlg_Title" Value="Kotya [ProductName]" />
+  <String Id="WixUIBack" Value="Zonga" />
+  <String Id="WixUICancel" Value="Tika" />
+  <String Id="WixUIFinish" Value="Silisa" />
+  <String Id="WixUIIgnore" Value="Leká" />
+  <String Id="WixUINext" Value="Koba" />
+  <String Id="WixUINo" Value="Te" />
+  <String Id="WixUIOK" Value="Salelá" />
+  <String Id="WixUIPrint" Value="Nyata" />
+  <String Id="WixUIRetry" Value="Meká lisusu" />
+  <String Id="WixUIYes" Value="Ɛɛ" />
+  <String Id="WaitForCostingDlgText" Value="Esika na disiki" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Bongola" />
+  <String Id="ProgressDlgTextChanging" Value="Bongola" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Bongisá" />
+  <String Id="ProgressDlgTextRepairing" Value="Bongisá" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Longolá" />
+  <String Id="ProgressDlgTextRemoving" Value="Longolá" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Botyi ezali kokende" />
+  <String Id="ProgressDlgTextUpdating" Value="Botyi ezali kokende" />
+  <String Id="VerifyReadyDlgChangeText" Value="Bongola" />
+  <String Id="VerifyReadyDlgRepairText" Value="Bongisá" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Longolá" />
+  <String Id="FatalErrorDescription1" Value="Mosala elongi te" />
+</WixLocalization>

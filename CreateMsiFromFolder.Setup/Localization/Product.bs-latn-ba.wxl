@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="bs-Latn-BA" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Napredne postavke" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Za sve korisnike" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Samo za mene" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Instaliraj" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Prihvatam uslove licence" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Ugovor o licenci" />
+  <String Id="BrowseDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Potraži u:" />
+  <String Id="BrowseDlgDescription" Value="Odaberite mapu za datoteke." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Napravi novu mapu" />
+  <String Id="BrowseDlgPathLabel" Value="Naziv mape:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Odaberite drugu mapu" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Idite jedan nivo gore" />
+  <String Id="CancelDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="CancelDlgText" Value="Želite li otkazati instalaciju?" />
+  <String Id="CustomizeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Pregledaj" />
+  <String Id="CustomizeDlgDescription" Value="Odaberite komponente i način instalacije." />
+  <String Id="CustomizeDlgDiskCost" Value="Prostor na disku" />
+  <String Id="CustomizeDlgLocationLabel" Value="Lokacija:" />
+  <String Id="CustomizeDlgReset" Value="Vrati postavke" />
+  <String Id="CustomizeDlgText" Value="Pomoću ikona odaberite način instaliranja svake komponente." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Prilagodi instalaciju" />
+  <String Id="CustomizeDlgTree" Value="Dostupne komponente" />
+  <String Id="DiskCostDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Prostor za odabrane komponente" />
+  <String Id="DiskCostDlgText" Value="Na označenim diskovima nema dovoljno prostora. Oslobodite prostor, odaberite manje komponenti ili koristite drugi disk." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Potreban prostor na disku" />
+  <String Id="DowngradeError" Value="Novija verzija programa [ProductName] već je instalirana." />
+  <String Id="ErrorDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Odaberite Završi da zatvorite čarobnjak." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Završeno" />
+  <String Id="FatalError_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Instalacija je zaustavljena zbog greške. Ponovo pokrenite instalacijski program." />
+  <String Id="FatalErrorDescription2" Value="Odaberite Završi da zatvorite čarobnjak." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Operacija nije uspjela" />
+  <String Id="FeaturesDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Promijeni" />
+  <String Id="FeaturesDlgDescription" Value="Odaberite komponente za instalaciju." />
+  <String Id="FeaturesDlgInstall" Value="Instaliraj" />
+  <String Id="FeaturesDlgItemDescription" Value="Opis komponente" />
+  <String Id="FeaturesDlgItemSize" Value="Veličina komponente" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Odaberite komponente" />
+  <String Id="FeaturesDlgTree" Value="Dostupne komponente" />
+  <String Id="FilesInUse_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Drugi programi koriste datoteke koje treba ažurirati." />
+  <String Id="FilesInUseExit" Value="Zatvori" />
+  <String Id="FilesInUseText" Value="Zatvorite programe s liste pa odaberite Pokušaj ponovo." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Datoteke u upotrebi" />
+  <String Id="InstallDirDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Promijeni..." />
+  <String Id="InstallDirDlgDescription" Value="Odaberite Dalje za ovu mapu ili Promijeni za drugu mapu." />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Mapa za instalaciju" />
+  <String Id="InstallScopeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Promijeni..." />
+  <String Id="InstallScopeDlgDescription" Value="Odaberite ko može koristiti program." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Mapa za instalaciju" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Za sve korisnike" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Za sve korisnike" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Za sve korisnike" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Samo za mene" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Samo za mene" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Korisnici i mapa za instalaciju" />
+  <String Id="InvalidDirDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Odaberite mapu na lokalnom disku." />
+  <String Id="LicenseAgreementDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Pažljivo pročitajte ugovor o licenci." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Prihvatam uslove licence" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Ugovor o licenci" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Promijeni" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Promijenite instalirane komponente." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Nema komponenti koje se mogu odabrati zasebno." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Promijenite instalirane komponente." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Odaberite radnju za postojeću instalaciju." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Deinstaliraj" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Deinstaliraj" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Uklonite [ProductName] s uređaja." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Popravi" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Popravi" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Vratite nedostajuće ili oštećene datoteke i postavke." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Održavanje" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Možete promijeniti, popraviti ili ukloniti [ProductName]. Odaberite Dalje za nastavak." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Održavanje programa [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Drugi programi koriste datoteke koje treba ažurirati." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Ostavite programe otvorene i ponovo pokrenite računar kasnije." />
+  <String Id="MsiRMFilesInUseText" Value="Drugi programi koriste datoteke koje treba ažurirati." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Datoteke u upotrebi" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Zatvorite programe i pokušajte ih ponovo pokrenuti nakon instalacije." />
+  <String Id="OutOfDiskDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Nedovoljno prostora na disku" />
+  <String Id="OutOfDiskDlgText" Value="Na označenim diskovima nema dovoljno prostora. Oslobodite prostor, odaberite manje komponenti ili koristite drugi disk." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Nedovoljno prostora na disku" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Nedovoljno prostora na disku" />
+  <String Id="OutOfRbDiskDlgText" Value="Na označenim diskovima nema dovoljno prostora. Oslobodite prostor, odaberite manje komponenti ili koristite drugi disk." />
+  <String Id="OutOfRbDiskDlgText2" Value="Možete isključiti vraćanje na prethodno stanje. Ako se instalacija prekine, prethodno stanje se ne može vratiti. Odaberite Da ako prihvatate rizik." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Nedovoljno prostora na disku" />
+  <String Id="PrepareDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Instalacija se priprema." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Dobro došli u instalaciju programa [ProductName]" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="ProductLanguage" Value="5146" />
+  <String Id="ProgressDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Napredak instalacije" />
+  <String Id="ProgressDlgStatusLabel" Value="Status" />
+  <String Id="ProgressDlgTextChanging" Value="Promjena programa [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Instaliranje programa [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Uklanjanje programa [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Popravak programa [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Ažuriranje programa [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Promjena programa [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Instaliranje programa [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Uklanjanje programa [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Popravak programa [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Ažuriranje programa [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Izrada prečica" />
+  <String Id="ProgressTextInstallFiles" Value="Kopiranje datoteka" />
+  <String Id="ProgressTextRemoveFiles" Value="Uklanjanje datoteka" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Uklanjanje prečica" />
+  <String Id="ResumeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Odaberite Instaliraj za nastavak prekinute instalacije." />
+  <String Id="ResumeDlgInstall" Value="Instaliraj" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Nastavite instalaciju programa [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Potpuna" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Instalirajte sve dostupne komponente." />
+  <String Id="SetupTypeDlgCompleteText" Value="Instalirajte sve dostupne komponente." />
+  <String Id="SetupTypeDlgCustomButton" Value="Prilagođena" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Odaberite komponente koje trebate." />
+  <String Id="SetupTypeDlgCustomText" Value="Odaberite komponente koje trebate." />
+  <String Id="SetupTypeDlgDescription" Value="Odaberite vrstu instalacije." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Vrsta instalacije" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Uobičajena" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Instalirajte uobičajene komponente." />
+  <String Id="SetupTypeDlgTypicalText" Value="Instalirajte uobičajene komponente." />
+  <String Id="ShortcutName" Value="Napravi MSI iz mape" />
+  <String Id="UITextMenuAbsent" Value="Nemoj instalirati ovu komponentu" />
+  <String Id="UITextMenuAdvertise" Value="Instaliraj komponentu po potrebi" />
+  <String Id="UITextMenuAllCD" Value="Pokreni komponentu i potkomponente s CD-a" />
+  <String Id="UITextMenuAllLocal" Value="Instaliraj komponentu i potkomponente na lokalni disk" />
+  <String Id="UITextMenuAllNetwork" Value="Pokreni komponentu i potkomponente s mreže" />
+  <String Id="UITextMenuCD" Value="Pokreni komponentu s CD-a" />
+  <String Id="UITextMenuLocal" Value="Instaliraj komponentu na lokalni disk" />
+  <String Id="UITextMenuNetwork" Value="Pokreni komponentu s mreže" />
+  <String Id="UITextNewFolder" Value="Mapa|Nova mapa" />
+  <String Id="UITextScriptInProgress" Value="Prikupljaju se podaci za instalaciju..." />
+  <String Id="UITextSelAbsentAbsent" Value="Nemoj instalirati ovu komponentu" />
+  <String Id="UITextSelAbsentAdvertise" Value="Instaliraj komponentu po potrebi" />
+  <String Id="UITextSelAbsentCD" Value="Pokreni komponentu s CD-a" />
+  <String Id="UITextSelAbsentLocal" Value="Instaliraj komponentu na lokalni disk" />
+  <String Id="UITextSelAbsentNetwork" Value="Pokreni komponentu s mreže" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Nemoj instalirati ovu komponentu" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Instaliraj komponentu po potrebi" />
+  <String Id="UITextSelAdvertiseCD" Value="Pokreni komponentu s CD-a" />
+  <String Id="UITextSelAdvertiseLocal" Value="Instaliraj komponentu na lokalni disk" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Pokreni komponentu s mreže" />
+  <String Id="UITextSelCDAbsent" Value="Nemoj instalirati ovu komponentu" />
+  <String Id="UITextSelCDAdvertise" Value="Instaliraj komponentu po potrebi" />
+  <String Id="UITextSelCDCD" Value="Pokreni komponentu s CD-a" />
+  <String Id="UITextSelCDLocal" Value="Instaliraj komponentu na lokalni disk" />
+  <String Id="UITextSelChildCostNeg" Value="Ova komponenta oslobađa [1] prostora." />
+  <String Id="UITextSelChildCostPos" Value="Ova komponenta zahtijeva [1] prostora." />
+  <String Id="UITextSelCostPending" Value="Izračunava se prostor za komponentu..." />
+  <String Id="UITextSelLocalAbsent" Value="Nemoj instalirati ovu komponentu" />
+  <String Id="UITextSelLocalAdvertise" Value="Instaliraj komponentu po potrebi" />
+  <String Id="UITextSelLocalCD" Value="Pokreni komponentu s CD-a" />
+  <String Id="UITextSelLocalLocal" Value="Instaliraj komponentu na lokalni disk" />
+  <String Id="UITextSelLocalNetwork" Value="Pokreni komponentu s mreže" />
+  <String Id="UITextSelNetworkAbsent" Value="Nemoj instalirati ovu komponentu" />
+  <String Id="UITextSelNetworkAdvertise" Value="Instaliraj komponentu po potrebi" />
+  <String Id="UITextSelNetworkLocal" Value="Instaliraj komponentu na lokalni disk" />
+  <String Id="UITextSelNetworkNetwork" Value="Pokreni komponentu s mreže" />
+  <String Id="UITextVolumeCostAvailable" Value="Slobodan prostor" />
+  <String Id="UITextVolumeCostDifference" Value="Razlika" />
+  <String Id="UITextVolumeCostRequired" Value="Potreban prostor" />
+  <String Id="UITextVolumeCostSize" Value="Kapacitet" />
+  <String Id="UITextVolumeCostVolume" Value="Disk" />
+  <String Id="UserExit_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="UserExitDescription1" Value="Ponovo pokrenite instalacijski program kada budete spremni." />
+  <String Id="UserExitDescription2" Value="Odaberite Završi da zatvorite čarobnjak." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Instalacija je otkazana" />
+  <String Id="VerifyReadyDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Promijeni" />
+  <String Id="VerifyReadyDlgChangeText" Value="Odaberite Promijeni da primijenite postavke." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Spremno za promjenu programa [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Instaliraj" />
+  <String Id="VerifyReadyDlgInstallText" Value="Odaberite Instaliraj za početak ili Nazad za pregled postavki." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Spremno za instalaciju programa [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Deinstaliraj" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Odaberite Deinstaliraj za uklanjanje programa." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Spremno za uklanjanje programa [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Popravi" />
+  <String Id="VerifyReadyDlgRepairText" Value="Odaberite Popravi za obnovu instalacije." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Spremno za popravak programa [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Ažuriraj" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Odaberite Ažuriraj za instalaciju nove verzije." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Spremno za ažuriranje programa [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Nazad" />
+  <String Id="WaitForCostingDlgText" Value="Izračunava se potreban prostor na disku..." />
+  <String Id="WelcomeDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Čarobnjak će instalirati [ProductName]. Odaberite Dalje za nastavak." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Dobro došli u instalaciju programa [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Instalacija programa [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Odaberite Dalje za ažuriranje programa [ProductName]." />
+  <String Id="WixUIBack" Value="Nazad" />
+  <String Id="WixUICancel" Value="Otkaži" />
+  <String Id="WixUIFinish" Value="Završi" />
+  <String Id="WixUIIgnore" Value="Zanemari" />
+  <String Id="WixUINext" Value="Dalje" />
+  <String Id="WixUINo" Value="Ne" />
+  <String Id="WixUIOK" Value="U redu" />
+  <String Id="WixUIPrint" Value="Štampaj" />
+  <String Id="WixUIRetry" Value="Pokušaj ponovo" />
+  <String Id="WixUIYes" Value="Da" />
+</WixLocalization>

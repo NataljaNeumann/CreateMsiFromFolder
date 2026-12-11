@@ -1,13 +1,32 @@
-﻿<Project Sdk="WixToolset.Sdk/4.0.5" ToolsVersion="4.0">
+<Project Sdk="WixToolset.Sdk/4.0.5" ToolsVersion="4.0">
   <PropertyGroup>
     <OutputType>Package</OutputType>
     <OutputName>CreateMsiFromFolder.Setup</OutputName>
     <PlatformTarget>x86</PlatformTarget>
+    <!-- WiX runs ICE validation on each intermediate MSI. Skip it in routine builds to save time.
+         For an explicit ICE check, rebuild with /t:Rebuild /p:SuppressValidation=false.
+         EmbedLanguageTransforms still validates each transform before adding it to the release MSI. -->
+    <SuppressValidation Condition="'$(SuppressValidation)' == ''">true</SuppressValidation>
+    <OutputPath>obj\LocalizedPackages\$(Platform)\$(Configuration)\</OutputPath>
+    <LocalizedMsi>$(MSBuildProjectDirectory)\bin\x86\$(Configuration)\$(OutputName).msi</LocalizedMsi>
+    <Cultures>en-US;eo,en-US;or-IN,en-US;quz-PE,en-US;sa-IN,en-US;ti-ET,en-US;wo-SN,en-US;yo-NG,en-US;ug-CN,en-US;ha-Latn-NG,en-US;ln-CD,en-US;am-ET,en-US;as-IN,en-US;dz-BT,en-US;hy-AM,en-US;ig-NG,en-US;ka-GE,en-US;km-KH,en-US;lo-LA,en-US;my-MM,en-US;la,en-US;mt-MT,en-US;mi-NZ,en-US;so-SO,en-US;rw-RW,en-US;tk-TM,en-US;pa-Arab-PK,en-US;ta-IN,en-US;kn-IN,en-US;ml-IN,en-US;bn-BD,en-US;mr-IN,en-US;ne-NP,en-US;pa-IN,en-US;fa-AF,en-US;ps-AF,en-US;ku-Arab-IQ,en-US;sd-Arab,en-US;be-BY,en-US;mk-MK,en-US;ky-KG,en-US;mn-MN,en-US;tg-Cyrl-TJ,en-US;uz-Latn-UZ,en-US;fil-PH,en-US;sw-KE,en-US;ga-IE,en-US;bs-Latn-BA,en-US;az-Latn-AZ,en-US;ur-PK,en-US;ms-MY,en-US;vi-VN,en-US;fa-IR,en-US;bo-CN,en-US;af-ZA,en-US;id-ID,en-US;is-IS,en-US;de-DE;ar-SA;bg-BG;ca-ES;cs-CZ;da-DK;el-GR;es-ES;et-EE;fi-FI;fr-FR;he-IL;hi-IN;hr-HR;hu-HU;it-IT;ja-JP;kk-KZ;ko-KR;lt-LT;lv-LV;nb-NO;nl-NL;pl-PL;pt-BR;pt-PT;ro-RO;ru-RU;sk-SK;sl-SI;sq-AL,sq-SQ;sr-Latn-RS,sr-Latn-CS;sv-SE;th-TH;tr-TR;uk-UA;zh-CN;zh-TW</Cultures>
   </PropertyGroup>
   <ItemGroup>
     <PackageReference Include="WixToolset.UI.wixext" Version="4.0.5" />
   </ItemGroup>
   <ItemGroup>
+    <BindPath Include="$(MSBuildProjectDirectory)" />
+    <BindPath Include="$(MSBuildProjectDirectory)\..\CreateMsiFromFolder" />
     <ProjectReference Include="..\CreateMsiFromFolder\CreateMsiFromFolder.csproj" />
   </ItemGroup>
+  <Target Name="EmbedLanguageTransforms" AfterTargets="Build"
+          Inputs="@(_CulturedTargetPath);$(MSBuildProjectFullPath);Build\EmbedTransforms.ps1;Build\InstallerDatabase.cs;Build\InstallerTypography.ps1"
+          Outputs="$(LocalizedMsi)">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\Build\EmbedTransforms.ps1&quot; -InputDirectory &quot;$(TargetDir).&quot; -OutputFile &quot;$(LocalizedMsi)&quot; -Wix &quot;$(WixBinDir)x86\wix.exe&quot; -CultureGroups &quot;$(Cultures)&quot;" />
+  </Target>
+  <Target Name="StageLocalizedMsiLauncher" AfterTargets="EmbedLanguageTransforms">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\InstallMsiLocalized.ps1"
+          DestinationFolder="$(MSBuildProjectDirectory)\bin\x86\$(Configuration)"
+          SkipUnchangedFiles="true" />
+  </Target>
 </Project>

@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="hy-AM" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Տեղադրել" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ընդունում եմ լիցենզիայի պայմանները" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Արտոնագրային համաձայնագիր" />
+  <String Id="BrowseDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="BrowseDlgComboLabel" Value="Ընտրել" />
+  <String Id="BrowseDlgDescription" Value="Ընտրեք այլ պանակ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Նոր պանակ" />
+  <String Id="BrowseDlgPathLabel" Value="Պանակի անունը" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Ընտրեք այլ պանակ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Վերև" />
+  <String Id="CancelDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="CancelDlgText" Value="Չեղարկե՞լ տեղադրումը։" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="CustomizeDlgBrowse" Value="Ընտրել" />
+  <String Id="CustomizeDlgDescription" Value="Ընտրեք տեղադրվող բաղադրիչները" />
+  <String Id="CustomizeDlgDiskCost" Value="Սկավառակի տարածք" />
+  <String Id="CustomizeDlgLocationLabel" Value="Տեղադրման պանակ" />
+  <String Id="CustomizeDlgReset" Value="Վերակայել" />
+  <String Id="CustomizeDlgText" Value="Օգտագործեք բաղադրիչի կողքի պատկերակը՝ դրա տեղադրման եղանակն ընտրելու համար։" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Ընտրեք տեղադրվող բաղադրիչները" />
+  <String Id="CustomizeDlgTree" Value="Ընտրեք տեղադրվող բաղադրիչները" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="DiskCostDlgDescription" Value="Սկավառակի տարածք" />
+  <String Id="DiskCostDlgText" Value="Տեսեք յուրաքանչյուր սկավառակի ազատ տարածքը և տեղադրման համար պահանջվող տարածքը։" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Սկավառակի տարածք" />
+  <String Id="DowngradeError" Value="[ProductName]-ի ավելի նոր տարբերակն արդեն տեղադրված է։" />
+  <String Id="ErrorDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="ExitDialog_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="ExitDialogDescription" Value="Ավարտել" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Ավարտված է" />
+  <String Id="FatalError_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="FatalErrorDescription2" Value="Ավարտել" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Գործողությունը ձախողվեց" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="FeaturesDlgChange" Value="Փոխել" />
+  <String Id="FeaturesDlgDescription" Value="Ընտրեք տեղադրվող բաղադրիչները" />
+  <String Id="FeaturesDlgInstall" Value="Տեղադրել" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Ընտրեք տեղադրվող բաղադրիչները" />
+  <String Id="FeaturesDlgTree" Value="Ընտրեք տեղադրվող բաղադրիչները" />
+  <String Id="FilesInUse_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="FilesInUseExit" Value="Փակել" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="InstallDirDlgChange" Value="Փոխել…" />
+  <String Id="InstallDirDlgDescription" Value="Այս պանակն օգտագործելու համար սեղմեք «Հաջորդ», իսկ այլ պանակ ընտրելու համար՝ «Փոխել»։" />
+  <String Id="InstallDirDlgFolderLabel" Value="Տեղադրման պանակ" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Տեղադրման պանակ" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="InstallScopeDlgChange" Value="Փոխել" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Տեղադրման պանակ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Տեղադրել այս համակարգչում" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Ընտրանքներ" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="InvalidDirDlgText" Value="Ընտրեք այլ պանակ" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="LicenseAgreementDlgDescription" Value="Ուշադիր կարդացեք արտոնագրի պայմանները։" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ընդունում եմ լիցենզիայի պայմանները" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Արտոնագրային համաձայնագիր" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Փոխել" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Փոխել" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Փոխել" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Ընտրանքներ" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Հեռացնել" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Հեռացնել" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Հեռացնել" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Վերականգնել" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Վերականգնել" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Վերականգնել" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Սպասարկում" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Սպասարկում" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="OutOfDiskDlgDescription" Value="Սկավառակի վրա բավարար ազատ տարածք չկա։" />
+  <String Id="OutOfDiskDlgText" Value="Սկավառակի վրա բավարար ազատ տարածք չկա։" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Սկավառակի տարածք" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Սկավառակի վրա բավարար ազատ տարածք չկա։" />
+  <String Id="OutOfRbDiskDlgText" Value="Սկավառակի վրա բավարար ազատ տարածք չկա։" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Սկավառակի տարածք" />
+  <String Id="PrepareDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="PrepareDlgDescription" Value="Տեղադրման ընթացք" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Բարի գալուստ տեղադրման օգնական" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1067 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="ProgressDlgProgressBar" Value="Տեղադրման ընթացք" />
+  <String Id="ProgressDlgStatusLabel" Value="Վիճակ" />
+  <String Id="ProgressDlgTextInstalling" Value="Տեղադրման ընթացք" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Տեղադրման ընթացք" />
+  <String Id="ResumeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="ResumeDlgDescription" Value="Տեղադրել" />
+  <String Id="ResumeDlgInstall" Value="Տեղադրել" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName]-ի տեղադրում" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Ամբողջական" />
+  <String Id="SetupTypeDlgCustomButton" Value="Ընտրովի" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Ընտրանքներ" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Սովորական" />
+  <String Id="ShortcutName" Value="Ստեղծել MSI պանակից" />
+  <String Id="UITextMenuAbsent" Value="Չտեղադրել" />
+  <String Id="UITextMenuAdvertise" Value="Տեղադրել ըստ պահանջի" />
+  <String Id="UITextMenuAllCD" Value="Գործարկել CD-ից" />
+  <String Id="UITextMenuAllLocal" Value="Տեղադրել բաղադրիչը և ենթաբաղադրիչները" />
+  <String Id="UITextMenuAllNetwork" Value="Գործարկել ցանցից" />
+  <String Id="UITextMenuCD" Value="Գործարկել CD-ից" />
+  <String Id="UITextMenuLocal" Value="Տեղադրել այս համակարգչում" />
+  <String Id="UITextMenuNetwork" Value="Գործարկել ցանցից" />
+  <String Id="UITextNewFolder" Value="Տեղադրման պանակ|Նոր պանակ" />
+  <String Id="UITextSelAbsentAbsent" Value="Չտեղադրել" />
+  <String Id="UITextSelAbsentAdvertise" Value="Տեղադրել ըստ պահանջի" />
+  <String Id="UITextSelAbsentCD" Value="Գործարկել CD-ից" />
+  <String Id="UITextSelAbsentLocal" Value="Տեղադրել այս համակարգչում" />
+  <String Id="UITextSelAbsentNetwork" Value="Գործարկել ցանցից" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Չտեղադրել" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Տեղադրել ըստ պահանջի" />
+  <String Id="UITextSelAdvertiseCD" Value="Գործարկել CD-ից" />
+  <String Id="UITextSelAdvertiseLocal" Value="Տեղադրել այս համակարգչում" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Գործարկել ցանցից" />
+  <String Id="UITextSelCDAbsent" Value="Չտեղադրել" />
+  <String Id="UITextSelCDAdvertise" Value="Տեղադրել ըստ պահանջի" />
+  <String Id="UITextSelCDCD" Value="Գործարկել CD-ից" />
+  <String Id="UITextSelCDLocal" Value="Տեղադրել այս համակարգչում" />
+  <String Id="UITextSelLocalAbsent" Value="Չտեղադրել" />
+  <String Id="UITextSelLocalAdvertise" Value="Տեղադրել ըստ պահանջի" />
+  <String Id="UITextSelLocalCD" Value="Գործարկել CD-ից" />
+  <String Id="UITextSelLocalLocal" Value="Տեղադրել այս համակարգչում" />
+  <String Id="UITextSelLocalNetwork" Value="Գործարկել ցանցից" />
+  <String Id="UITextSelNetworkAbsent" Value="Չտեղադրել" />
+  <String Id="UITextSelNetworkAdvertise" Value="Տեղադրել ըստ պահանջի" />
+  <String Id="UITextSelNetworkLocal" Value="Տեղադրել այս համակարգչում" />
+  <String Id="UITextSelNetworkNetwork" Value="Գործարկել ցանցից" />
+  <String Id="UITextVolumeCostAvailable" Value="Ազատ տարածք" />
+  <String Id="UITextVolumeCostDifference" Value="Տարբերություն" />
+  <String Id="UITextVolumeCostRequired" Value="Պահանջվող" />
+  <String Id="UITextVolumeCostSize" Value="Չափ" />
+  <String Id="UITextVolumeCostVolume" Value="Սկավառակ" />
+  <String Id="UserExit_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="UserExitDescription2" Value="Ավարտել" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Չեղարկել" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="VerifyReadyDlgChange" Value="Փոխել" />
+  <String Id="VerifyReadyDlgInstall" Value="Տեղադրել" />
+  <String Id="VerifyReadyDlgInstallText" Value="Տեղադրել" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName]-ի տեղադրում" />
+  <String Id="VerifyReadyDlgRemove" Value="Հեռացնել" />
+  <String Id="VerifyReadyDlgRepair" Value="Վերականգնել" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="WaitForCostingDlgReturn" Value="Հետ" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="WelcomeDlgDescription" Value="Այս օգնականը կտեղադրի [ProductName]-ը ձեր սարքում։" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Բարի գալուստ տեղադրման օգնական" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName]-ի տեղադրում" />
+  <String Id="WixUIBack" Value="Հետ" />
+  <String Id="WixUICancel" Value="Չեղարկել" />
+  <String Id="WixUIFinish" Value="Ավարտել" />
+  <String Id="WixUIIgnore" Value="Անտեսել" />
+  <String Id="WixUINext" Value="Հաջորդ" />
+  <String Id="WixUINo" Value="Ոչ" />
+  <String Id="WixUIOK" Value="Կիրառել" />
+  <String Id="WixUIPrint" Value="Տպել" />
+  <String Id="WixUIRetry" Value="Կրկնել" />
+  <String Id="WixUIYes" Value="Այո" />
+  <String Id="WaitForCostingDlgText" Value="Սկավառակի տարածք" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Փոխել" />
+  <String Id="ProgressDlgTextChanging" Value="Փոխել" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Վերականգնել" />
+  <String Id="ProgressDlgTextRepairing" Value="Վերականգնել" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Հեռացնել" />
+  <String Id="ProgressDlgTextRemoving" Value="Հեռացնել" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Տեղադրման ընթացք" />
+  <String Id="ProgressDlgTextUpdating" Value="Տեղադրման ընթացք" />
+  <String Id="VerifyReadyDlgChangeText" Value="Փոխել" />
+  <String Id="VerifyReadyDlgRepairText" Value="Վերականգնել" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Հեռացնել" />
+  <String Id="FatalErrorDescription1" Value="Գործողությունը ձախողվեց" />
+</WixLocalization>

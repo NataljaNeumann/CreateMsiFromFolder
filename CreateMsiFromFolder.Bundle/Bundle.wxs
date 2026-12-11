@@ -1,0 +1,19 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:bal="http://wixtoolset.org/schemas/v4/wxs/bal">
+  <Bundle Name="CreateMsiFromFolder" Version="$(var.SetupVersion)" Manufacturer="NataljaNeumann@gmx.de"
+          UpgradeCode="B8B8BE06-41F4-4525-9D96-1C47779D7429" Compressed="yes">
+    <BootstrapperApplication>
+      <bal:WixStandardBootstrapperApplication Theme="rtfLicense" ThemeFile="$(var.BundleLocalization)\1033.xml" LocalizationFile="$(var.BundleLocalization)\1033.wxl" LicenseFile="$(var.EnglishLicense)" />
+      <Payload SourceFile="$(var.BundleLanguageUi)" bal:BAFunctions="yes" />
+      <Payload SourceFile="$(var.BundleLocalization)\BundleLanguages.tsv" />
+      <?include $(var.BundleLocalization)\ThemePayloads.wxi ?>
+    </BootstrapperApplication>
+    <Variable Name="InstallFolder" Type="formatted" Value="[ProgramFilesFolder]NataljaNeumann\CreateMsiFromFolder" />
+    <Variable Name="CmfMsiTransformSelector" Type="formatted" Value="[WixStdBALanguageId]" bal:Overridable="yes" />
+    <Chain>
+      <MsiPackage SourceFile="$(var.LocalizedMsi)" Compressed="yes" Cache="remove">
+        <MsiProperty Name="INSTALLFOLDER" Value="[InstallFolder]" Condition="InstallFolder" />
+        <?include $(var.BundleLocalization)\MsiTransforms.wxi ?>
+      </MsiPackage>
+    </Chain>
+  </Bundle>
+</Wix>

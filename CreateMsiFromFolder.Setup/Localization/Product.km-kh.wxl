@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="km-KH" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ដំឡើង" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ខ្ញុំយល់ព្រមតាមលក្ខខណ្ឌអាជ្ញាបណ្ណ" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}កិច្ចព្រមព្រៀងអាជ្ញាបណ្ណ" />
+  <String Id="BrowseDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="រកមើល" />
+  <String Id="BrowseDlgDescription" Value="ជ្រើសថតផ្សេង" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ថតថ្មី" />
+  <String Id="BrowseDlgPathLabel" Value="ឈ្មោះថត" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}ជ្រើសថតផ្សេង" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ឡើងលើ" />
+  <String Id="CancelDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="CancelDlgText" Value="តើអ្នកចង់បោះបង់ការដំឡើងឬ?" />
+  <String Id="CustomizeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="រកមើល" />
+  <String Id="CustomizeDlgDescription" Value="ជ្រើសសមាសភាគដែលត្រូវដំឡើង" />
+  <String Id="CustomizeDlgDiskCost" Value="ទំហំថាស" />
+  <String Id="CustomizeDlgLocationLabel" Value="ថតដំឡើង" />
+  <String Id="CustomizeDlgReset" Value="កំណត់ឡើងវិញ" />
+  <String Id="CustomizeDlgText" Value="ប្រើរូបតំណាងនៅក្បែរឈ្មោះសមាសភាគ ដើម្បីជ្រើសរបៀបដំឡើងសមាសភាគនីមួយៗ។" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ជ្រើសសមាសភាគដែលត្រូវដំឡើង" />
+  <String Id="CustomizeDlgTree" Value="ជ្រើសសមាសភាគដែលត្រូវដំឡើង" />
+  <String Id="DiskCostDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="ទំហំថាស" />
+  <String Id="DiskCostDlgText" Value="ពិនិត្យទំហំទំនេរនៅលើថាសនីមួយៗ និងទំហំដែលត្រូវការសម្រាប់ការដំឡើង។" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ទំហំថាស" />
+  <String Id="DowngradeError" Value="បានដំឡើងកំណែថ្មីជាងរបស់ [ProductName] រួចហើយ។" />
+  <String Id="ErrorDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="ExitDialog_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="ExitDialogDescription" Value="បញ្ចប់" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}បានបញ្ចប់" />
+  <String Id="FatalError_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="បញ្ចប់" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}ប្រតិបត្តិការបានបរាជ័យ" />
+  <String Id="FeaturesDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="ប្ដូរ" />
+  <String Id="FeaturesDlgDescription" Value="ជ្រើសសមាសភាគដែលត្រូវដំឡើង" />
+  <String Id="FeaturesDlgInstall" Value="ដំឡើង" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ជ្រើសសមាសភាគដែលត្រូវដំឡើង" />
+  <String Id="FeaturesDlgTree" Value="ជ្រើសសមាសភាគដែលត្រូវដំឡើង" />
+  <String Id="FilesInUse_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="FilesInUseExit" Value="បិទ" />
+  <String Id="InstallDirDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="ប្ដូរ…" />
+  <String Id="InstallDirDlgDescription" Value="ជ្រើស «បន្ទាប់» ដើម្បីប្រើថតនេះ ឬ «ប្ដូរ» ដើម្បីជ្រើសថតផ្សេង។" />
+  <String Id="InstallDirDlgFolderLabel" Value="ថតដំឡើង" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ថតដំឡើង" />
+  <String Id="InstallScopeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="ប្ដូរ" />
+  <String Id="InstallScopeDlgFolderLabel" Value="ថតដំឡើង" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}ជម្រើស" />
+  <String Id="InvalidDirDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="ជ្រើសថតផ្សេង" />
+  <String Id="LicenseAgreementDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="សូមអានលក្ខខណ្ឌអាជ្ញាបណ្ណដោយប្រុងប្រយ័ត្ន។" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ខ្ញុំយល់ព្រមតាមលក្ខខណ្ឌអាជ្ញាបណ្ណ" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}កិច្ចព្រមព្រៀងអាជ្ញាបណ្ណ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ប្ដូរ" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ប្ដូរ" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ប្ដូរ" />
+  <String Id="MaintenanceTypeDlgDescription" Value="ជម្រើស" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="លុបការដំឡើង" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="លុបការដំឡើង" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="លុបការដំឡើង" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ជួសជុល" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ជួសជុល" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ជួសជុល" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ការថែទាំ" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ការថែទាំ" />
+  <String Id="MsiRMFilesInUse_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="ទំហំថាសទំនេរមិនគ្រប់គ្រាន់ទេ។" />
+  <String Id="OutOfDiskDlgText" Value="ទំហំថាសទំនេរមិនគ្រប់គ្រាន់ទេ។" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ទំហំថាស" />
+  <String Id="OutOfRbDiskDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ទំហំថាសទំនេរមិនគ្រប់គ្រាន់ទេ។" />
+  <String Id="OutOfRbDiskDlgText" Value="ទំហំថាសទំនេរមិនគ្រប់គ្រាន់ទេ។" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ទំហំថាស" />
+  <String Id="PrepareDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="វឌ្ឍនភាពនៃការដំឡើង" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}សូមស្វាគមន៍មកកាន់កម្មវិធីដំឡើង" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1107 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="វឌ្ឍនភាពនៃការដំឡើង" />
+  <String Id="ProgressDlgStatusLabel" Value="ស្ថានភាព" />
+  <String Id="ProgressDlgTextInstalling" Value="វឌ្ឍនភាពនៃការដំឡើង" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}វឌ្ឍនភាពនៃការដំឡើង" />
+  <String Id="ResumeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="ដំឡើង" />
+  <String Id="ResumeDlgInstall" Value="ដំឡើង" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}ការដំឡើង [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="ពេញលេញ" />
+  <String Id="SetupTypeDlgCustomButton" Value="ផ្ទាល់ខ្លួន" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}ជម្រើស" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ធម្មតា" />
+  <String Id="ShortcutName" Value="បង្កើត MSI ពីថត" />
+  <String Id="UITextMenuAbsent" Value="មិនដំឡើង" />
+  <String Id="UITextMenuAdvertise" Value="ដំឡើងពេលត្រូវការ" />
+  <String Id="UITextMenuAllCD" Value="ដំណើរការពីស៊ីឌី" />
+  <String Id="UITextMenuAllLocal" Value="ដំឡើងសមាសភាគ និងសមាសភាគរង" />
+  <String Id="UITextMenuAllNetwork" Value="ដំណើរការពីបណ្ដាញ" />
+  <String Id="UITextMenuCD" Value="ដំណើរការពីស៊ីឌី" />
+  <String Id="UITextMenuLocal" Value="ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="UITextMenuNetwork" Value="ដំណើរការពីបណ្ដាញ" />
+  <String Id="UITextNewFolder" Value="ថតដំឡើង|ថតថ្មី" />
+  <String Id="UITextSelAbsentAbsent" Value="មិនដំឡើង" />
+  <String Id="UITextSelAbsentAdvertise" Value="ដំឡើងពេលត្រូវការ" />
+  <String Id="UITextSelAbsentCD" Value="ដំណើរការពីស៊ីឌី" />
+  <String Id="UITextSelAbsentLocal" Value="ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="UITextSelAbsentNetwork" Value="ដំណើរការពីបណ្ដាញ" />
+  <String Id="UITextSelAdvertiseAbsent" Value="មិនដំឡើង" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="ដំឡើងពេលត្រូវការ" />
+  <String Id="UITextSelAdvertiseCD" Value="ដំណើរការពីស៊ីឌី" />
+  <String Id="UITextSelAdvertiseLocal" Value="ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ដំណើរការពីបណ្ដាញ" />
+  <String Id="UITextSelCDAbsent" Value="មិនដំឡើង" />
+  <String Id="UITextSelCDAdvertise" Value="ដំឡើងពេលត្រូវការ" />
+  <String Id="UITextSelCDCD" Value="ដំណើរការពីស៊ីឌី" />
+  <String Id="UITextSelCDLocal" Value="ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="UITextSelLocalAbsent" Value="មិនដំឡើង" />
+  <String Id="UITextSelLocalAdvertise" Value="ដំឡើងពេលត្រូវការ" />
+  <String Id="UITextSelLocalCD" Value="ដំណើរការពីស៊ីឌី" />
+  <String Id="UITextSelLocalLocal" Value="ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="UITextSelLocalNetwork" Value="ដំណើរការពីបណ្ដាញ" />
+  <String Id="UITextSelNetworkAbsent" Value="មិនដំឡើង" />
+  <String Id="UITextSelNetworkAdvertise" Value="ដំឡើងពេលត្រូវការ" />
+  <String Id="UITextSelNetworkLocal" Value="ដំឡើងលើកុំព្យូទ័រនេះ" />
+  <String Id="UITextSelNetworkNetwork" Value="ដំណើរការពីបណ្ដាញ" />
+  <String Id="UITextVolumeCostAvailable" Value="ទំហំទំនេរ" />
+  <String Id="UITextVolumeCostDifference" Value="ភាពខុសគ្នា" />
+  <String Id="UITextVolumeCostRequired" Value="ត្រូវការ" />
+  <String Id="UITextVolumeCostSize" Value="ទំហំ" />
+  <String Id="UITextVolumeCostVolume" Value="ថាស" />
+  <String Id="UserExit_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="UserExitDescription2" Value="បញ្ចប់" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}បោះបង់" />
+  <String Id="VerifyReadyDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="ប្ដូរ" />
+  <String Id="VerifyReadyDlgInstall" Value="ដំឡើង" />
+  <String Id="VerifyReadyDlgInstallText" Value="ដំឡើង" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}ការដំឡើង [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="លុបការដំឡើង" />
+  <String Id="VerifyReadyDlgRepair" Value="ជួសជុល" />
+  <String Id="WaitForCostingDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="ថយក្រោយ" />
+  <String Id="WelcomeDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="អ្នកជំនួយការនេះនឹងដំឡើង [ProductName] លើឧបករណ៍របស់អ្នក។ សូមអានលក្ខខណ្ឌនៃកិច្ចព្រមព្រៀងអាជ្ញាបណ្ណដោយប្រុងប្រយ័ត្ន។ ជ្រើស «[OptionsButton]» សម្រាប់ការកំណត់បន្ថែម។" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}សូមស្វាគមន៍មកកាន់កម្មវិធីដំឡើង" />
+  <String Id="WelcomeEulaDlg_Title" Value="ការដំឡើង [ProductName]" />
+  <String Id="WixUIBack" Value="ថយក្រោយ" />
+  <String Id="WixUICancel" Value="បោះបង់" />
+  <String Id="WixUIFinish" Value="បញ្ចប់" />
+  <String Id="WixUIIgnore" Value="រំលង" />
+  <String Id="WixUINext" Value="បន្ទាប់" />
+  <String Id="WixUINo" Value="ទេ" />
+  <String Id="WixUIOK" Value="អនុវត្ត" />
+  <String Id="WixUIPrint" Value="បោះពុម្ព" />
+  <String Id="WixUIRetry" Value="ព្យាយាមម្ដងទៀត" />
+  <String Id="WixUIYes" Value="បាទ/ចាស" />
+  <String Id="WaitForCostingDlgText" Value="ទំហំថាស" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}ប្ដូរ" />
+  <String Id="ProgressDlgTextChanging" Value="ប្ដូរ" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}ជួសជុល" />
+  <String Id="ProgressDlgTextRepairing" Value="ជួសជុល" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}លុបការដំឡើង" />
+  <String Id="ProgressDlgTextRemoving" Value="លុបការដំឡើង" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}វឌ្ឍនភាពនៃការដំឡើង" />
+  <String Id="ProgressDlgTextUpdating" Value="វឌ្ឍនភាពនៃការដំឡើង" />
+  <String Id="VerifyReadyDlgChangeText" Value="ប្ដូរ" />
+  <String Id="VerifyReadyDlgRepairText" Value="ជួសជុល" />
+  <String Id="VerifyReadyDlgRemoveText" Value="លុបការដំឡើង" />
+  <String Id="FatalErrorDescription1" Value="ប្រតិបត្តិការបានបរាជ័យ" />
+</WixLocalization>

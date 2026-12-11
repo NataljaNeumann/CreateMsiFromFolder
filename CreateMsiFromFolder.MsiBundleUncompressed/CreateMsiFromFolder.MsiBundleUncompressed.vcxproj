@@ -1,0 +1,56 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{E8E58551-B84A-44B6-990F-9318B4FBC743}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <OutDir>$(MSBuildProjectDirectory)\bin\Win32\$(Configuration)\</OutDir>
+    <IntDir>$(MSBuildProjectDirectory)\obj\Win32\$(Configuration)\</IntDir>
+    <MsiResourceFile>$(IntDir)EmbeddedMsi.rc</MsiResourceFile>
+    <LocalizedMsi Condition="'$(LocalizedMsi)' == ''">$(MSBuildProjectDirectory)\..\CreateMsiFromFolder.Setup\bin\x86\$(Configuration)\CreateMsiFromFolder.Setup.msi</LocalizedMsi>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <WarningLevel>Level4</WarningLevel>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>CMF_STANDALONE_MSI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.MsiBundle;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>comctl32.lib;msi.lib;ole32.lib;shell32.lib;cabinet.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.cpp" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.MsiBundle\MsiLauncher.inl" />
+    <ResourceCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.rc" />
+    <ResourceCompile Include="$(MsiResourceFile)" />
+  </ItemGroup>
+  <Target Name="CheckMsiPayload">
+    <Error Condition="!Exists('$(LocalizedMsi)')" Text="The localized MSI has not been built. Build the Setup project first or pass /p:LocalizedMsi=path-to-msi." />
+  </Target>
+  <Target Name="WriteMsiResource" BeforeTargets="ResourceCompile" DependsOnTargets="CheckMsiPayload">
+    <MakeDir Directories="$(IntDir)" />
+    <!-- Forward slashes keep RC from interpreting Windows path separators as escapes. -->
+    <WriteLinesToFile File="$(MsiResourceFile)"
+                      Lines="103 RCDATA &quot;$([System.String]::Copy('$(LocalizedMsi)').Replace('\','/'))&quot;"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sr-Latn-RS">
+  <String Id="ProductLanguage" Value="9242" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Novija verzija programa [ProductName] je već instalirana." />
+  <String Id="ShortcutName" Value="Napravi MSI iz fascikle" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

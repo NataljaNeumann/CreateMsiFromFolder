@@ -1,0 +1,184 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="mi-NZ" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Tāuta" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="E whakaae ana ahau ki ngā here o te raihana" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Whakaaetanga raihana" />
+  <String Id="BrowseDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Rapua i:" />
+  <String Id="BrowseDlgDescription" Value="Kōwhiria he kōpaki kē" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Waihangatia he kōpaki hōu" />
+  <String Id="BrowseDlgPathLabel" Value="Ingoa kōpaki:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Kōwhiria he kōpaki kē" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Piki kia kotahi te taumata" />
+  <String Id="CancelDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="CancelDlgText" Value="E hiahia ana koe ki te whakakore i te tāutanga?" />
+  <String Id="CustomizeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Tirotiro" />
+  <String Id="CustomizeDlgDescription" Value="Kōwhiria ngā wāhanga hei tāuta." />
+  <String Id="CustomizeDlgDiskCost" Value="Mokowā kōpae e hiahiatia ana" />
+  <String Id="CustomizeDlgLocationLabel" Value="Tauwāhi:" />
+  <String Id="CustomizeDlgReset" Value="Tautuhi anō" />
+  <String Id="CustomizeDlgText" Value="Whakamahia ngā ata hei kōwhiri me pēhea te tāuta i ia wāhanga." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Whakaritea te tāutanga" />
+  <String Id="CustomizeDlgTree" Value="Kōwhiria ngā wāhanga" />
+  <String Id="DiskCostDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Mokowā kōpae e hiahiatia ana" />
+  <String Id="DiskCostDlgText" Value="He iti rawa te mokowā i ngā puku kua tohua. Whātea he wāhi, kōwhiria he wāhanga ruarua ake, he puku kē rānei." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Mokowā kōpae e hiahiatia ana" />
+  <String Id="DowngradeError" Value="Kua tāutatia kētia he putanga hōu ake o [ProductName]." />
+  <String Id="ErrorDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Kōwhiria «Mutu» hei kati i te ruānuku." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Kua oti" />
+  <String Id="FatalError_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Kōwhiria «Mutu» hei kati i te ruānuku." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}I rahua te mahinga" />
+  <String Id="FeaturesDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Huri" />
+  <String Id="FeaturesDlgDescription" Value="Kōwhiria ngā wāhanga hei tāuta." />
+  <String Id="FeaturesDlgInstall" Value="Tāuta" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Kōwhiria ngā wāhanga" />
+  <String Id="FeaturesDlgTree" Value="Kōwhiria ngā wāhanga" />
+  <String Id="FilesInUse_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="FilesInUseExit" Value="Katia" />
+  <String Id="InstallDirDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Huri…" />
+  <String Id="InstallDirDlgDescription" Value="Kōwhiria «Panuku» hei whakamahi i tēnei kōpaki, «Huri» rānei hei kōwhiri kōpaki kē." />
+  <String Id="InstallDirDlgFolderLabel" Value="Kōpaki tāutanga" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Kōpaki tāutanga" />
+  <String Id="InstallScopeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Huri…" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Kōpaki tāutanga" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Mā ngā kaiwhakamahi katoa" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Māku anake" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Momo tāutanga" />
+  <String Id="InvalidDirDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Kōwhiria he kōpaki i te puku paetata." />
+  <String Id="LicenseAgreementDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Āta pānuitia te whakaaetanga raihana." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="E whakaae ana ahau ki ngā here o te raihana" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Whakaaetanga raihana" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Huri" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Hurihia ngā wāhanga kua tāutatia." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Hurihia ngā wāhanga kua tāutatia." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Kōwhiria he mahi mō te tāutanga o nāianei." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Tango" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Tango" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Tangohia a [ProductName] i te pūrere." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Whakatika" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Whakatika" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Whakahokia ngā kōnae kua ngaro, kua hē rānei." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Tiaki" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Tiaki" />
+  <String Id="MsiRMFilesInUse_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="He iti rawa te mokowā i ngā puku kua tohua. Whātea he wāhi, kōwhiria he wāhanga ruarua ake, he puku kē rānei." />
+  <String Id="OutOfDiskDlgText" Value="He iti rawa te mokowā i ngā puku kua tohua. Whātea he wāhi, kōwhiria he wāhanga ruarua ake, he puku kē rānei." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Mokowā kōpae e hiahiatia ana" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Mokowā kōpae e hiahiatia ana" />
+  <String Id="OutOfRbDiskDlgText" Value="He iti rawa te mokowā i ngā puku kua tohua. Whātea he wāhi, kōwhiria he wāhanga ruarua ake, he puku kē rānei." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Mokowā kōpae e hiahiatia ana" />
+  <String Id="PrepareDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="E whakaritea ana te tāutanga." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Nau mai ki te tāutanga o [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1153. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Kauneke tāutanga" />
+  <String Id="ProgressDlgStatusLabel" Value="Tūnga" />
+  <String Id="ProgressDlgTextInstalling" Value="Kauneke tāutanga" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Kauneke tāutanga" />
+  <String Id="ResumeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Kōwhiria te pātene tāuta hei tīmata." />
+  <String Id="ResumeDlgInstall" Value="Tāuta" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Te tāutanga o [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Katoa" />
+  <String Id="SetupTypeDlgCustomButton" Value="Whakarite" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Momo tāutanga" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Noa" />
+  <String Id="ShortcutName" Value="Waihanga MSI mai i te kōpaki" />
+  <String Id="UITextMenuAbsent" Value="Kaua e tāuta i tēnei wāhanga" />
+  <String Id="UITextMenuAdvertise" Value="Tāutatia te wāhanga ina hiahiatia" />
+  <String Id="UITextMenuAllCD" Value="Whakahaerehia te wāhanga mai i te CD" />
+  <String Id="UITextMenuAllLocal" Value="Tāutatia te wāhanga me ōna wāhanga iti ki te puku paetata" />
+  <String Id="UITextMenuAllNetwork" Value="Whakahaerehia te wāhanga mai i te whatunga" />
+  <String Id="UITextMenuCD" Value="Whakahaerehia te wāhanga mai i te CD" />
+  <String Id="UITextMenuLocal" Value="Tāutatia te wāhanga ki te puku paetata" />
+  <String Id="UITextMenuNetwork" Value="Whakahaerehia te wāhanga mai i te whatunga" />
+  <String Id="UITextNewFolder" Value="Kōpaki|Kōpaki hōu" />
+  <String Id="UITextSelAbsentAbsent" Value="Kaua e tāuta i tēnei wāhanga" />
+  <String Id="UITextSelAbsentAdvertise" Value="Tāutatia te wāhanga ina hiahiatia" />
+  <String Id="UITextSelAbsentCD" Value="Whakahaerehia te wāhanga mai i te CD" />
+  <String Id="UITextSelAbsentLocal" Value="Tāutatia te wāhanga ki te puku paetata" />
+  <String Id="UITextSelAbsentNetwork" Value="Whakahaerehia te wāhanga mai i te whatunga" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Kaua e tāuta i tēnei wāhanga" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Tāutatia te wāhanga ina hiahiatia" />
+  <String Id="UITextSelAdvertiseCD" Value="Whakahaerehia te wāhanga mai i te CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Tāutatia te wāhanga ki te puku paetata" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Whakahaerehia te wāhanga mai i te whatunga" />
+  <String Id="UITextSelCDAbsent" Value="Kaua e tāuta i tēnei wāhanga" />
+  <String Id="UITextSelCDAdvertise" Value="Tāutatia te wāhanga ina hiahiatia" />
+  <String Id="UITextSelCDCD" Value="Whakahaerehia te wāhanga mai i te CD" />
+  <String Id="UITextSelCDLocal" Value="Tāutatia te wāhanga ki te puku paetata" />
+  <String Id="UITextSelChildCostNeg" Value="Ka whakawātea tēnei wāhanga i te [1]." />
+  <String Id="UITextSelChildCostPos" Value="Me [1] te mokowā mō tēnei wāhanga." />
+  <String Id="UITextSelLocalAbsent" Value="Kaua e tāuta i tēnei wāhanga" />
+  <String Id="UITextSelLocalAdvertise" Value="Tāutatia te wāhanga ina hiahiatia" />
+  <String Id="UITextSelLocalCD" Value="Whakahaerehia te wāhanga mai i te CD" />
+  <String Id="UITextSelLocalLocal" Value="Tāutatia te wāhanga ki te puku paetata" />
+  <String Id="UITextSelLocalNetwork" Value="Whakahaerehia te wāhanga mai i te whatunga" />
+  <String Id="UITextSelNetworkAbsent" Value="Kaua e tāuta i tēnei wāhanga" />
+  <String Id="UITextSelNetworkAdvertise" Value="Tāutatia te wāhanga ina hiahiatia" />
+  <String Id="UITextSelNetworkLocal" Value="Tāutatia te wāhanga ki te puku paetata" />
+  <String Id="UITextSelNetworkNetwork" Value="Whakahaerehia te wāhanga mai i te whatunga" />
+  <String Id="UITextVolumeCostAvailable" Value="Mokowā wātea" />
+  <String Id="UITextVolumeCostDifference" Value="Rerekētanga" />
+  <String Id="UITextVolumeCostRequired" Value="Mokowā e hiahiatia ana" />
+  <String Id="UITextVolumeCostSize" Value="Raukaha" />
+  <String Id="UITextVolumeCostVolume" Value="Puku" />
+  <String Id="UserExit_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="UserExitDescription2" Value="Kōwhiria «Mutu» hei kati i te ruānuku." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Whakakore" />
+  <String Id="VerifyReadyDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Huri" />
+  <String Id="VerifyReadyDlgInstall" Value="Tāuta" />
+  <String Id="VerifyReadyDlgInstallText" Value="Kōwhiria te pātene tāuta hei tīmata." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Te tāutanga o [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Tango" />
+  <String Id="VerifyReadyDlgRepair" Value="Whakatika" />
+  <String Id="WaitForCostingDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Hoki" />
+  <String Id="WelcomeDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Ka tāuta tēnei ruānuku i a [ProductName]. Kōwhiria «Panuku» kia haere tonu." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Nau mai ki te tāutanga o [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Te tāutanga o [ProductName]" />
+  <String Id="WixUIBack" Value="Hoki" />
+  <String Id="WixUICancel" Value="Whakakore" />
+  <String Id="WixUIFinish" Value="Mutu" />
+  <String Id="WixUIIgnore" Value="Waiho" />
+  <String Id="WixUINext" Value="Panuku" />
+  <String Id="WixUINo" Value="Kāo" />
+  <String Id="WixUIOK" Value="Ka pai" />
+  <String Id="WixUIPrint" Value="Tā" />
+  <String Id="WixUIRetry" Value="Ngana anō" />
+  <String Id="WixUIYes" Value="Āe" />
+  <String Id="WaitForCostingDlgText" Value="E tātaihia ana te mokowā e hiahiatia ana…" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}E hurihia ana a [ProductName]" />
+  <String Id="ProgressDlgTextChanging" Value="E hurihia ana a [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}E whakatikahia ana a [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="E whakatikahia ana a [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}E tangohia ana a [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="E tangohia ana a [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}E whakahōutia ana a [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="E whakahōutia ana a [ProductName]" />
+  <String Id="VerifyReadyDlgChangeText" Value="Kōwhiria «Huri» hei whakamahi i ngā panonitanga." />
+  <String Id="VerifyReadyDlgRepairText" Value="Kōwhiria te pātene whakatika kia haere tonu." />
+  <String Id="VerifyReadyDlgRemoveText" Value="Kōwhiria te pātene tango kia haere tonu." />
+  <String Id="FatalErrorDescription1" Value="I mutu te tāutanga nā tētahi hapa. Whakahaerehia anō te ruānuku kia ngana anō." />
+</WixLocalization>

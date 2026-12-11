@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="en-US">
+  <String Id="ProductLanguage" Overridable="yes" Value="1033" />
+  <String Id="ProductCodepage" Overridable="yes" Value="1252" />
+  <String Id="DowngradeError" Overridable="yes" Value="A newer version of [ProductName] has already been installed." />
+  <String Id="ShortcutName" Overridable="yes" Value="Create Msi From Folder" />
+  <String Id="LicenseRtf" Overridable="yes" Value="license.rtf" />
+</WixLocalization>

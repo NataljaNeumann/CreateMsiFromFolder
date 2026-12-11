@@ -1,0 +1,224 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="tg-Cyrl-TJ" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Насби [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Танзимоти иловагӣ" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Барои ҳамаи корбарон" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Танҳо барои ман" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Насб кардан" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ман шартҳои иҷозатномаро қабул мекунам" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Созишномаи иҷозатнома" />
+  <String Id="BrowseDlg_Title" Value="Насби [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Ҷустуҷӯ дар:" />
+  <String Id="BrowseDlgDescription" Value="Барои файлҳо ҷузвдонеро интихоб кунед." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Сохтани ҷузвдони нав" />
+  <String Id="BrowseDlgPathLabel" Value="Номи ҷузвдон:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Ҷузвдони дигарро интихоб кунед" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Як зина боло" />
+  <String Id="CancelDlg_Title" Value="Насби [ProductName]" />
+  <String Id="CancelDlgText" Value="Насбро бекор мекунед?" />
+  <String Id="CustomizeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Ҷустуҷӯ" />
+  <String Id="CustomizeDlgDescription" Value="Ҷузъҳо ва тарзи насби онҳоро интихоб кунед." />
+  <String Id="CustomizeDlgDiskCost" Value="Ҷойи диск" />
+  <String Id="CustomizeDlgLocationLabel" Value="Ҷойгиршавӣ:" />
+  <String Id="CustomizeDlgReset" Value="Аз нав танзим кардан" />
+  <String Id="CustomizeDlgText" Value="Бо нишонаҳо тарзи насби ҳар ҷузъро интихоб кунед." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Мутобиқ кардани насб" />
+  <String Id="CustomizeDlgTree" Value="Ҷузъҳои дастрас" />
+  <String Id="DiskCostDlg_Title" Value="Насби [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Ҷой барои ҷузъҳои интихобшуда" />
+  <String Id="DiskCostDlgText" Value="Дар дискҳои нишондодашуда ҷой кам аст. Ҷой холӣ кунед, ҷузъҳои камтар ё диски дигарро интихоб кунед." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Ҷойи зарурии диск" />
+  <String Id="DowngradeError" Value="Нусхаи навтари [ProductName] аллакай насб шудааст." />
+  <String Id="ErrorDlg_Title" Value="Насби [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Насби [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Барои бастани ёвар «Анҷом»-ро интихоб кунед." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Анҷом ёфт" />
+  <String Id="FatalError_Title" Value="Насби [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Насб бо сабаби хато қатъ шуд. Барои кӯшиши дубора ёварро иҷро кунед." />
+  <String Id="FatalErrorDescription2" Value="Барои бастани ёвар «Анҷом»-ро интихоб кунед." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Амал ноком шуд" />
+  <String Id="FeaturesDlg_Title" Value="Насби [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Тағйир додан" />
+  <String Id="FeaturesDlgDescription" Value="Ҷузъҳои насбшавандаро интихоб кунед." />
+  <String Id="FeaturesDlgInstall" Value="Насб кардан" />
+  <String Id="FeaturesDlgItemDescription" Value="Шарҳи ҷузъ" />
+  <String Id="FeaturesDlgItemSize" Value="Андозаи ҷузъ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Ҷузъҳоро интихоб кунед" />
+  <String Id="FeaturesDlgTree" Value="Ҷузъҳои дастрас" />
+  <String Id="FilesInUse_Title" Value="Насби [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Барномаҳои дигар файлҳои навшавандаро истифода мебаранд." />
+  <String Id="FilesInUseExit" Value="Пӯшидан" />
+  <String Id="FilesInUseText" Value="Барномаҳои рӯйхатро пӯшед ва «Аз нав кӯшидан»-ро интихоб кунед." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Файлҳои дар истифода" />
+  <String Id="InstallDirDlg_Title" Value="Насби [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Иваз..." />
+  <String Id="InstallDirDlgDescription" Value="Барои ин ҷузвдон «Баъдӣ» ва барои ҷузвдони дигар «Иваз»-ро интихоб кунед." />
+  <String Id="InstallDirDlgFolderLabel" Value="Ҷузвдони насб" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Ҷузвдони насб" />
+  <String Id="InstallScopeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Иваз..." />
+  <String Id="InstallScopeDlgDescription" Value="Кӣ метавонад барномаро истифода барад?" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Ҷузвдони насб" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Барои ҳамаи корбарон" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Барои ҳамаи корбарон" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Барои ҳамаи корбарон" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Танҳо барои ман" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Танҳо барои ман" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Корбарон ва ҷузвдони насб" />
+  <String Id="InvalidDirDlg_Title" Value="Насби [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Ҷузвдонеро дар диски маҳаллӣ интихоб кунед." />
+  <String Id="LicenseAgreementDlg_Title" Value="Насби [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Созишномаи иҷозатномаро бодиққат хонед." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ман шартҳои иҷозатномаро қабул мекунам" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Созишномаи иҷозатнома" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Тағйир додан" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Ҷузъҳои насбшударо тағйир диҳед." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Ҷузъе барои интихоби алоҳида нест." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Ҷузъҳои насбшударо тағйир диҳед." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Амалеро барои насби ҷорӣ интихоб кунед." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Ҳазф кардан" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Ҳазф кардан" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="[ProductName]-ро аз дастгоҳ ҳазф кунед." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Таъмир кардан" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Таъмир кардан" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Файлҳо ва танзимоти гумшуда ё осебдидаро барқарор кунед." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Нигоҳдорӣ" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Дар ин ҷо метавонед [ProductName]-ро тағйир диҳед, таъмир ё ҳазф кунед. «Баъдӣ»-ро интихоб кунед." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Нигоҳдории [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Насби [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Барномаҳои дигар файлҳои навшавандаро истифода мебаранд." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Барномаҳоро кушода гузоред ва компютерро баъдтар аз нав оғоз кунед." />
+  <String Id="MsiRMFilesInUseText" Value="Барномаҳои дигар файлҳои навшавандаро истифода мебаранд." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Файлҳои дар истифода" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Барномаҳоро пӯшед ва пас аз насб барои боз кардани онҳо кӯшиш кунед." />
+  <String Id="OutOfDiskDlg_Title" Value="Насби [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Дар диск ҷой намерасад" />
+  <String Id="OutOfDiskDlgText" Value="Дар дискҳои нишондодашуда ҷой кам аст. Ҷой холӣ кунед, ҷузъҳои камтар ё диски дигарро интихоб кунед." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Дар диск ҷой намерасад" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Насби [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Дар диск ҷой намерасад" />
+  <String Id="OutOfRbDiskDlgText" Value="Дар дискҳои нишондодашуда ҷой кам аст. Ҷой холӣ кунед, ҷузъҳои камтар ё диски дигарро интихоб кунед." />
+  <String Id="OutOfRbDiskDlgText2" Value="Метавонед бозгардониро хомӯш кунед. Агар насб қатъ шавад, ҳолати пешина барқарор намешавад. Агар хавфро қабул кунед, «Ҳа»-ро интихоб кунед." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Дар диск ҷой намерасад" />
+  <String Id="PrepareDlg_Title" Value="Насби [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Насб омода мешавад." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Ба насби [ProductName] хуш омадед" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="ProductLanguage" Value="1064" />
+  <String Id="ProgressDlg_Title" Value="Насби [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Раванди насб" />
+  <String Id="ProgressDlgStatusLabel" Value="Ҳолат" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] тағйир дода мешавад" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] насб мешавад" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] ҳазф мешавад" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] таъмир мешавад" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] навсозӣ мешавад" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] тағйир дода мешавад" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] насб мешавад" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] ҳазф мешавад" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] таъмир мешавад" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] навсозӣ мешавад" />
+  <String Id="ProgressTextCreateShortcuts" Value="Миёнабурҳо сохта мешаванд" />
+  <String Id="ProgressTextInstallFiles" Value="Файлҳо нусхабардорӣ мешаванд" />
+  <String Id="ProgressTextRemoveFiles" Value="Файлҳо ҳазф мешаванд" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Миёнабурҳо ҳазф мешаванд" />
+  <String Id="ResumeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Барои идома тугмаи насбро пахш кунед." />
+  <String Id="ResumeDlgInstall" Value="Насб кардан" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Идомаи насби [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Пурра" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Ҳамаи ҷузъҳои дастрасро насб кунед." />
+  <String Id="SetupTypeDlgCompleteText" Value="Ҳамаи ҷузъҳои дастрасро насб кунед." />
+  <String Id="SetupTypeDlgCustomButton" Value="Фармоишӣ" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Ҷузъҳои лозимро интихоб кунед." />
+  <String Id="SetupTypeDlgCustomText" Value="Ҷузъҳои лозимро интихоб кунед." />
+  <String Id="SetupTypeDlgDescription" Value="Навъи насбро интихоб кунед." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Навъи насб" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Маъмулӣ" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Ҷузъҳои маъмулиро насб кунед." />
+  <String Id="SetupTypeDlgTypicalText" Value="Ҷузъҳои маъмулиро насб кунед." />
+  <String Id="ShortcutName" Value="Сохтани MSI аз ҷузвдон" />
+  <String Id="UITextMenuAbsent" Value="Ин ҷузъро насб накунед" />
+  <String Id="UITextMenuAdvertise" Value="Ҳангоми зарурат насб кунед" />
+  <String Id="UITextMenuAllCD" Value="Ҷузъ ва зерҷузъҳоро аз CD иҷро кунед" />
+  <String Id="UITextMenuAllLocal" Value="Ҷузъ ва зерҷузъҳоро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextMenuAllNetwork" Value="Ҷузъ ва зерҷузъҳоро аз шабака иҷро кунед" />
+  <String Id="UITextMenuCD" Value="Ҷузъро аз CD иҷро кунед" />
+  <String Id="UITextMenuLocal" Value="Ҷузъро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextMenuNetwork" Value="Ҷузъро аз шабака иҷро кунед" />
+  <String Id="UITextNewFolder" Value="Ҷузвдон|Ҷузвдони нав" />
+  <String Id="UITextScriptInProgress" Value="Маълумоти насб ҷамъоварӣ мешавад..." />
+  <String Id="UITextSelAbsentAbsent" Value="Ин ҷузъро насб накунед" />
+  <String Id="UITextSelAbsentAdvertise" Value="Ҳангоми зарурат насб кунед" />
+  <String Id="UITextSelAbsentCD" Value="Ҷузъро аз CD иҷро кунед" />
+  <String Id="UITextSelAbsentLocal" Value="Ҷузъро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextSelAbsentNetwork" Value="Ҷузъро аз шабака иҷро кунед" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Ин ҷузъро насб накунед" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Ҳангоми зарурат насб кунед" />
+  <String Id="UITextSelAdvertiseCD" Value="Ҷузъро аз CD иҷро кунед" />
+  <String Id="UITextSelAdvertiseLocal" Value="Ҷузъро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Ҷузъро аз шабака иҷро кунед" />
+  <String Id="UITextSelCDAbsent" Value="Ин ҷузъро насб накунед" />
+  <String Id="UITextSelCDAdvertise" Value="Ҳангоми зарурат насб кунед" />
+  <String Id="UITextSelCDCD" Value="Ҷузъро аз CD иҷро кунед" />
+  <String Id="UITextSelCDLocal" Value="Ҷузъро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextSelChildCostNeg" Value="Ин ҷузъ [1] ҷойи дискро холӣ мекунад." />
+  <String Id="UITextSelChildCostPos" Value="Ба ин ҷузъ [1] ҷойи диск лозим аст." />
+  <String Id="UITextSelCostPending" Value="Ҷойи зарурӣ барои ҷузъ ҳисоб мешавад..." />
+  <String Id="UITextSelLocalAbsent" Value="Ин ҷузъро насб накунед" />
+  <String Id="UITextSelLocalAdvertise" Value="Ҳангоми зарурат насб кунед" />
+  <String Id="UITextSelLocalCD" Value="Ҷузъро аз CD иҷро кунед" />
+  <String Id="UITextSelLocalLocal" Value="Ҷузъро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextSelLocalNetwork" Value="Ҷузъро аз шабака иҷро кунед" />
+  <String Id="UITextSelNetworkAbsent" Value="Ин ҷузъро насб накунед" />
+  <String Id="UITextSelNetworkAdvertise" Value="Ҳангоми зарурат насб кунед" />
+  <String Id="UITextSelNetworkLocal" Value="Ҷузъро дар диски маҳаллӣ насб кунед" />
+  <String Id="UITextSelNetworkNetwork" Value="Ҷузъро аз шабака иҷро кунед" />
+  <String Id="UITextVolumeCostAvailable" Value="Ҷойи холӣ" />
+  <String Id="UITextVolumeCostDifference" Value="Фарқ" />
+  <String Id="UITextVolumeCostRequired" Value="Ҷойи зарурӣ" />
+  <String Id="UITextVolumeCostSize" Value="Ғунҷоиш" />
+  <String Id="UITextVolumeCostVolume" Value="Диск" />
+  <String Id="UserExit_Title" Value="Насби [ProductName]" />
+  <String Id="UserExitDescription1" Value="Ҳангоми омодагӣ ба насби [ProductName] ёварро аз нав иҷро кунед." />
+  <String Id="UserExitDescription2" Value="Барои бастани ёвар «Анҷом»-ро интихоб кунед." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Насб бекор шуд" />
+  <String Id="VerifyReadyDlg_Title" Value="Насби [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Тағйир додан" />
+  <String Id="VerifyReadyDlgChangeText" Value="Барои татбиқи танзимот «Тағйир додан»-ро интихоб кунед." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Барои тағйири [ProductName] омода" />
+  <String Id="VerifyReadyDlgInstall" Value="Насб кардан" />
+  <String Id="VerifyReadyDlgInstallText" Value="Барои оғоз тугмаи насбро пахш кунед." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Барои насби [ProductName] омода" />
+  <String Id="VerifyReadyDlgRemove" Value="Ҳазф кардан" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Барои идома тугмаи ҳазфро пахш кунед." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Барои ҳазфи [ProductName] омода" />
+  <String Id="VerifyReadyDlgRepair" Value="Таъмир кардан" />
+  <String Id="VerifyReadyDlgRepairText" Value="Барои идома тугмаи таъмирро пахш кунед." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Барои таъмири [ProductName] омода" />
+  <String Id="VerifyReadyDlgUpdate" Value="Навсозӣ кардан" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Барои насби нусхаи нав «Навсозӣ кардан»-ро интихоб кунед." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Барои навсозии [ProductName] омода" />
+  <String Id="WaitForCostingDlg_Title" Value="Насби [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Бозгашт" />
+  <String Id="WaitForCostingDlgText" Value="Ҷойи зарурии диск ҳисоб мешавад..." />
+  <String Id="WelcomeDlg_Title" Value="Насби [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Ёвар [ProductName]-ро насб мекунад. Барои идома «Баъдӣ»-ро интихоб кунед." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Ба насби [ProductName] хуш омадед" />
+  <String Id="WelcomeEulaDlg_Title" Value="Насби [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Барои навсозии [ProductName] «Баъдӣ»-ро интихоб кунед." />
+  <String Id="WixUIBack" Value="Бозгашт" />
+  <String Id="WixUICancel" Value="Бекор кардан" />
+  <String Id="WixUIFinish" Value="Анҷом" />
+  <String Id="WixUIIgnore" Value="Гузарондан" />
+  <String Id="WixUINext" Value="Баъдӣ" />
+  <String Id="WixUINo" Value="Не" />
+  <String Id="WixUIOK" Value="Хуб" />
+  <String Id="WixUIPrint" Value="Чоп кардан" />
+  <String Id="WixUIRetry" Value="Аз нав кӯшидан" />
+  <String Id="WixUIYes" Value="Ҳа" />
+</WixLocalization>

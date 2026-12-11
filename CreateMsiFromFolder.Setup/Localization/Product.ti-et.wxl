@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ti-ET" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ትኸል" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ንውዕላት ፍቓድ እቕበል ኣለኹ" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ስምምዕ ፍቓድ" />
+  <String Id="BrowseDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="ድለ" />
+  <String Id="BrowseDlgDescription" Value="ካልእ ኣቃፊ ምረጽ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ሓድሽ ኣቃፊ" />
+  <String Id="BrowseDlgPathLabel" Value="ስም ኣቃፊ" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}ካልእ ኣቃፊ ምረጽ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ንላዕሊ" />
+  <String Id="CancelDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="CancelDlgText" Value="ምትካል ክትስርዝ ትደሊ ዲኻ?" />
+  <String Id="CustomizeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="ድለ" />
+  <String Id="CustomizeDlgDescription" Value="ዝትከሉ ክፍልታት ምረጽ" />
+  <String Id="CustomizeDlgDiskCost" Value="ቦታ ዲስክ" />
+  <String Id="CustomizeDlgLocationLabel" Value="ናይ ምትካል ኣቃፊ" />
+  <String Id="CustomizeDlgReset" Value="መልስ" />
+  <String Id="CustomizeDlgText" Value="ኣገባብ ምትካል ንምምራጽ ኣብ ጎድኒ ነፍሲ ወከፍ ክፍሊ ዘሎ ምልክት ተጠቐም።" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ዝትከሉ ክፍልታት ምረጽ" />
+  <String Id="CustomizeDlgTree" Value="ዝትከሉ ክፍልታት ምረጽ" />
+  <String Id="DiskCostDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="ቦታ ዲስክ" />
+  <String Id="DiskCostDlgText" Value="ኣብ ነፍሲ ወከፍ ዲስክ ዘሎ ነጻ ቦታን ዘድሊ ቦታን ርአ።" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ቦታ ዲስክ" />
+  <String Id="DowngradeError" Value="ዝሓደሰ ስሪት [ProductName] ኣቐዲሙ ተተኺሉ ኣሎ።" />
+  <String Id="ErrorDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="ExitDialog_Title" Value="ምትካል [ProductName]" />
+  <String Id="ExitDialogDescription" Value="ወድእ" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}ተዛዚሙ" />
+  <String Id="FatalError_Title" Value="ምትካል [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="ወድእ" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}እቲ ተግባር ኣይተዓወተን" />
+  <String Id="FeaturesDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="ቀይር" />
+  <String Id="FeaturesDlgDescription" Value="ዝትከሉ ክፍልታት ምረጽ" />
+  <String Id="FeaturesDlgInstall" Value="ትኸል" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ዝትከሉ ክፍልታት ምረጽ" />
+  <String Id="FeaturesDlgTree" Value="ዝትከሉ ክፍልታት ምረጽ" />
+  <String Id="FilesInUse_Title" Value="ምትካል [ProductName]" />
+  <String Id="FilesInUseExit" Value="ዕጾ" />
+  <String Id="InstallDirDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="ቀይር…" />
+  <String Id="InstallDirDlgDescription" Value="ነዚ ኣቃፊ ንምጥቃም «ቀጽል»፣ ካልእ ንምምራጽ «ቀይር» ምረጽ።" />
+  <String Id="InstallDirDlgFolderLabel" Value="ናይ ምትካል ኣቃፊ" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ናይ ምትካል ኣቃፊ" />
+  <String Id="InstallScopeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="ቀይር" />
+  <String Id="InstallScopeDlgFolderLabel" Value="ናይ ምትካል ኣቃፊ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}ኣማራጺታት" />
+  <String Id="InvalidDirDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="ካልእ ኣቃፊ ምረጽ" />
+  <String Id="LicenseAgreementDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="ውዕላት ፍቓድ ብጥንቃቐ ኣንብብ።" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ንውዕላት ፍቓድ እቕበል ኣለኹ" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ስምምዕ ፍቓድ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ቀይር" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ቀይር" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ቀይር" />
+  <String Id="MaintenanceTypeDlgDescription" Value="ኣማራጺታት" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="ኣውጽእ" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="ኣውጽእ" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ኣውጽእ" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ኣዐሪ" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ኣዐሪ" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ኣዐሪ" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ጽገና" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ጽገና" />
+  <String Id="MsiRMFilesInUse_Title" Value="ምትካል [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="ኣብ ዲስክ እኹል ነጻ ቦታ የለን።" />
+  <String Id="OutOfDiskDlgText" Value="ኣብ ዲስክ እኹል ነጻ ቦታ የለን።" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ቦታ ዲስክ" />
+  <String Id="OutOfRbDiskDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ኣብ ዲስክ እኹል ነጻ ቦታ የለን።" />
+  <String Id="OutOfRbDiskDlgText" Value="ኣብ ዲስክ እኹል ነጻ ቦታ የለን።" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ቦታ ዲስክ" />
+  <String Id="PrepareDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="ገስጋስ ምትካል" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}እንቋዕ ናብ ሓጋዚ ምትካል ብደሓን መጻእካ" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1139 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="ገስጋስ ምትካል" />
+  <String Id="ProgressDlgStatusLabel" Value="ኩነታት" />
+  <String Id="ProgressDlgTextInstalling" Value="ገስጋስ ምትካል" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}ገስጋስ ምትካል" />
+  <String Id="ResumeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="ትኸል" />
+  <String Id="ResumeDlgInstall" Value="ትኸል" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}ምትካል [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="ምሉእ" />
+  <String Id="SetupTypeDlgCustomButton" Value="ብምርጫ" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}ኣማራጺታት" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ንቡር" />
+  <String Id="ShortcutName" Value="ካብ ኣቃፊ MSI ፍጠር" />
+  <String Id="UITextMenuAbsent" Value="ኣይትትከል" />
+  <String Id="UITextMenuAdvertise" Value="ምስ ኣድለየ ትኸል" />
+  <String Id="UITextMenuAllCD" Value="ካብ ሲዲ ኣስርሕ" />
+  <String Id="UITextMenuAllLocal" Value="ክፍልን ንኡሳን ክፍልታቱን ትኸል" />
+  <String Id="UITextMenuAllNetwork" Value="ካብ መርበብ ኣስርሕ" />
+  <String Id="UITextMenuCD" Value="ካብ ሲዲ ኣስርሕ" />
+  <String Id="UITextMenuLocal" Value="ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="UITextMenuNetwork" Value="ካብ መርበብ ኣስርሕ" />
+  <String Id="UITextNewFolder" Value="ናይ ምትካል ኣቃፊ|ሓድሽ ኣቃፊ" />
+  <String Id="UITextSelAbsentAbsent" Value="ኣይትትከል" />
+  <String Id="UITextSelAbsentAdvertise" Value="ምስ ኣድለየ ትኸል" />
+  <String Id="UITextSelAbsentCD" Value="ካብ ሲዲ ኣስርሕ" />
+  <String Id="UITextSelAbsentLocal" Value="ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="UITextSelAbsentNetwork" Value="ካብ መርበብ ኣስርሕ" />
+  <String Id="UITextSelAdvertiseAbsent" Value="ኣይትትከል" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="ምስ ኣድለየ ትኸል" />
+  <String Id="UITextSelAdvertiseCD" Value="ካብ ሲዲ ኣስርሕ" />
+  <String Id="UITextSelAdvertiseLocal" Value="ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ካብ መርበብ ኣስርሕ" />
+  <String Id="UITextSelCDAbsent" Value="ኣይትትከል" />
+  <String Id="UITextSelCDAdvertise" Value="ምስ ኣድለየ ትኸል" />
+  <String Id="UITextSelCDCD" Value="ካብ ሲዲ ኣስርሕ" />
+  <String Id="UITextSelCDLocal" Value="ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="UITextSelLocalAbsent" Value="ኣይትትከል" />
+  <String Id="UITextSelLocalAdvertise" Value="ምስ ኣድለየ ትኸል" />
+  <String Id="UITextSelLocalCD" Value="ካብ ሲዲ ኣስርሕ" />
+  <String Id="UITextSelLocalLocal" Value="ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="UITextSelLocalNetwork" Value="ካብ መርበብ ኣስርሕ" />
+  <String Id="UITextSelNetworkAbsent" Value="ኣይትትከል" />
+  <String Id="UITextSelNetworkAdvertise" Value="ምስ ኣድለየ ትኸል" />
+  <String Id="UITextSelNetworkLocal" Value="ኣብዚ ኮምፒዩተር ትኸል" />
+  <String Id="UITextSelNetworkNetwork" Value="ካብ መርበብ ኣስርሕ" />
+  <String Id="UITextVolumeCostAvailable" Value="ነጻ ቦታ" />
+  <String Id="UITextVolumeCostDifference" Value="ፍልልይ" />
+  <String Id="UITextVolumeCostRequired" Value="ዘድሊ" />
+  <String Id="UITextVolumeCostSize" Value="ዓቐን" />
+  <String Id="UITextVolumeCostVolume" Value="ዲስክ" />
+  <String Id="UserExit_Title" Value="ምትካል [ProductName]" />
+  <String Id="UserExitDescription2" Value="ወድእ" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}ሰርዝ" />
+  <String Id="VerifyReadyDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="ቀይር" />
+  <String Id="VerifyReadyDlgInstall" Value="ትኸል" />
+  <String Id="VerifyReadyDlgInstallText" Value="ትኸል" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}ምትካል [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="ኣውጽእ" />
+  <String Id="VerifyReadyDlgRepair" Value="ኣዐሪ" />
+  <String Id="WaitForCostingDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="ተመለስ" />
+  <String Id="WelcomeDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="እዚ ሓጋዚ [ProductName] ኣብ መሳርሒኻ ክተክል እዩ።" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}እንቋዕ ናብ ሓጋዚ ምትካል ብደሓን መጻእካ" />
+  <String Id="WelcomeEulaDlg_Title" Value="ምትካል [ProductName]" />
+  <String Id="WixUIBack" Value="ተመለስ" />
+  <String Id="WixUICancel" Value="ሰርዝ" />
+  <String Id="WixUIFinish" Value="ወድእ" />
+  <String Id="WixUIIgnore" Value="ሕለፍ" />
+  <String Id="WixUINext" Value="ቀጽል" />
+  <String Id="WixUINo" Value="ኣይፋል" />
+  <String Id="WixUIOK" Value="ተግብር" />
+  <String Id="WixUIPrint" Value="ሕተም" />
+  <String Id="WixUIRetry" Value="ደጊም ፈትን" />
+  <String Id="WixUIYes" Value="እወ" />
+  <String Id="WaitForCostingDlgText" Value="ቦታ ዲስክ" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}ቀይር" />
+  <String Id="ProgressDlgTextChanging" Value="ቀይር" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}ኣዐሪ" />
+  <String Id="ProgressDlgTextRepairing" Value="ኣዐሪ" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}ኣውጽእ" />
+  <String Id="ProgressDlgTextRemoving" Value="ኣውጽእ" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}ገስጋስ ምትካል" />
+  <String Id="ProgressDlgTextUpdating" Value="ገስጋስ ምትካል" />
+  <String Id="VerifyReadyDlgChangeText" Value="ቀይር" />
+  <String Id="VerifyReadyDlgRepairText" Value="ኣዐሪ" />
+  <String Id="VerifyReadyDlgRemoveText" Value="ኣውጽእ" />
+  <String Id="FatalErrorDescription1" Value="እቲ ተግባር ኣይተዓወተን" />
+</WixLocalization>

@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="tr-TR">
+  <String Id="ProductLanguage" Value="1055" />
+  <String Id="ProductCodepage" Value="1254" />
+  <String Id="DowngradeError" Value="[ProductName] uygulamasının daha yeni bir sürümü zaten yüklü." />
+  <String Id="ShortcutName" Value="Klasörden MSI oluştur" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

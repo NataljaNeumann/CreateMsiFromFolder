@@ -1,0 +1,184 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="la" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Installare" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Condiciones licentiae accipio" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Pactum licentiae" />
+  <String Id="BrowseDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Quaere in:" />
+  <String Id="BrowseDlgDescription" Value="Aliud directorium elige" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Novum directorium crea" />
+  <String Id="BrowseDlgPathLabel" Value="Nomen directorii:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Aliud directorium elige" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Unum gradum ascende" />
+  <String Id="CancelDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="CancelDlgText" Value="Visne installationem interrumpere?" />
+  <String Id="CustomizeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Explorare" />
+  <String Id="CustomizeDlgDescription" Value="Partes instituendas elige." />
+  <String Id="CustomizeDlgDiskCost" Value="Spatium disci necessarium" />
+  <String Id="CustomizeDlgLocationLabel" Value="Locus:" />
+  <String Id="CustomizeDlgReset" Value="Restitue" />
+  <String Id="CustomizeDlgText" Value="Signis utere ut modum institutionis cuiusque partis eligas." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Institutionem compone" />
+  <String Id="CustomizeDlgTree" Value="Partes elige" />
+  <String Id="DiskCostDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Spatium disci necessarium" />
+  <String Id="DiskCostDlgText" Value="Spatium in discis notatis deest. Spatium libera, partes pauciores elige aut alium discum adhibe." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Spatium disci necessarium" />
+  <String Id="DowngradeError" Value="Recentior versio [ProductName] iam instituta est." />
+  <String Id="ErrorDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Installatio [ProductName]" />
+  <String Id="ExitDialogDescription" Value="«Perfice» preme ut adiutorem claudas." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Perfectum est" />
+  <String Id="FatalError_Title" Value="Installatio [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="«Perfice» preme ut adiutorem claudas." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Operatio non successit" />
+  <String Id="FeaturesDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Muta" />
+  <String Id="FeaturesDlgDescription" Value="Partes instituendas elige." />
+  <String Id="FeaturesDlgInstall" Value="Installare" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Partes elige" />
+  <String Id="FeaturesDlgTree" Value="Partes elige" />
+  <String Id="FilesInUse_Title" Value="Installatio [ProductName]" />
+  <String Id="FilesInUseExit" Value="Claudere" />
+  <String Id="InstallDirDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Muta…" />
+  <String Id="InstallDirDlgDescription" Value="«Porro» preme ut hoc directorio utaris, aut «Muta» ut aliud eligas." />
+  <String Id="InstallDirDlgFolderLabel" Value="Directorium installationis" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Directorium installationis" />
+  <String Id="InstallScopeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Muta…" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Directorium installationis" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Omnibus usoribus" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Mihi tantum" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Genus institutionis" />
+  <String Id="InvalidDirDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Directorium in disco locali elige." />
+  <String Id="LicenseAgreementDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Pactum licentiae diligenter lege." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Condiciones licentiae accipio" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Pactum licentiae" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Muta" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Partes institutas muta." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Partes institutas muta." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Quid de institutione praesenti agendum sit elige." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Removere" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Removere" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="[ProductName] ex instrumento remove." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Reparare" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Reparare" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Fasciculos deperditos aut corruptos restitue." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Conservatio" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Conservatio" />
+  <String Id="MsiRMFilesInUse_Title" Value="Installatio [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Spatium in discis notatis deest. Spatium libera, partes pauciores elige aut alium discum adhibe." />
+  <String Id="OutOfDiskDlgText" Value="Spatium in discis notatis deest. Spatium libera, partes pauciores elige aut alium discum adhibe." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Spatium disci necessarium" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Spatium disci necessarium" />
+  <String Id="OutOfRbDiskDlgText" Value="Spatium in discis notatis deest. Spatium libera, partes pauciores elige aut alium discum adhibe." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Spatium disci necessarium" />
+  <String Id="PrepareDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Institutio paratur." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Salve in institutione [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 118. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Progressus installationis" />
+  <String Id="ProgressDlgStatusLabel" Value="Status" />
+  <String Id="ProgressDlgTextInstalling" Value="Progressus installationis" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Progressus installationis" />
+  <String Id="ResumeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Pulsante institutionis utere ut incipias." />
+  <String Id="ResumeDlgInstall" Value="Installare" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Installatio [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Plena" />
+  <String Id="SetupTypeDlgCustomButton" Value="Composita" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Genus institutionis" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Usitata" />
+  <String Id="ShortcutName" Value="MSI e directorio crea" />
+  <String Id="UITextMenuAbsent" Value="Hanc partem ne instituas" />
+  <String Id="UITextMenuAdvertise" Value="Partem institue cum opus sit" />
+  <String Id="UITextMenuAllCD" Value="Partem ex CD exsequere" />
+  <String Id="UITextMenuAllLocal" Value="Partem et subpartes in disco locali institue" />
+  <String Id="UITextMenuAllNetwork" Value="Partem e reti exsequere" />
+  <String Id="UITextMenuCD" Value="Partem ex CD exsequere" />
+  <String Id="UITextMenuLocal" Value="Partem in disco locali institue" />
+  <String Id="UITextMenuNetwork" Value="Partem e reti exsequere" />
+  <String Id="UITextNewFolder" Value="Directorium|Novum directorium" />
+  <String Id="UITextSelAbsentAbsent" Value="Hanc partem ne instituas" />
+  <String Id="UITextSelAbsentAdvertise" Value="Partem institue cum opus sit" />
+  <String Id="UITextSelAbsentCD" Value="Partem ex CD exsequere" />
+  <String Id="UITextSelAbsentLocal" Value="Partem in disco locali institue" />
+  <String Id="UITextSelAbsentNetwork" Value="Partem e reti exsequere" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Hanc partem ne instituas" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Partem institue cum opus sit" />
+  <String Id="UITextSelAdvertiseCD" Value="Partem ex CD exsequere" />
+  <String Id="UITextSelAdvertiseLocal" Value="Partem in disco locali institue" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Partem e reti exsequere" />
+  <String Id="UITextSelCDAbsent" Value="Hanc partem ne instituas" />
+  <String Id="UITextSelCDAdvertise" Value="Partem institue cum opus sit" />
+  <String Id="UITextSelCDCD" Value="Partem ex CD exsequere" />
+  <String Id="UITextSelCDLocal" Value="Partem in disco locali institue" />
+  <String Id="UITextSelChildCostNeg" Value="Haec pars [1] spatii liberat." />
+  <String Id="UITextSelChildCostPos" Value="Haec pars [1] spatii requirit." />
+  <String Id="UITextSelLocalAbsent" Value="Hanc partem ne instituas" />
+  <String Id="UITextSelLocalAdvertise" Value="Partem institue cum opus sit" />
+  <String Id="UITextSelLocalCD" Value="Partem ex CD exsequere" />
+  <String Id="UITextSelLocalLocal" Value="Partem in disco locali institue" />
+  <String Id="UITextSelLocalNetwork" Value="Partem e reti exsequere" />
+  <String Id="UITextSelNetworkAbsent" Value="Hanc partem ne instituas" />
+  <String Id="UITextSelNetworkAdvertise" Value="Partem institue cum opus sit" />
+  <String Id="UITextSelNetworkLocal" Value="Partem in disco locali institue" />
+  <String Id="UITextSelNetworkNetwork" Value="Partem e reti exsequere" />
+  <String Id="UITextVolumeCostAvailable" Value="Spatium liberum" />
+  <String Id="UITextVolumeCostDifference" Value="Differentia" />
+  <String Id="UITextVolumeCostRequired" Value="Spatium necessarium" />
+  <String Id="UITextVolumeCostSize" Value="Capacitas" />
+  <String Id="UITextVolumeCostVolume" Value="Discus" />
+  <String Id="UserExit_Title" Value="Installatio [ProductName]" />
+  <String Id="UserExitDescription2" Value="«Perfice» preme ut adiutorem claudas." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Interrumpere" />
+  <String Id="VerifyReadyDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Muta" />
+  <String Id="VerifyReadyDlgInstall" Value="Installare" />
+  <String Id="VerifyReadyDlgInstallText" Value="Pulsante institutionis utere ut incipias." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Installatio [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Removere" />
+  <String Id="VerifyReadyDlgRepair" Value="Reparare" />
+  <String Id="WaitForCostingDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Retro" />
+  <String Id="WelcomeDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Hic adiutor [ProductName] instituet. «Porro» preme ut pergas." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Salve in institutione [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Installatio [ProductName]" />
+  <String Id="WixUIBack" Value="Retro" />
+  <String Id="WixUICancel" Value="Interrumpere" />
+  <String Id="WixUIFinish" Value="Perfice" />
+  <String Id="WixUIIgnore" Value="Praeteri" />
+  <String Id="WixUINext" Value="Porro" />
+  <String Id="WixUINo" Value="Minime" />
+  <String Id="WixUIOK" Value="Bene" />
+  <String Id="WixUIPrint" Value="Imprime" />
+  <String Id="WixUIRetry" Value="Itera" />
+  <String Id="WixUIYes" Value="Ita" />
+  <String Id="WaitForCostingDlgText" Value="Spatium disci necessarium computatur…" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Mutatur [ProductName]" />
+  <String Id="ProgressDlgTextChanging" Value="Mutatur [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Reparatur [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Reparatur [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Removetur [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Removetur [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Renovatur [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Renovatur [ProductName]" />
+  <String Id="VerifyReadyDlgChangeText" Value="«Muta» preme ut mutationes adhibeas." />
+  <String Id="VerifyReadyDlgRepairText" Value="Pulsante reparationis utere ut pergas." />
+  <String Id="VerifyReadyDlgRemoveText" Value="Pulsante remotionis utere ut pergas." />
+  <String Id="FatalErrorDescription1" Value="Institutio ob errorem substitit. Ad novum conatum adiutorem iterum aperi." />
+</WixLocalization>

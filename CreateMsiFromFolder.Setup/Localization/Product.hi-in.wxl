@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="hi-IN" SummaryInformationCodepage="1252">
+  <String Id="ProductLanguage" Value="1081" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="DowngradeError" Value="[ProductName] का एक नया संस्करण पहले से स्थापित है।" />
+  <String Id="ShortcutName" Value="फ़ोल्डर से MSI बनाएँ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

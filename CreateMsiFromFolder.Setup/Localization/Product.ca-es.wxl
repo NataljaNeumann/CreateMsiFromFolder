@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ca-ES">
+  <String Id="ProductLanguage" Value="1027" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="DowngradeError" Value="Ja hi ha instal·lada una versió més recent de [ProductName]." />
+  <String Id="ShortcutName" Value="Crea un MSI des d&apos;una carpeta" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

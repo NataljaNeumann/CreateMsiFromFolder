@@ -1,0 +1,225 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ky-KG" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Кошумча жөндөөлөр" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Бардык колдонуучулар үчүн" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Мен үчүн гана" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Орнотуу" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Лицензиянын шарттарын кабыл алам" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Лицензиялык келишим" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="BrowseDlgComboLabel" Value="Издөө жери:" />
+  <String Id="BrowseDlgDescription" Value="Файлдар үчүн папканы тандаңыз." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Жаңы папка түзүү" />
+  <String Id="BrowseDlgPathLabel" Value="Папканын аты:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Башка папканы тандоо" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Бир деңгээл жогору" />
+  <String Id="CancelDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="CancelDlgText" Value="Орнотууну жокко чыгаргыңыз келеби?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="CustomizeDlgBrowse" Value="Карап чыгуу" />
+  <String Id="CustomizeDlgDescription" Value="Компоненттерди жана орнотуу ыкмасын тандаңыз." />
+  <String Id="CustomizeDlgDiskCost" Value="Дисктеги орун" />
+  <String Id="CustomizeDlgLocationLabel" Value="Жайгашкан жери:" />
+  <String Id="CustomizeDlgReset" Value="Баштапкы абалга келтирүү" />
+  <String Id="CustomizeDlgText" Value="Ар бир компоненттин орнотуу ыкмасын сүрөтчөлөр менен тандаңыз." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Орнотууну ыңгайлаштыруу" />
+  <String Id="CustomizeDlgTree" Value="Жеткиликтүү компоненттер" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="DiskCostDlgDescription" Value="Тандалган компоненттерге керектүү орун" />
+  <String Id="DiskCostDlgText" Value="Белгиленген дисктерде орун жетишсиз. Орун бошотуңуз, азыраак компонент же башка диск тандаңыз." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Дискте талап кылынган орун" />
+  <String Id="DowngradeError" Value="[ProductName] программасынын жаңыраак версиясы орнотулган." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="ExitDialog_Title" Value="[ProductName] орнотуу" />
+  <String Id="ExitDialogDescription" Value="Устаны жабуу үчүн «Бүтүрүү» баскычын басыңыз." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Аяктады" />
+  <String Id="FatalError_Title" Value="[ProductName] орнотуу" />
+  <String Id="FatalErrorDescription1" Value="Ката чыгып, орнотуу токтоду. Кайра аракет кылуу үчүн устаны иштетиңиз." />
+  <String Id="FatalErrorDescription2" Value="Устаны жабуу үчүн «Бүтүрүү» баскычын басыңыз." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Аракет ишке ашкан жок" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="FeaturesDlgChange" Value="Өзгөртүү" />
+  <String Id="FeaturesDlgDescription" Value="Орнотула турган компоненттерди тандаңыз." />
+  <String Id="FeaturesDlgInstall" Value="Орнотуу" />
+  <String Id="FeaturesDlgItemDescription" Value="Компоненттин сүрөттөмөсү" />
+  <String Id="FeaturesDlgItemSize" Value="Компоненттин өлчөмү" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Компоненттерди тандоо" />
+  <String Id="FeaturesDlgTree" Value="Жеткиликтүү компоненттер" />
+  <String Id="FilesInUse_Title" Value="[ProductName] орнотуу" />
+  <String Id="FilesInUseDescription" Value="Башка программалар жаңыртыла турган файлдарды колдонуп жатат." />
+  <String Id="FilesInUseExit" Value="Жабуу" />
+  <String Id="FilesInUseText" Value="Тизмедеги программаларды жаап, «Кайра аракет кылуу» баскычын басыңыз." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Колдонулуп жаткан файлдар" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="InstallDirDlgChange" Value="Өзгөртүү..." />
+  <String Id="InstallDirDlgDescription" Value="Бул папка үчүн «Кийинки», башкасын тандоо үчүн «Өзгөртүү» баскычын басыңыз." />
+  <String Id="InstallDirDlgFolderLabel" Value="Орнотуу папкасы" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Орнотуу папкасы" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="InstallScopeDlgChange" Value="Өзгөртүү..." />
+  <String Id="InstallScopeDlgDescription" Value="Программаны ким колдоно аларын тандаңыз." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Орнотуу папкасы" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Бардык колдонуучулар үчүн" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Бардык колдонуучулар үчүн" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Бардык колдонуучулар үчүн" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Мен үчүн гана" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Мен үчүн гана" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Колдонуучулар жана орнотуу папкасы" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="InvalidDirDlgText" Value="Жергиликтүү дисктеги папканы тандаңыз." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="LicenseAgreementDlgDescription" Value="Лицензиялык келишимди кунт коюп окуңуз." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Лицензиянын шарттарын кабыл алам" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Лицензиялык келишим" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Өзгөртүү" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Орнотулган компоненттердин тизмесин өзгөртүңүз." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Өзүнчө тандала турган компоненттер жок." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Орнотулган компоненттердин тизмесин өзгөртүңүз." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Учурдагы орнотуу үчүн аракетти тандаңыз." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Өчүрүү" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Өчүрүү" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="[ProductName] программасын түзмөктөн өчүрүңүз." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Оңдоо" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Оңдоо" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Жоголгон же бузулган файлдар менен жөндөөлөрдү калыбына келтириңиз." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Тейлөө" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="[ProductName] программасын өзгөртүп, оңдоп же өчүрө аласыз. «Кийинки» баскычын басыңыз." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] тейлөө" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] орнотуу" />
+  <String Id="MsiRMFilesInUseDescription" Value="Башка программалар жаңыртыла турган файлдарды колдонуп жатат." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Программаларды ачык калтырып, компьютерди кийин кайра иштетүү." />
+  <String Id="MsiRMFilesInUseText" Value="Башка программалар жаңыртыла турган файлдарды колдонуп жатат." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Колдонулуп жаткан файлдар" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Программаларды жаап, орнотуудан кийин кайра ачууга аракет кылуу." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="OutOfDiskDlgDescription" Value="Дискте орун жетишсиз" />
+  <String Id="OutOfDiskDlgText" Value="Белгиленген дисктерде орун жетишсиз. Орун бошотуңуз, азыраак компонент же башка диск тандаңыз." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Дискте орун жетишсиз" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Дискте орун жетишсиз" />
+  <String Id="OutOfRbDiskDlgText" Value="Белгиленген дисктерде орун жетишсиз. Орун бошотуңуз, азыраак компонент же башка диск тандаңыз." />
+  <String Id="OutOfRbDiskDlgText2" Value="Артка кайтарууну өчүрсө болот. Орнотуу токтосо, мурунку абал калыбына келбейт. Тобокелдикти кабыл алсаңыз, «Ооба» баскычын басыңыз." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Дискте орун жетишсиз" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="PrepareDlgDescription" Value="Орнотуу даярдалууда." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] орнотуу устасына кош келиңиз" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1088. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="ProgressDlgProgressBar" Value="Орнотуунун жүрүшү" />
+  <String Id="ProgressDlgStatusLabel" Value="Абал" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] өзгөртүлүүдө" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] орнотулууда" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] өчүрүлүүдө" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] оңдолууда" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] жаңыртылууда" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] өзгөртүлүүдө" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] орнотулууда" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] өчүрүлүүдө" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] оңдолууда" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] жаңыртылууда" />
+  <String Id="ProgressTextCreateShortcuts" Value="Жарлыктар түзүлүүдө" />
+  <String Id="ProgressTextInstallFiles" Value="Файлдар көчүрүлүүдө" />
+  <String Id="ProgressTextRemoveFiles" Value="Файлдар өчүрүлүүдө" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Жарлыктар өчүрүлүүдө" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="ResumeDlgDescription" Value="Улантуу үчүн орнотуу баскычын басыңыз." />
+  <String Id="ResumeDlgInstall" Value="Орнотуу" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] орнотууну улантуу" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Толук" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Бардык жеткиликтүү компоненттерди орнотуу." />
+  <String Id="SetupTypeDlgCompleteText" Value="Бардык жеткиликтүү компоненттерди орнотуу." />
+  <String Id="SetupTypeDlgCustomButton" Value="Ыңгайлаштырылган" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Керектүү компоненттерди тандаңыз." />
+  <String Id="SetupTypeDlgCustomText" Value="Керектүү компоненттерди тандаңыз." />
+  <String Id="SetupTypeDlgDescription" Value="Орнотуу түрүн тандаңыз." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Орнотуу түрү" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Кадимки" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Кадимки компоненттерди орнотуу." />
+  <String Id="SetupTypeDlgTypicalText" Value="Кадимки компоненттерди орнотуу." />
+  <String Id="ShortcutName" Value="Папкадан MSI түзүү" />
+  <String Id="UITextMenuAbsent" Value="Бул компонентти орнотпоо" />
+  <String Id="UITextMenuAdvertise" Value="Керек болгондо орнотуу" />
+  <String Id="UITextMenuAllCD" Value="Компонент менен бөлүктөрүн CDден иштетүү" />
+  <String Id="UITextMenuAllLocal" Value="Компонент менен бөлүктөрүн жергиликтүү дискке орнотуу" />
+  <String Id="UITextMenuAllNetwork" Value="Компонент менен бөлүктөрүн тармактан иштетүү" />
+  <String Id="UITextMenuCD" Value="Компонентти CDден иштетүү" />
+  <String Id="UITextMenuLocal" Value="Компонентти жергиликтүү дискке орнотуу" />
+  <String Id="UITextMenuNetwork" Value="Компонентти тармактан иштетүү" />
+  <String Id="UITextNewFolder" Value="Папка|Жаңы папка" />
+  <String Id="UITextScriptInProgress" Value="Орнотуу маалыматы чогултулууда..." />
+  <String Id="UITextSelAbsentAbsent" Value="Бул компонентти орнотпоо" />
+  <String Id="UITextSelAbsentAdvertise" Value="Керек болгондо орнотуу" />
+  <String Id="UITextSelAbsentCD" Value="Компонентти CDден иштетүү" />
+  <String Id="UITextSelAbsentLocal" Value="Компонентти жергиликтүү дискке орнотуу" />
+  <String Id="UITextSelAbsentNetwork" Value="Компонентти тармактан иштетүү" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Бул компонентти орнотпоо" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Керек болгондо орнотуу" />
+  <String Id="UITextSelAdvertiseCD" Value="Компонентти CDден иштетүү" />
+  <String Id="UITextSelAdvertiseLocal" Value="Компонентти жергиликтүү дискке орнотуу" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Компонентти тармактан иштетүү" />
+  <String Id="UITextSelCDAbsent" Value="Бул компонентти орнотпоо" />
+  <String Id="UITextSelCDAdvertise" Value="Керек болгондо орнотуу" />
+  <String Id="UITextSelCDCD" Value="Компонентти CDден иштетүү" />
+  <String Id="UITextSelCDLocal" Value="Компонентти жергиликтүү дискке орнотуу" />
+  <String Id="UITextSelChildCostNeg" Value="Бул компонент дисктен [1] орун бошотот." />
+  <String Id="UITextSelChildCostPos" Value="Бул компонентке дисктен [1] орун керек." />
+  <String Id="UITextSelCostPending" Value="Компонентке керектүү орун эсептелүүдө..." />
+  <String Id="UITextSelLocalAbsent" Value="Бул компонентти орнотпоо" />
+  <String Id="UITextSelLocalAdvertise" Value="Керек болгондо орнотуу" />
+  <String Id="UITextSelLocalCD" Value="Компонентти CDден иштетүү" />
+  <String Id="UITextSelLocalLocal" Value="Компонентти жергиликтүү дискке орнотуу" />
+  <String Id="UITextSelLocalNetwork" Value="Компонентти тармактан иштетүү" />
+  <String Id="UITextSelNetworkAbsent" Value="Бул компонентти орнотпоо" />
+  <String Id="UITextSelNetworkAdvertise" Value="Керек болгондо орнотуу" />
+  <String Id="UITextSelNetworkLocal" Value="Компонентти жергиликтүү дискке орнотуу" />
+  <String Id="UITextSelNetworkNetwork" Value="Компонентти тармактан иштетүү" />
+  <String Id="UITextVolumeCostAvailable" Value="Бош орун" />
+  <String Id="UITextVolumeCostDifference" Value="Айырма" />
+  <String Id="UITextVolumeCostRequired" Value="Керектүү орун" />
+  <String Id="UITextVolumeCostSize" Value="Сыйымдуулук" />
+  <String Id="UITextVolumeCostVolume" Value="Диск" />
+  <String Id="UserExit_Title" Value="[ProductName] орнотуу" />
+  <String Id="UserExitDescription1" Value="[ProductName] программасын орнотууга даяр болгондо устаны кайра иштетиңиз." />
+  <String Id="UserExitDescription2" Value="Устаны жабуу үчүн «Бүтүрүү» баскычын басыңыз." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Орнотуу жокко чыгарылды" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="VerifyReadyDlgChange" Value="Өзгөртүү" />
+  <String Id="VerifyReadyDlgChangeText" Value="Жөндөөлөрдү колдонуу үчүн «Өзгөртүү» баскычын басыңыз." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName] өзгөртүүгө даяр" />
+  <String Id="VerifyReadyDlgInstall" Value="Орнотуу" />
+  <String Id="VerifyReadyDlgInstallText" Value="Баштоо үчүн орнотуу баскычын басыңыз." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] орнотууга даяр" />
+  <String Id="VerifyReadyDlgRemove" Value="Өчүрүү" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Улантуу үчүн өчүрүү баскычын басыңыз." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName] өчүрүүгө даяр" />
+  <String Id="VerifyReadyDlgRepair" Value="Оңдоо" />
+  <String Id="VerifyReadyDlgRepairText" Value="Улантуу үчүн оңдоо баскычын басыңыз." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName] оңдоого даяр" />
+  <String Id="VerifyReadyDlgUpdate" Value="Жаңыртуу" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Жаңы версияны орнотуу үчүн «Жаңыртуу» баскычын басыңыз." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName] жаңыртууга даяр" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="WaitForCostingDlgReturn" Value="Артка" />
+  <String Id="WaitForCostingDlgText" Value="Дискте талап кылынган орун эсептелүүдө..." />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="WelcomeDlgDescription" Value="Уста [ProductName] программасын орнотот. Улантуу үчүн «Кийинки» баскычын басыңыз." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] орнотуу устасына кош келиңиз" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] орнотуу" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName] программасын жаңыртуу үчүн «Кийинки» баскычын басыңыз." />
+  <String Id="WixUIBack" Value="Артка" />
+  <String Id="WixUICancel" Value="Токтотуу" />
+  <String Id="WixUIFinish" Value="Бүтүрүү" />
+  <String Id="WixUIIgnore" Value="Өткөрүп жиберүү" />
+  <String Id="WixUINext" Value="Кийинки" />
+  <String Id="WixUINo" Value="Жок" />
+  <String Id="WixUIOK" Value="Макул" />
+  <String Id="WixUIPrint" Value="Басуу" />
+  <String Id="WixUIRetry" Value="Кайра аракет кылуу" />
+  <String Id="WixUIYes" Value="Ооба" />
+</WixLocalization>

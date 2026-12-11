@@ -1,0 +1,35 @@
+<Project Sdk="WixToolset.Sdk/4.0.5">
+  <PropertyGroup>
+    <OutputType>Bundle</OutputType>
+    <OutputName>CreateMsiFromFolder.Setup</OutputName>
+    <PlatformTarget>x86</PlatformTarget>
+    <InstallerPlatform>x86</InstallerPlatform>
+    <!-- Set DefaultCompressionLevel to none to store the bundle containers without compression. -->
+    <DefaultCompressionLevel>medium</DefaultCompressionLevel>
+    <LocalizedMsi Condition="'$(LocalizedMsi)' == ''">$(MSBuildProjectDirectory)\..\CreateMsiFromFolder.Setup\bin\x86\$(Configuration)\CreateMsiFromFolder.Setup.msi</LocalizedMsi>
+    <BundleLocalization>$(MSBuildProjectDirectory)\obj\$(Configuration)\Localization</BundleLocalization>
+    <DefineConstants>$(DefineConstants);BundleLanguageUi=$(MSBuildProjectDirectory)\..\CreateMsiFromFolder.BundleLanguageUi\bin\Win32\$(Configuration)\BundleLanguageUi.dll;LocalizedMsi=$(LocalizedMsi);BundleLocalization=$(BundleLocalization);EnglishLicense=$(MSBuildProjectDirectory)\..\CreateMsiFromFolder\license.rtf;GermanLicense=$(MSBuildProjectDirectory)\..\CreateMsiFromFolder\license.de-de.rtf</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="WixToolset.Bal.wixext" Version="4.0.5" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CreateMsiFromFolder.Setup\CreateMsiFromFolder.Setup.wixproj" />
+    <ProjectReference Include="..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.vcxproj" SetPlatform="Platform=Win32" />
+  </ItemGroup>
+  <Target Name="PrepareBundleResources" BeforeTargets="CoreCompile">
+    <XmlPeek XmlInputPath="$(MSBuildProjectDirectory)\..\CreateMsiFromFolder.Setup\Product.wxs" Query="/*[local-name()='Wix']/*[local-name()='Package']/@Version">
+      <Output TaskParameter="Result" PropertyName="SetupVersion" />
+    </XmlPeek>
+    <PropertyGroup>
+      <DefineConstants>$(DefineConstants);SetupVersion=$(SetupVersion)</DefineConstants>
+    </PropertyGroup>
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\Build\BuildBundleLocalization.ps1&quot; -MsiProject &quot;$(MSBuildProjectDirectory)\..\CreateMsiFromFolder.Setup\CreateMsiFromFolder.Setup.wixproj&quot; -BundleFile &quot;$(MSBuildProjectDirectory)\Bundle.wxs&quot; -LayoutFile &quot;$(MSBuildProjectDirectory)\BundleLayout.xml&quot; -OutputDirectory &quot;$(BundleLocalization)&quot;" />
+  </Target>
+  <Target Name="SignBundleEngine">
+    <Exec Command="signtool.exe sign /f &quot;%SETUP_SIGNING_CERTIFICATE%&quot; /p &quot;%SETUP_SIGNING_PASSWORD%&quot; /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;%(SignBundleEngine.FullPath)&quot;" />
+  </Target>
+  <Target Name="SignBundle">
+    <Exec Command="signtool.exe sign /f &quot;%SETUP_SIGNING_CERTIFICATE%&quot; /p &quot;%SETUP_SIGNING_PASSWORD%&quot; /tr http://timestamp.digicert.com /td sha256 /fd sha256 &quot;%(SignBundle.FullPath)&quot;" />
+  </Target>
+</Project>

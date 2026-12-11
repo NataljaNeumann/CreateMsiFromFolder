@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="lo-LA" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ຕິດຕັ້ງ" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ຂ້ອຍຍອມຮັບເງື່ອນໄຂໃບອະນຸຍາດ" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ຂໍ້ຕົກລົງໃບອະນຸຍາດ" />
+  <String Id="BrowseDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="ຄົ້ນຫາ" />
+  <String Id="BrowseDlgDescription" Value="ເລືອກໂຟນເດີອື່ນ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ໂຟນເດີໃໝ່" />
+  <String Id="BrowseDlgPathLabel" Value="ຊື່ໂຟນເດີ" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}ເລືອກໂຟນເດີອື່ນ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ຂຶ້ນເທິງ" />
+  <String Id="CancelDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="CancelDlgText" Value="ຕ້ອງການຍົກເລີກການຕິດຕັ້ງບໍ?" />
+  <String Id="CustomizeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="ຄົ້ນຫາ" />
+  <String Id="CustomizeDlgDescription" Value="ເລືອກສ່ວນປະກອບທີ່ຈະຕິດຕັ້ງ" />
+  <String Id="CustomizeDlgDiskCost" Value="ພື້ນທີ່ດິສກ໌" />
+  <String Id="CustomizeDlgLocationLabel" Value="ໂຟນເດີຕິດຕັ້ງ" />
+  <String Id="CustomizeDlgReset" Value="ຕັ້ງຄືນ" />
+  <String Id="CustomizeDlgText" Value="ໃຊ້ໄອຄອນຂ້າງຊື່ສ່ວນປະກອບເພື່ອເລືອກວິທີຕິດຕັ້ງແຕ່ລະສ່ວນ." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ເລືອກສ່ວນປະກອບທີ່ຈະຕິດຕັ້ງ" />
+  <String Id="CustomizeDlgTree" Value="ເລືອກສ່ວນປະກອບທີ່ຈະຕິດຕັ້ງ" />
+  <String Id="DiskCostDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="ພື້ນທີ່ດິສກ໌" />
+  <String Id="DiskCostDlgText" Value="ກວດເບິ່ງພື້ນທີ່ວ່າງໃນແຕ່ລະດິສກ໌ ແລະ ພື້ນທີ່ທີ່ຕ້ອງການສຳລັບການຕິດຕັ້ງ." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ພື້ນທີ່ດິສກ໌" />
+  <String Id="DowngradeError" Value="ຕິດຕັ້ງ [ProductName] ລຸ້ນໃໝ່ກວ່ານີ້ແລ້ວ." />
+  <String Id="ErrorDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="ExitDialog_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="ExitDialogDescription" Value="ສຳເລັດ" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}ສຳເລັດແລ້ວ" />
+  <String Id="FatalError_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="ສຳເລັດ" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}ການດຳເນີນງານລົ້ມເຫຼວ" />
+  <String Id="FeaturesDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="ປ່ຽນ" />
+  <String Id="FeaturesDlgDescription" Value="ເລືອກສ່ວນປະກອບທີ່ຈະຕິດຕັ້ງ" />
+  <String Id="FeaturesDlgInstall" Value="ຕິດຕັ້ງ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ເລືອກສ່ວນປະກອບທີ່ຈະຕິດຕັ້ງ" />
+  <String Id="FeaturesDlgTree" Value="ເລືອກສ່ວນປະກອບທີ່ຈະຕິດຕັ້ງ" />
+  <String Id="FilesInUse_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="FilesInUseExit" Value="ປິດ" />
+  <String Id="InstallDirDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="ປ່ຽນ…" />
+  <String Id="InstallDirDlgDescription" Value="ເລືອກ «ຕໍ່ໄປ» ເພື່ອໃຊ້ໂຟນເດີນີ້ ຫຼື «ປ່ຽນ» ເພື່ອເລືອກໂຟນເດີອື່ນ." />
+  <String Id="InstallDirDlgFolderLabel" Value="ໂຟນເດີຕິດຕັ້ງ" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ໂຟນເດີຕິດຕັ້ງ" />
+  <String Id="InstallScopeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="ປ່ຽນ" />
+  <String Id="InstallScopeDlgFolderLabel" Value="ໂຟນເດີຕິດຕັ້ງ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}ຕົວເລືອກ" />
+  <String Id="InvalidDirDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="ເລືອກໂຟນເດີອື່ນ" />
+  <String Id="LicenseAgreementDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="ກະລຸນາອ່ານເງື່ອນໄຂໃບອະນຸຍາດຢ່າງລະອຽດ." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ຂ້ອຍຍອມຮັບເງື່ອນໄຂໃບອະນຸຍາດ" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ຂໍ້ຕົກລົງໃບອະນຸຍາດ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ປ່ຽນ" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ປ່ຽນ" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ປ່ຽນ" />
+  <String Id="MaintenanceTypeDlgDescription" Value="ຕົວເລືອກ" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="ຖອນການຕິດຕັ້ງ" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="ຖອນການຕິດຕັ້ງ" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ຖອນການຕິດຕັ້ງ" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ສ້ອມແປງ" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ສ້ອມແປງ" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ສ້ອມແປງ" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ການບຳລຸງຮັກສາ" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ການບຳລຸງຮັກສາ" />
+  <String Id="MsiRMFilesInUse_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="ພື້ນທີ່ດິສກ໌ວ່າງບໍ່ພຽງພໍ." />
+  <String Id="OutOfDiskDlgText" Value="ພື້ນທີ່ດິສກ໌ວ່າງບໍ່ພຽງພໍ." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ພື້ນທີ່ດິສກ໌" />
+  <String Id="OutOfRbDiskDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ພື້ນທີ່ດິສກ໌ວ່າງບໍ່ພຽງພໍ." />
+  <String Id="OutOfRbDiskDlgText" Value="ພື້ນທີ່ດິສກ໌ວ່າງບໍ່ພຽງພໍ." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ພື້ນທີ່ດິສກ໌" />
+  <String Id="PrepareDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="ຄວາມຄືບໜ້າການຕິດຕັ້ງ" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}ຍິນດີຕ້ອນຮັບສູ່ຕົວຊ່ວຍຕິດຕັ້ງ" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1108 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="ຄວາມຄືບໜ້າການຕິດຕັ້ງ" />
+  <String Id="ProgressDlgStatusLabel" Value="ສະຖານະ" />
+  <String Id="ProgressDlgTextInstalling" Value="ຄວາມຄືບໜ້າການຕິດຕັ້ງ" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}ຄວາມຄືບໜ້າການຕິດຕັ້ງ" />
+  <String Id="ResumeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="ຕິດຕັ້ງ" />
+  <String Id="ResumeDlgInstall" Value="ຕິດຕັ້ງ" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}ຕິດຕັ້ງ [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="ຄົບຖ້ວນ" />
+  <String Id="SetupTypeDlgCustomButton" Value="ກຳນົດເອງ" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}ຕົວເລືອກ" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ປົກກະຕິ" />
+  <String Id="ShortcutName" Value="ສ້າງ MSI ຈາກໂຟນເດີ" />
+  <String Id="UITextMenuAbsent" Value="ບໍ່ຕິດຕັ້ງ" />
+  <String Id="UITextMenuAdvertise" Value="ຕິດຕັ້ງເມື່ອຕ້ອງການ" />
+  <String Id="UITextMenuAllCD" Value="ເອີ້ນໃຊ້ຈາກ CD" />
+  <String Id="UITextMenuAllLocal" Value="ຕິດຕັ້ງສ່ວນປະກອບ ແລະສ່ວນຍ່ອຍ" />
+  <String Id="UITextMenuAllNetwork" Value="ເອີ້ນໃຊ້ຈາກເຄືອຂ່າຍ" />
+  <String Id="UITextMenuCD" Value="ເອີ້ນໃຊ້ຈາກ CD" />
+  <String Id="UITextMenuLocal" Value="ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="UITextMenuNetwork" Value="ເອີ້ນໃຊ້ຈາກເຄືອຂ່າຍ" />
+  <String Id="UITextNewFolder" Value="ໂຟນເດີຕິດຕັ້ງ|ໂຟນເດີໃໝ່" />
+  <String Id="UITextSelAbsentAbsent" Value="ບໍ່ຕິດຕັ້ງ" />
+  <String Id="UITextSelAbsentAdvertise" Value="ຕິດຕັ້ງເມື່ອຕ້ອງການ" />
+  <String Id="UITextSelAbsentCD" Value="ເອີ້ນໃຊ້ຈາກ CD" />
+  <String Id="UITextSelAbsentLocal" Value="ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="UITextSelAbsentNetwork" Value="ເອີ້ນໃຊ້ຈາກເຄືອຂ່າຍ" />
+  <String Id="UITextSelAdvertiseAbsent" Value="ບໍ່ຕິດຕັ້ງ" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="ຕິດຕັ້ງເມື່ອຕ້ອງການ" />
+  <String Id="UITextSelAdvertiseCD" Value="ເອີ້ນໃຊ້ຈາກ CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ເອີ້ນໃຊ້ຈາກເຄືອຂ່າຍ" />
+  <String Id="UITextSelCDAbsent" Value="ບໍ່ຕິດຕັ້ງ" />
+  <String Id="UITextSelCDAdvertise" Value="ຕິດຕັ້ງເມື່ອຕ້ອງການ" />
+  <String Id="UITextSelCDCD" Value="ເອີ້ນໃຊ້ຈາກ CD" />
+  <String Id="UITextSelCDLocal" Value="ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="UITextSelLocalAbsent" Value="ບໍ່ຕິດຕັ້ງ" />
+  <String Id="UITextSelLocalAdvertise" Value="ຕິດຕັ້ງເມື່ອຕ້ອງການ" />
+  <String Id="UITextSelLocalCD" Value="ເອີ້ນໃຊ້ຈາກ CD" />
+  <String Id="UITextSelLocalLocal" Value="ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="UITextSelLocalNetwork" Value="ເອີ້ນໃຊ້ຈາກເຄືອຂ່າຍ" />
+  <String Id="UITextSelNetworkAbsent" Value="ບໍ່ຕິດຕັ້ງ" />
+  <String Id="UITextSelNetworkAdvertise" Value="ຕິດຕັ້ງເມື່ອຕ້ອງການ" />
+  <String Id="UITextSelNetworkLocal" Value="ຕິດຕັ້ງໃນຄອມພິວເຕີນີ້" />
+  <String Id="UITextSelNetworkNetwork" Value="ເອີ້ນໃຊ້ຈາກເຄືອຂ່າຍ" />
+  <String Id="UITextVolumeCostAvailable" Value="ວ່າງ" />
+  <String Id="UITextVolumeCostDifference" Value="ສ່ວນຕ່າງ" />
+  <String Id="UITextVolumeCostRequired" Value="ຕ້ອງການ" />
+  <String Id="UITextVolumeCostSize" Value="ຂະໜາດ" />
+  <String Id="UITextVolumeCostVolume" Value="ດິສກ໌" />
+  <String Id="UserExit_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="UserExitDescription2" Value="ສຳເລັດ" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}ຍົກເລີກ" />
+  <String Id="VerifyReadyDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="ປ່ຽນ" />
+  <String Id="VerifyReadyDlgInstall" Value="ຕິດຕັ້ງ" />
+  <String Id="VerifyReadyDlgInstallText" Value="ຕິດຕັ້ງ" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}ຕິດຕັ້ງ [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="ຖອນການຕິດຕັ້ງ" />
+  <String Id="VerifyReadyDlgRepair" Value="ສ້ອມແປງ" />
+  <String Id="WaitForCostingDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="ກັບຄືນ" />
+  <String Id="WelcomeDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="ຕົວຊ່ວຍນີ້ຈະຕິດຕັ້ງ [ProductName] ໃນອຸປະກອນຂອງທ່ານ." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ຍິນດີຕ້ອນຮັບສູ່ຕົວຊ່ວຍຕິດຕັ້ງ" />
+  <String Id="WelcomeEulaDlg_Title" Value="ຕິດຕັ້ງ [ProductName]" />
+  <String Id="WixUIBack" Value="ກັບຄືນ" />
+  <String Id="WixUICancel" Value="ຍົກເລີກ" />
+  <String Id="WixUIFinish" Value="ສຳເລັດ" />
+  <String Id="WixUIIgnore" Value="ຂ້າມ" />
+  <String Id="WixUINext" Value="ຕໍ່ໄປ" />
+  <String Id="WixUINo" Value="ບໍ່" />
+  <String Id="WixUIOK" Value="ນຳໃຊ້" />
+  <String Id="WixUIPrint" Value="ພິມ" />
+  <String Id="WixUIRetry" Value="ລອງໃໝ່" />
+  <String Id="WixUIYes" Value="ແມ່ນ" />
+  <String Id="WaitForCostingDlgText" Value="ພື້ນທີ່ດິສກ໌" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}ປ່ຽນ" />
+  <String Id="ProgressDlgTextChanging" Value="ປ່ຽນ" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}ສ້ອມແປງ" />
+  <String Id="ProgressDlgTextRepairing" Value="ສ້ອມແປງ" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}ຖອນການຕິດຕັ້ງ" />
+  <String Id="ProgressDlgTextRemoving" Value="ຖອນການຕິດຕັ້ງ" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}ຄວາມຄືບໜ້າການຕິດຕັ້ງ" />
+  <String Id="ProgressDlgTextUpdating" Value="ຄວາມຄືບໜ້າການຕິດຕັ້ງ" />
+  <String Id="VerifyReadyDlgChangeText" Value="ປ່ຽນ" />
+  <String Id="VerifyReadyDlgRepairText" Value="ສ້ອມແປງ" />
+  <String Id="VerifyReadyDlgRemoveText" Value="ຖອນການຕິດຕັ້ງ" />
+  <String Id="FatalErrorDescription1" Value="ການດຳເນີນງານລົ້ມເຫຼວ" />
+</WixLocalization>

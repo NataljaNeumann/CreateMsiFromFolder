@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ku-Arab-IQ" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="ڕێکخستنە پێشکەوتووەکان" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="بۆ هەموو بەکارهێنەران" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="تەنها بۆ من" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="دامەزراندن" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="مەرجەکانی مۆڵەت قبووڵ دەکەم" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ڕێککەوتننامەی مۆڵەت" />
+  <String Id="BrowseDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="لێرە بگەڕێ:" />
+  <String Id="BrowseDlgDescription" Value="بوخچەی فایلەکان هەڵبژێرە." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="بوخچەی نوێ دروست بکە" />
+  <String Id="BrowseDlgPathLabel" Value="ناوی بوخچە:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}بوخچەیەکی تر هەڵبژێرە" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="یەک ئاست بەرەو سەرەوە" />
+  <String Id="CancelDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="CancelDlgText" Value="دەتەوێت دامەزراندن هەڵبوەشێنیتەوە؟" />
+  <String Id="CustomizeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="گەڕان" />
+  <String Id="CustomizeDlgDescription" Value="پێکهاتەکان و شێوازی دامەزراندنیان هەڵبژێرە." />
+  <String Id="CustomizeDlgDiskCost" Value="بۆشایی دیسک" />
+  <String Id="CustomizeDlgLocationLabel" Value="شوێن:" />
+  <String Id="CustomizeDlgReset" Value="ڕێکخستنەوە" />
+  <String Id="CustomizeDlgText" Value="بە ئایکۆنەکانی لیستەکە شێوازی دامەزراندنی هەر پێکهاتەیەک دیاری بکە." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}دامەزراندنی تایبەت" />
+  <String Id="CustomizeDlgTree" Value="پێکهاتە بەردەستەکان" />
+  <String Id="DiskCostDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="بۆشایی دیسک بۆ پێکهاتە هەڵبژێردراوەکان" />
+  <String Id="DiskCostDlgText" Value="لە درایڤە نیشانکراوەکان بۆشایی بەس نییە. بۆشایی بەتاڵ بکە، پێکهاتەی کەمتر یان درایڤێکی تر هەڵبژێرە." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}بۆشایی پێویست لە دیسک" />
+  <String Id="DowngradeError" Value="وەشانێکی نوێتری [ProductName] پێشتر دامەزراوە." />
+  <String Id="ErrorDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="ExitDialog_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="ExitDialogDescription" Value="بۆ داخستنی یاریدەدەرەکە «تەواو» هەڵبژێرە." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}تەواو بوو" />
+  <String Id="FatalError_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="دامەزراندن بەهۆی هەڵەوە وەستا. بۆ هەوڵی دووبارە دامەزرێنەرەکە بکەرەوە." />
+  <String Id="FatalErrorDescription2" Value="بۆ داخستنی یاریدەدەرەکە «تەواو» هەڵبژێرە." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}کردارەکە سەرکەوتوو نەبوو" />
+  <String Id="FeaturesDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="گۆڕین" />
+  <String Id="FeaturesDlgDescription" Value="ئەو پێکهاتانە هەڵبژێرە کە دەتەوێت دایانبمەزرێنیت." />
+  <String Id="FeaturesDlgInstall" Value="دامەزراندن" />
+  <String Id="FeaturesDlgItemDescription" Value="وەسفی پێکهاتە" />
+  <String Id="FeaturesDlgItemSize" Value="قەبارەی پێکهاتە" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}پێکهاتەکان هەڵبژێرە" />
+  <String Id="FeaturesDlgTree" Value="پێکهاتە بەردەستەکان" />
+  <String Id="FilesInUse_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="FilesInUseDescription" Value="بەرنامەکانی تر ئەو فایلانە بەکاردەهێنن کە دەبێت نوێ بکرێنەوە." />
+  <String Id="FilesInUseExit" Value="داخستن" />
+  <String Id="FilesInUseText" Value="بەرنامەکانی لیستەکە دابخە و «دووبارە هەوڵبدە» هەڵبژێرە." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}فایلە بەکارهێنراوەکان" />
+  <String Id="InstallDirDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="گۆڕین…" />
+  <String Id="InstallDirDlgDescription" Value="بۆ ئەم بوخچەیە «دواتر» و بۆ بوخچەیەکی تر «گۆڕین» هەڵبژێرە." />
+  <String Id="InstallDirDlgFolderLabel" Value="بوخچەی دامەزراندن" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}بوخچەی دامەزراندن" />
+  <String Id="InstallScopeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="گۆڕین…" />
+  <String Id="InstallScopeDlgDescription" Value="دیاری بکە کێ دەتوانێت بەرنامەکە بەکاربهێنێت." />
+  <String Id="InstallScopeDlgFolderLabel" Value="بوخچەی دامەزراندن" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="بۆ هەموو بەکارهێنەران" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}بۆ هەموو بەکارهێنەران" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="بۆ هەموو بەکارهێنەران" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}تەنها بۆ من" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="تەنها بۆ من" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}بەکارهێنەران و بوخچەی دامەزراندن" />
+  <String Id="InvalidDirDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="بوخچەیەک لە درایڤێکی ناوخۆیی هەڵبژێرە." />
+  <String Id="LicenseAgreementDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="ڕێککەوتننامەی مۆڵەت بە وردی بخوێنەوە." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="مەرجەکانی مۆڵەت قبووڵ دەکەم" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ڕێککەوتننامەی مۆڵەت" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="گۆڕین" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="پێکهاتە دامەزراوەکان بگۆڕە." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="هیچ پێکهاتەیەک بە جیا هەڵنابژێردرێت." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="پێکهاتە دامەزراوەکان بگۆڕە." />
+  <String Id="MaintenanceTypeDlgDescription" Value="کردارێک بۆ دامەزراندنی ئێستا هەڵبژێرە." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="لابردن" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="لابردن" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="[ProductName] لە ئامێرەکە بسڕەوە." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="چاککردنەوە" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="چاککردنەوە" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="فایل و ڕێکخستنە ونبوو یان تێکچووەکان بگەڕێنەوە." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}چاکسازی" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="دەتوانیت [ProductName] بگۆڕیت، چاکی بکەیتەوە یان بیسڕیتەوە. «دواتر» هەڵبژێرە." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}چاکسازی [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="بەرنامەکانی تر ئەو فایلانە بەکاردەهێنن کە دەبێت نوێ بکرێنەوە." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="بەرنامەکان کراوە بهێڵە و دواتر کۆمپیوتەرەکە هەڵبکەرەوە." />
+  <String Id="MsiRMFilesInUseText" Value="بەرنامەکانی تر ئەو فایلانە بەکاردەهێنن کە دەبێت نوێ بکرێنەوە." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}فایلە بەکارهێنراوەکان" />
+  <String Id="MsiRMFilesInUseUseRM" Value="بەرنامەکان دابخە و دوای دامەزراندن هەوڵبدە بیانکەیتەوە." />
+  <String Id="OutOfDiskDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="بۆشایی دیسک بەس نییە" />
+  <String Id="OutOfDiskDlgText" Value="لە درایڤە نیشانکراوەکان بۆشایی بەس نییە. بۆشایی بەتاڵ بکە، پێکهاتەی کەمتر یان درایڤێکی تر هەڵبژێرە." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}بۆشایی دیسک بەس نییە" />
+  <String Id="OutOfRbDiskDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="بۆشایی دیسک بەس نییە" />
+  <String Id="OutOfRbDiskDlgText" Value="لە درایڤە نیشانکراوەکان بۆشایی بەس نییە. بۆشایی بەتاڵ بکە، پێکهاتەی کەمتر یان درایڤێکی تر هەڵبژێرە." />
+  <String Id="OutOfRbDiskDlgText2" Value="دەتوانیت گەڕاندنەوە ناچالاک بکەیت. ئەگەر دامەزراندن بوەستێت، دۆخی پێشوو ناگەڕێتەوە. بۆ قبوڵکردنی مەترسی «بەڵێ» هەڵبژێرە." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}بۆشایی دیسک بەس نییە" />
+  <String Id="PrepareDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="دامەزراندن ئامادە دەکرێت." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}بەخێربێیت بۆ دامەزراندنی [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1170. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="پێشکەوتنی دامەزراندن" />
+  <String Id="ProgressDlgStatusLabel" Value="دۆخ" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] دەگۆڕدرێت" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] دادەمەزرێت" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] دەسڕدرێتەوە" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] چاک دەکرێتەوە" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] نوێ دەکرێتەوە" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] دەگۆڕدرێت" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] دادەمەزرێت" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] دەسڕدرێتەوە" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] چاک دەکرێتەوە" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] نوێ دەکرێتەوە" />
+  <String Id="ProgressTextInstallFiles" Value="فایلەکان کۆپی دەکرێن" />
+  <String Id="ProgressTextRemoveFiles" Value="فایلەکان دەسڕدرێنەوە" />
+  <String Id="ResumeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="بۆ بەردەوامبوون دوگمەی دامەزراندن هەڵبژێرە." />
+  <String Id="ResumeDlgInstall" Value="دامەزراندن" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}دامەزراندنی [ProductName] بەردەوام بکە" />
+  <String Id="SetupTypeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="تەواو" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="هەموو پێکهاتە بەردەستەکان دابمەزرێنە." />
+  <String Id="SetupTypeDlgCompleteText" Value="هەموو پێکهاتە بەردەستەکان دابمەزرێنە." />
+  <String Id="SetupTypeDlgCustomButton" Value="تایبەت" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="ئەو پێکهاتانە هەڵبژێرە کە پێویستن." />
+  <String Id="SetupTypeDlgCustomText" Value="ئەو پێکهاتانە هەڵبژێرە کە پێویستن." />
+  <String Id="SetupTypeDlgDescription" Value="جۆری دامەزراندن هەڵبژێرە." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}جۆری دامەزراندن" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ئاسایی" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="پێکهاتە ئاساییەکان دابمەزرێنە." />
+  <String Id="SetupTypeDlgTypicalText" Value="پێکهاتە ئاساییەکان دابمەزرێنە." />
+  <String Id="ShortcutName" Value="دروستکردنی MSI لە بوخچەوە" />
+  <String Id="UITextMenuAbsent" Value="ئەم پێکهاتەیە دامەمەزرێنە" />
+  <String Id="UITextMenuAdvertise" Value="پێکهاتەکە لە کاتی پێویست دابمەزرێنە" />
+  <String Id="UITextMenuAllCD" Value="پێکهاتە و ژێرپێکهاتەکان لە CD جێبەجێ بکە" />
+  <String Id="UITextMenuAllLocal" Value="پێکهاتە و ژێرپێکهاتەکان لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextMenuAllNetwork" Value="پێکهاتە و ژێرپێکهاتەکان لە تۆڕ جێبەجێ بکە" />
+  <String Id="UITextMenuCD" Value="پێکهاتەکە لە CD جێبەجێ بکە" />
+  <String Id="UITextMenuLocal" Value="پێکهاتەکە لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextMenuNetwork" Value="پێکهاتەکە لە تۆڕ جێبەجێ بکە" />
+  <String Id="UITextNewFolder" Value="بوخچە|بوخچەی نوێ" />
+  <String Id="UITextScriptInProgress" Value="زانیارییەکانی دامەزراندن کۆدەکرێنەوە…" />
+  <String Id="UITextSelAbsentAbsent" Value="ئەم پێکهاتەیە دامەمەزرێنە" />
+  <String Id="UITextSelAbsentAdvertise" Value="پێکهاتەکە لە کاتی پێویست دابمەزرێنە" />
+  <String Id="UITextSelAbsentCD" Value="پێکهاتەکە لە CD جێبەجێ بکە" />
+  <String Id="UITextSelAbsentLocal" Value="پێکهاتەکە لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextSelAbsentNetwork" Value="پێکهاتەکە لە تۆڕ جێبەجێ بکە" />
+  <String Id="UITextSelAdvertiseAbsent" Value="ئەم پێکهاتەیە دامەمەزرێنە" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="پێکهاتەکە لە کاتی پێویست دابمەزرێنە" />
+  <String Id="UITextSelAdvertiseCD" Value="پێکهاتەکە لە CD جێبەجێ بکە" />
+  <String Id="UITextSelAdvertiseLocal" Value="پێکهاتەکە لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextSelAdvertiseNetwork" Value="پێکهاتەکە لە تۆڕ جێبەجێ بکە" />
+  <String Id="UITextSelCDAbsent" Value="ئەم پێکهاتەیە دامەمەزرێنە" />
+  <String Id="UITextSelCDAdvertise" Value="پێکهاتەکە لە کاتی پێویست دابمەزرێنە" />
+  <String Id="UITextSelCDCD" Value="پێکهاتەکە لە CD جێبەجێ بکە" />
+  <String Id="UITextSelCDLocal" Value="پێکهاتەکە لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextSelChildCostNeg" Value="ئەم پێکهاتەیە [1] بۆشایی بەتاڵ دەکات." />
+  <String Id="UITextSelChildCostPos" Value="ئەم پێکهاتەیە [1] بۆشایی دەوێت." />
+  <String Id="UITextSelCostPending" Value="بۆشایی پێویستی پێکهاتەکە هەژمار دەکرێت…" />
+  <String Id="UITextSelLocalAbsent" Value="ئەم پێکهاتەیە دامەمەزرێنە" />
+  <String Id="UITextSelLocalAdvertise" Value="پێکهاتەکە لە کاتی پێویست دابمەزرێنە" />
+  <String Id="UITextSelLocalCD" Value="پێکهاتەکە لە CD جێبەجێ بکە" />
+  <String Id="UITextSelLocalLocal" Value="پێکهاتەکە لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextSelLocalNetwork" Value="پێکهاتەکە لە تۆڕ جێبەجێ بکە" />
+  <String Id="UITextSelNetworkAbsent" Value="ئەم پێکهاتەیە دامەمەزرێنە" />
+  <String Id="UITextSelNetworkAdvertise" Value="پێکهاتەکە لە کاتی پێویست دابمەزرێنە" />
+  <String Id="UITextSelNetworkLocal" Value="پێکهاتەکە لە دیسکی ناوخۆیی دابمەزرێنە" />
+  <String Id="UITextSelNetworkNetwork" Value="پێکهاتەکە لە تۆڕ جێبەجێ بکە" />
+  <String Id="UITextVolumeCostAvailable" Value="بۆشایی بەردەست" />
+  <String Id="UITextVolumeCostDifference" Value="جیاوازی" />
+  <String Id="UITextVolumeCostRequired" Value="بۆشایی پێویست" />
+  <String Id="UITextVolumeCostSize" Value="قەبارە" />
+  <String Id="UITextVolumeCostVolume" Value="درایڤ" />
+  <String Id="UserExit_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="UserExitDescription1" Value="کاتێک ئامادە بوویت دامەزرێنەرەکە بکەرەوە." />
+  <String Id="UserExitDescription2" Value="بۆ داخستنی یاریدەدەرەکە «تەواو» هەڵبژێرە." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}دامەزراندن هەڵوەشایەوە" />
+  <String Id="VerifyReadyDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="گۆڕین" />
+  <String Id="VerifyReadyDlgChangeText" Value="بۆ جێبەجێکردنی ڕێکخستنەکان «گۆڕین» هەڵبژێرە." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}ئامادەی گۆڕینی [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="دامەزراندن" />
+  <String Id="VerifyReadyDlgInstallText" Value="بۆ دەستپێکردن دوگمەی دامەزراندن هەڵبژێرە." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}ئامادەی دامەزراندنی [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="لابردن" />
+  <String Id="VerifyReadyDlgRemoveText" Value="بۆ بەردەوامبوون دوگمەی سڕینەوە هەڵبژێرە." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}ئامادەی سڕینەوەی [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="چاککردنەوە" />
+  <String Id="VerifyReadyDlgRepairText" Value="بۆ بەردەوامبوون دوگمەی چاککردنەوە هەڵبژێرە." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}ئامادەی چاککردنەوەی [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="نوێکردنەوە" />
+  <String Id="VerifyReadyDlgUpdateText" Value="بۆ دامەزراندنی وەشانی نوێ دوگمەی نوێکردنەوە هەڵبژێرە." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}ئامادەی نوێکردنەوەی [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="گەڕانەوە" />
+  <String Id="WaitForCostingDlgText" Value="بۆشایی پێویست لە دیسک هەژمار دەکرێت…" />
+  <String Id="WelcomeDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="ئەم یاریدەدەرە [ProductName] دادەمەزرێنێت. بۆ بەردەوامبوون «دواتر» هەڵبژێرە." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}بەخێربێیت بۆ دامەزراندنی [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="دامەزراندنی [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="بۆ نوێکردنەوەی [ProductName]، «دواتر» هەڵبژێرە." />
+  <String Id="WixUIBack" Value="گەڕانەوە" />
+  <String Id="WixUICancel" Value="هەڵوەشاندنەوە" />
+  <String Id="WixUIFinish" Value="تەواو" />
+  <String Id="WixUIIgnore" Value="پشتگوێخستن" />
+  <String Id="WixUINext" Value="دواتر" />
+  <String Id="WixUINo" Value="نەخێر" />
+  <String Id="WixUIOK" Value="باشە" />
+  <String Id="WixUIPrint" Value="چاپ" />
+  <String Id="WixUIRetry" Value="دووبارە هەوڵبدە" />
+  <String Id="WixUIYes" Value="بەڵێ" />
+</WixLocalization>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Theme xmlns="http://wixtoolset.org/schemas/v4/thmutil">
+  <Font Id="0" Height="-12" Weight="400" Foreground="windowtext" Background="window">Segoe UI</Font>
+  <Font Id="1" Height="-23" Weight="600" Foreground="windowtext" Background="window">Segoe UI</Font>
+  <Font Id="2" Height="-16" Weight="600" Foreground="windowtext" Background="window">Segoe UI</Font>
+  <Window Width="640" Height="467" FontId="0" HexStyle="00CA0000" Caption="#(loc.Caption)">
+    <Label X="26" Y="14" Width="588" Height="45" FontId="1" Visible="yes" DisablePrefix="yes">#(loc.Title)</Label>
+
+    <Page Name="Install">
+      <Label FontId="0" X="26" Y="63" Width="588" Height="56" DisablePrefix="yes">#(loc.InstallIntroduction)</Label>
+      <Richedit Name="EulaRichedit" X="26" Y="126" Width="588" Height="228" TabStop="yes" HexStyle="800000" />
+      <Checkbox FontId="0" Name="EulaAcceptCheckbox" X="26" Y="361" Width="588" Height="43" TabStop="yes" HideWhenDisabled="yes" HexStyle="2000">#(loc.InstallAcceptCheckbox)</Checkbox>
+      <Button FontId="0" Name="OptionsButton" X="26" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000" VisibleCondition="NOT WixStdBASuppressOptionsUI">
+        <Text>#(loc.InstallOptionsButton)</Text>
+        <ChangePageAction Page="Options" />
+      </Button>
+      <Button FontId="0" Name="InstallButton" X="252" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">#(loc.InstallInstallButton)</Button>
+      <Button FontId="0" Name="InstallCancelButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.InstallCancelButton)</Text>
+        <CloseWindowAction />
+      </Button>
+    </Page>
+
+    <Page Name="Options">
+      <Label X="26" Y="67" Width="588" Height="48" FontId="2" DisablePrefix="yes">#(loc.OptionsHeader)</Label>
+      <Label FontId="0" X="26" Y="126" Width="588" Height="38" DisablePrefix="yes">#(loc.OptionsLocationLabel)</Label>
+      <Editbox FontId="0" Name="InstallFolder" X="26" Y="172" Width="400" Height="38" TabStop="yes" FileSystemAutoComplete="yes" />
+      <Button FontId="0" Name="BrowseButton" X="440" Y="172" Width="174" Height="38" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.OptionsBrowseButton)</Text>
+        <BrowseDirectoryAction VariableName="InstallFolder" />
+      </Button>
+      <Button FontId="0" Name="OptionsOkButton" X="252" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.OptionsOkButton)</Text>
+        <ChangePageAction Page="Install" />
+      </Button>
+      <Button FontId="0" Name="OptionsCancelButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.OptionsCancelButton)</Text>
+        <ChangePageAction Page="Install" Cancel="yes" />
+      </Button>
+    </Page>
+
+    <Page Name="Loading">
+      <Label Name="CheckingForUpdatesLabel" X="26" Y="67" Width="588" Height="48" FontId="2" Visible="no" DisablePrefix="yes">#(loc.CheckingForUpdatesLabel)</Label>
+    </Page>
+
+    <Page Name="Help">
+      <Label X="26" Y="67" Width="588" Height="48" FontId="2" DisablePrefix="yes">#(loc.HelpHeader)</Label>
+      <Label FontId="0" X="26" Y="126" Width="588" Height="207" DisablePrefix="yes">#(loc.HelpText)</Label>
+      <Button FontId="0" Name="HelpCloseButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.HelpCloseButton)</Text>
+        <CloseWindowAction />
+      </Button>
+    </Page>
+
+    <Page Name="Progress">
+      <Label X="26" Y="67" Width="588" Height="48" FontId="2" DisablePrefix="yes">#(loc.ProgressHeader)</Label>
+      <Progressbar Name="OverallCalculatedProgressbar" X="26" Y="126" Width="588" Height="20" />
+      <Label FontId="0" Name="OverallProgressPackageText" X="26" Y="158" Width="588" Height="125" DisablePrefix="yes">#(loc.OverallProgressPackageText)</Label>
+      <Button FontId="0" Name="ProgressCancelButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">#(loc.ProgressCancelButton)</Button>
+    </Page>
+
+    <Page Name="Modify">
+      <Label X="26" Y="67" Width="588" Height="48" FontId="2" DisablePrefix="yes">#(loc.ModifyHeader)</Label>
+      <Button FontId="0" Name="RepairButton" X="26" Y="133" Width="285" Height="58" TabStop="yes" HexStyle="2000" HideWhenDisabled="yes">#(loc.ModifyRepairButton)</Button>
+      <Button FontId="0" Name="UninstallButton" X="329" Y="133" Width="285" Height="58" TabStop="yes" HexStyle="2000" HideWhenDisabled="yes">#(loc.ModifyUninstallButton)</Button>
+      <Button FontId="0" Name="ModifyUpdateButton" X="26" Y="215" Width="588" Height="44" TabStop="yes" HexStyle="2000" EnableCondition="WixStdBAUpdateAvailable" HideWhenDisabled="yes">#(loc.UpdateButton)</Button>
+      <Button FontId="0" Name="ModifyCancelButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.ModifyCancelButton)</Text>
+        <CloseWindowAction />
+      </Button>
+    </Page>
+
+    <Page Name="Success">
+      <Label X="26" Y="67" Width="588" Height="64" FontId="2" DisablePrefix="yes">#(loc.SuccessHeader)</Label>
+      <Label FontId="0" X="26" Y="153" Width="588" Height="100" DisablePrefix="yes" VisibleCondition="WixStdBARestartRequired">#(loc.SuccessRestartText)</Label>
+      <Button FontId="0" Name="LaunchButton" X="26" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000" HideWhenDisabled="yes">#(loc.SuccessLaunchButton)</Button>
+      <Button FontId="0" Name="SuccessRestartButton" X="252" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000" HideWhenDisabled="yes">#(loc.SuccessRestartButton)</Button>
+      <Button FontId="0" Name="SuccessCloseButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.SuccessCloseButton)</Text>
+        <CloseWindowAction />
+      </Button>
+    </Page>
+
+    <Page Name="Failure">
+      <Label X="26" Y="67" Width="588" Height="64" FontId="2" DisablePrefix="yes">#(loc.FailureHeader)</Label>
+      <Hypertext FontId="0" Name="FailureMessageText" X="26" Y="145" Width="588" Height="99" TabStop="yes" HideWhenDisabled="yes" />
+      <Hypertext FontId="0" Name="FailureLogFileLink" X="26" Y="251" Width="588" Height="39" TabStop="yes" HideWhenDisabled="yes">#(loc.FailureHyperlinkLogText)</Hypertext>
+      <Label FontId="0" X="26" Y="296" Width="588" Height="48" DisablePrefix="yes" VisibleCondition="WixStdBARestartRequired">#(loc.FailureRestartText)</Label>
+      <Button FontId="0" Name="FailureRestartButton" X="252" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000" HideWhenDisabled="yes">#(loc.FailureRestartButton)</Button>
+      <Button FontId="0" Name="FailureCloseButton" X="440" Y="413" Width="174" Height="35" TabStop="yes" HexStyle="2000">
+        <Text>#(loc.FailureCloseButton)</Text>
+        <CloseWindowAction />
+      </Button>
+    </Page>
+  </Window>
+</Theme>

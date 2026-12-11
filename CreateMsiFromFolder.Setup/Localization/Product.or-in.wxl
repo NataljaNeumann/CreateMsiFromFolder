@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="or-IN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ମୁଁ ଲାଇସେନ୍ସର ସର୍ତ୍ତଗୁଡ଼ିକ ଗ୍ରହଣ କରୁଛି" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ଲାଇସେନ୍ସ ଚୁକ୍ତି" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="BrowseDlgComboLabel" Value="ଖୋଜନ୍ତୁ" />
+  <String Id="BrowseDlgDescription" Value="ଅନ୍ୟ ଫୋଲ୍ଡର ବାଛନ୍ତୁ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ନୂଆ ଫୋଲ୍ଡର" />
+  <String Id="BrowseDlgPathLabel" Value="ଫୋଲ୍ଡରର ନାମ" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}ଅନ୍ୟ ଫୋଲ୍ଡର ବାଛନ୍ତୁ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ଉପରକୁ" />
+  <String Id="CancelDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="CancelDlgText" Value="ସ୍ଥାପନ ବାତିଲ କରିବେ କି?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="CustomizeDlgBrowse" Value="ଖୋଜନ୍ତୁ" />
+  <String Id="CustomizeDlgDescription" Value="ସ୍ଥାପନ ପାଇଁ ଅଂଶ ବାଛନ୍ତୁ" />
+  <String Id="CustomizeDlgDiskCost" Value="ଡିସ୍କ ସ୍ଥାନ" />
+  <String Id="CustomizeDlgLocationLabel" Value="ସ୍ଥାପନ ଫୋଲ୍ଡର" />
+  <String Id="CustomizeDlgReset" Value="ପୁନଃସ୍ଥାପନ" />
+  <String Id="CustomizeDlgText" Value="ଅଂଶଟି କିପରି ସ୍ଥାପନ ହେବ ତାହା ବାଛିବାକୁ ପାଖରେ ଥିବା ଚିହ୍ନ ବ୍ୟବହାର କରନ୍ତୁ।" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ସ୍ଥାପନ ପାଇଁ ଅଂଶ ବାଛନ୍ତୁ" />
+  <String Id="CustomizeDlgTree" Value="ସ୍ଥାପନ ପାଇଁ ଅଂଶ ବାଛନ୍ତୁ" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="DiskCostDlgDescription" Value="ଡିସ୍କ ସ୍ଥାନ" />
+  <String Id="DiskCostDlgText" Value="ପ୍ରତ୍ୟେକ ଡିସ୍କରେ ଖାଲି ଓ ଆବଶ୍ୟକ ସ୍ଥାନ ଦେଖନ୍ତୁ।" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ଡିସ୍କ ସ୍ଥାନ" />
+  <String Id="DowngradeError" Value="[ProductName] ର ଏକ ନୂଆ ସଂସ୍କରଣ ପୂର୍ବରୁ ସ୍ଥାପିତ ଅଛି।" />
+  <String Id="ErrorDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="ExitDialog_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="ExitDialogDescription" Value="ସମାପ୍ତ" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}ସମାପ୍ତ ହେଲା" />
+  <String Id="FatalError_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="FatalErrorDescription2" Value="ସମାପ୍ତ" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}କାର୍ଯ୍ୟ ବିଫଳ ହେଲା" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="FeaturesDlgChange" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="FeaturesDlgDescription" Value="ସ୍ଥାପନ ପାଇଁ ଅଂଶ ବାଛନ୍ତୁ" />
+  <String Id="FeaturesDlgInstall" Value="ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ସ୍ଥାପନ ପାଇଁ ଅଂଶ ବାଛନ୍ତୁ" />
+  <String Id="FeaturesDlgTree" Value="ସ୍ଥାପନ ପାଇଁ ଅଂଶ ବାଛନ୍ତୁ" />
+  <String Id="FilesInUse_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="FilesInUseExit" Value="ବନ୍ଦ କରନ୍ତୁ" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="InstallDirDlgChange" Value="ବଦଳାନ୍ତୁ…" />
+  <String Id="InstallDirDlgDescription" Value="ଏହି ଫୋଲ୍ଡର ପାଇଁ «ପରବର୍ତ୍ତୀ» ବା ଅନ୍ୟ ଫୋଲ୍ଡର ପାଇଁ «ବଦଳାନ୍ତୁ» ବାଛନ୍ତୁ।" />
+  <String Id="InstallDirDlgFolderLabel" Value="ସ୍ଥାପନ ଫୋଲ୍ଡର" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ସ୍ଥାପନ ଫୋଲ୍ଡର" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="InstallScopeDlgChange" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="InstallScopeDlgFolderLabel" Value="ସ୍ଥାପନ ଫୋଲ୍ଡର" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}ବିକଳ୍ପଗୁଡ଼ିକ" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="InvalidDirDlgText" Value="ଅନ୍ୟ ଫୋଲ୍ଡର ବାଛନ୍ତୁ" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="LicenseAgreementDlgDescription" Value="ଲାଇସେନ୍ସ ସର୍ତ୍ତାବଳୀ ଧ୍ୟାନ ଦେଇ ପଢ଼ନ୍ତୁ।" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ମୁଁ ଲାଇସେନ୍ସର ସର୍ତ୍ତଗୁଡ଼ିକ ଗ୍ରହଣ କରୁଛି" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ଲାଇସେନ୍ସ ଚୁକ୍ତି" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgDescription" Value="ବିକଳ୍ପଗୁଡ଼ିକ" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="ହଟାନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="ହଟାନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ହଟାନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ମରାମତି କରନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ମରାମତି କରନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ମରାମତି କରନ୍ତୁ" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ରକ୍ଷଣାବେକ୍ଷଣ" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ରକ୍ଷଣାବେକ୍ଷଣ" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="OutOfDiskDlgDescription" Value="ଡିସ୍କରେ ପର୍ଯ୍ୟାପ୍ତ ଖାଲି ସ୍ଥାନ ନାହିଁ।" />
+  <String Id="OutOfDiskDlgText" Value="ଡିସ୍କରେ ପର୍ଯ୍ୟାପ୍ତ ଖାଲି ସ୍ଥାନ ନାହିଁ।" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ଡିସ୍କ ସ୍ଥାନ" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ଡିସ୍କରେ ପର୍ଯ୍ୟାପ୍ତ ଖାଲି ସ୍ଥାନ ନାହିଁ।" />
+  <String Id="OutOfRbDiskDlgText" Value="ଡିସ୍କରେ ପର୍ଯ୍ୟାପ୍ତ ଖାଲି ସ୍ଥାନ ନାହିଁ।" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ଡିସ୍କ ସ୍ଥାନ" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="PrepareDlgDescription" Value="ସ୍ଥାପନର ଅଗ୍ରଗତି" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}ସ୍ଥାପନ ସହାୟକକୁ ସ୍ୱାଗତ" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1096 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="ProgressDlgProgressBar" Value="ସ୍ଥାପନର ଅଗ୍ରଗତି" />
+  <String Id="ProgressDlgStatusLabel" Value="ସ୍ଥିତି" />
+  <String Id="ProgressDlgTextInstalling" Value="ସ୍ଥାପନର ଅଗ୍ରଗତି" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}ସ୍ଥାପନର ଅଗ୍ରଗତି" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="ResumeDlgDescription" Value="ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="ResumeDlgInstall" Value="ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ସ୍ଥାପନ" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="SetupTypeDlgCompleteButton" Value="ସମ୍ପୂର୍ଣ୍ଣ" />
+  <String Id="SetupTypeDlgCustomButton" Value="ଇଚ୍ଛାମୁତାବକ" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}ବିକଳ୍ପଗୁଡ଼ିକ" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ସାଧାରଣ" />
+  <String Id="ShortcutName" Value="ଫୋଲ୍ଡରରୁ MSI ତିଆରି କରନ୍ତୁ" />
+  <String Id="UITextMenuAbsent" Value="ସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ" />
+  <String Id="UITextMenuAdvertise" Value="ଆବଶ୍ୟକ ହେଲେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextMenuAllCD" Value="ସିଡିରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextMenuAllLocal" Value="ଅଂଶ ଓ ଉପଅଂଶ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextMenuAllNetwork" Value="ନେଟୱର୍କରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextMenuCD" Value="ସିଡିରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextMenuLocal" Value="ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextMenuNetwork" Value="ନେଟୱର୍କରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextNewFolder" Value="ସ୍ଥାପନ ଫୋଲ୍ଡର|ନୂଆ ଫୋଲ୍ଡର" />
+  <String Id="UITextSelAbsentAbsent" Value="ସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ" />
+  <String Id="UITextSelAbsentAdvertise" Value="ଆବଶ୍ୟକ ହେଲେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelAbsentCD" Value="ସିଡିରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelAbsentLocal" Value="ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelAbsentNetwork" Value="ନେଟୱର୍କରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelAdvertiseAbsent" Value="ସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="ଆବଶ୍ୟକ ହେଲେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelAdvertiseCD" Value="ସିଡିରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelAdvertiseLocal" Value="ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ନେଟୱର୍କରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelCDAbsent" Value="ସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ" />
+  <String Id="UITextSelCDAdvertise" Value="ଆବଶ୍ୟକ ହେଲେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelCDCD" Value="ସିଡିରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelCDLocal" Value="ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelLocalAbsent" Value="ସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ" />
+  <String Id="UITextSelLocalAdvertise" Value="ଆବଶ୍ୟକ ହେଲେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelLocalCD" Value="ସିଡିରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelLocalLocal" Value="ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelLocalNetwork" Value="ନେଟୱର୍କରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextSelNetworkAbsent" Value="ସ୍ଥାପନ କରନ୍ତୁ ନାହିଁ" />
+  <String Id="UITextSelNetworkAdvertise" Value="ଆବଶ୍ୟକ ହେଲେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelNetworkLocal" Value="ଏହି କମ୍ପ୍ୟୁଟରରେ ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="UITextSelNetworkNetwork" Value="ନେଟୱର୍କରୁ ଚଲାନ୍ତୁ" />
+  <String Id="UITextVolumeCostAvailable" Value="ଖାଲି ସ୍ଥାନ" />
+  <String Id="UITextVolumeCostDifference" Value="ପାର୍ଥକ୍ୟ" />
+  <String Id="UITextVolumeCostRequired" Value="ଆବଶ୍ୟକ" />
+  <String Id="UITextVolumeCostSize" Value="ଆକାର" />
+  <String Id="UITextVolumeCostVolume" Value="ଡିସ୍କ" />
+  <String Id="UserExit_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="UserExitDescription2" Value="ସମାପ୍ତ" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}ବାତିଲ କରନ୍ତୁ" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="VerifyReadyDlgChange" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="VerifyReadyDlgInstall" Value="ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="VerifyReadyDlgInstallText" Value="ସ୍ଥାପନ କରନ୍ତୁ" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] ସ୍ଥାପନ" />
+  <String Id="VerifyReadyDlgRemove" Value="ହଟାନ୍ତୁ" />
+  <String Id="VerifyReadyDlgRepair" Value="ମରାମତି କରନ୍ତୁ" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="WaitForCostingDlgReturn" Value="ପଛକୁ" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="WelcomeDlgDescription" Value="ଏହି ସହାୟକ ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ [ProductName] ସ୍ଥାପନ କରିବ। ଲାଇସେନ୍ସ ଚୁକ୍ତିର ସର୍ତ୍ତାବଳୀ ଧ୍ୟାନ ଦେଇ ପଢ଼ନ୍ତୁ। ଅଧିକ ସେଟିଂ ପାଇଁ “[OptionsButton]” ବାଛନ୍ତୁ।" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ସ୍ଥାପନ ସହାୟକକୁ ସ୍ୱାଗତ" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] ସ୍ଥାପନ" />
+  <String Id="WixUIBack" Value="ପଛକୁ" />
+  <String Id="WixUICancel" Value="ବାତିଲ କରନ୍ତୁ" />
+  <String Id="WixUIFinish" Value="ସମାପ୍ତ" />
+  <String Id="WixUIIgnore" Value="ଏଡ଼ାନ୍ତୁ" />
+  <String Id="WixUINext" Value="ପରବର୍ତ୍ତୀ" />
+  <String Id="WixUINo" Value="ନା" />
+  <String Id="WixUIOK" Value="ପ୍ରୟୋଗ କରନ୍ତୁ" />
+  <String Id="WixUIPrint" Value="ମୁଦ୍ରଣ" />
+  <String Id="WixUIRetry" Value="ପୁଣି ଚେଷ୍ଟା" />
+  <String Id="WixUIYes" Value="ହଁ" />
+  <String Id="WaitForCostingDlgText" Value="ଡିସ୍କ ସ୍ଥାନ" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}ବଦଳାନ୍ତୁ" />
+  <String Id="ProgressDlgTextChanging" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}ମରାମତି କରନ୍ତୁ" />
+  <String Id="ProgressDlgTextRepairing" Value="ମରାମତି କରନ୍ତୁ" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}ହଟାନ୍ତୁ" />
+  <String Id="ProgressDlgTextRemoving" Value="ହଟାନ୍ତୁ" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}ସ୍ଥାପନର ଅଗ୍ରଗତି" />
+  <String Id="ProgressDlgTextUpdating" Value="ସ୍ଥାପନର ଅଗ୍ରଗତି" />
+  <String Id="VerifyReadyDlgChangeText" Value="ବଦଳାନ୍ତୁ" />
+  <String Id="VerifyReadyDlgRepairText" Value="ମରାମତି କରନ୍ତୁ" />
+  <String Id="VerifyReadyDlgRemoveText" Value="ହଟାନ୍ତୁ" />
+  <String Id="FatalErrorDescription1" Value="କାର୍ଯ୍ୟ ବିଫଳ ହେଲା" />
+</WixLocalization>

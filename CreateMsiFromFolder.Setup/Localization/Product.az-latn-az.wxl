@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="az-Latn-AZ" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Əlavə parametrlər" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Bütün istifadəçilər üçün" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Yalnız mənim üçün" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Quraşdır" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Lisenziya şərtlərini qəbul edirəm" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Lisenziya müqaviləsi" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="BrowseDlgComboLabel" Value="Burada axtar:" />
+  <String Id="BrowseDlgDescription" Value="Faylların yerləşəcəyi qovluğu seçin." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Yeni qovluq yarat" />
+  <String Id="BrowseDlgPathLabel" Value="Qovluğun adı:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Başqa qovluq seçin" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Bir səviyyə yuxarı keç" />
+  <String Id="CancelDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="CancelDlgText" Value="Quraşdırmanı ləğv etmək istəyirsiniz?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="CustomizeDlgBrowse" Value="Gözdən keçir" />
+  <String Id="CustomizeDlgDescription" Value="Komponentləri və quraşdırma üsulunu seçin." />
+  <String Id="CustomizeDlgDiskCost" Value="Disk sahəsi" />
+  <String Id="CustomizeDlgLocationLabel" Value="Yer:" />
+  <String Id="CustomizeDlgReset" Value="Sıfırla" />
+  <String Id="CustomizeDlgText" Value="Hər komponentin quraşdırma üsulunu seçmək üçün nişanlardan istifadə edin." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Quraşdırmanı fərdiləşdirin" />
+  <String Id="CustomizeDlgTree" Value="Mövcud komponentlər" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="DiskCostDlgDescription" Value="Seçilmiş komponentlər üçün disk sahəsi" />
+  <String Id="DiskCostDlgText" Value="İşarələnmiş disklərdə kifayət qədər yer yoxdur. Yer boşaldın, daha az komponent seçin və ya başqa diskdən istifadə edin." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Tələb olunan disk sahəsi" />
+  <String Id="DowngradeError" Value="[ProductName] proqramının daha yeni versiyası artıq quraşdırılıb." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="ExitDialog_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="ExitDialogDescription" Value="Köməkçini bağlamaq üçün Bitir düyməsini seçin." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Tamamlandı" />
+  <String Id="FatalError_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="FatalErrorDescription1" Value="Quraşdırma xəta səbəbindən dayandı. Yenidən cəhd etmək üçün quraşdırıcını başladın." />
+  <String Id="FatalErrorDescription2" Value="Köməkçini bağlamaq üçün Bitir düyməsini seçin." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Əməliyyat uğursuz oldu" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="FeaturesDlgChange" Value="Dəyişdir" />
+  <String Id="FeaturesDlgDescription" Value="Quraşdırılacaq komponentləri seçin." />
+  <String Id="FeaturesDlgInstall" Value="Quraşdır" />
+  <String Id="FeaturesDlgItemDescription" Value="Komponentin təsviri" />
+  <String Id="FeaturesDlgItemSize" Value="Komponentin ölçüsü" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Komponentləri seçin" />
+  <String Id="FeaturesDlgTree" Value="Mövcud komponentlər" />
+  <String Id="FilesInUse_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="FilesInUseDescription" Value="Başqa proqramlar yenilənməli olan fayllardan istifadə edir." />
+  <String Id="FilesInUseExit" Value="Bağla" />
+  <String Id="FilesInUseText" Value="Siyahıdakı proqramları bağlayın və Yenidən cəhd et düyməsini seçin." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}İstifadədə olan fayllar" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="InstallDirDlgChange" Value="Dəyişdir..." />
+  <String Id="InstallDirDlgDescription" Value="Bu qovluq üçün Növbəti, başqa qovluq üçün Dəyişdir düyməsini seçin." />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Quraşdırma qovluğu" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="InstallScopeDlgChange" Value="Dəyişdir..." />
+  <String Id="InstallScopeDlgDescription" Value="Proqramı kimin istifadə edə biləcəyini seçin." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Quraşdırma qovluğu" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Bütün istifadəçilər üçün" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Bütün istifadəçilər üçün" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Bütün istifadəçilər üçün" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Yalnız mənim üçün" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Yalnız mənim üçün" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}İstifadəçilər və quraşdırma qovluğu" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="InvalidDirDlgText" Value="Yerli diskdə qovluq seçin." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="LicenseAgreementDlgDescription" Value="Lisenziya müqaviləsini diqqətlə oxuyun." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Lisenziya şərtlərini qəbul edirəm" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Lisenziya müqaviləsi" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Dəyişdir" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Quraşdırılmış komponentləri dəyişdirin." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Ayrıca seçilə bilən komponent yoxdur." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Quraşdırılmış komponentləri dəyişdirin." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Mövcud quraşdırma üçün əməliyyat seçin." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Sil" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Sil" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="[ProductName] proqramını cihazdan silin." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Təmir et" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Təmir et" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Çatışmayan və ya zədələnmiş faylları və parametrləri bərpa edin." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Texniki xidmət" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="[ProductName] proqramını dəyişdirmək, təmir etmək və ya silmək olar. Növbəti düyməsini seçin." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] proqramına texniki xidmət" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="MsiRMFilesInUseDescription" Value="Başqa proqramlar yenilənməli olan fayllardan istifadə edir." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Proqramları açıq saxlayın və kompüteri sonra yenidən başladın." />
+  <String Id="MsiRMFilesInUseText" Value="Başqa proqramlar yenilənməli olan fayllardan istifadə edir." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}İstifadədə olan fayllar" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Proqramları bağlayın və quraşdırmadan sonra onları yenidən açmağa çalışın." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="OutOfDiskDlgDescription" Value="Diskdə kifayət qədər yer yoxdur" />
+  <String Id="OutOfDiskDlgText" Value="İşarələnmiş disklərdə kifayət qədər yer yoxdur. Yer boşaldın, daha az komponent seçin və ya başqa diskdən istifadə edin." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Diskdə kifayət qədər yer yoxdur" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Diskdə kifayət qədər yer yoxdur" />
+  <String Id="OutOfRbDiskDlgText" Value="İşarələnmiş disklərdə kifayət qədər yer yoxdur. Yer boşaldın, daha az komponent seçin və ya başqa diskdən istifadə edin." />
+  <String Id="OutOfRbDiskDlgText2" Value="Geri qaytarma funksiyasını söndürə bilərsiniz. Quraşdırma yarımçıq qalsa, əvvəlki vəziyyət bərpa olunmayacaq. Riski qəbul edirsinizsə, Bəli düyməsini seçin." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Diskdə kifayət qədər yer yoxdur" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="PrepareDlgDescription" Value="Quraşdırma hazırlanır." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] quraşdırılmasına xoş gəlmisiniz" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="ProductLanguage" Value="1068" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="ProgressDlgProgressBar" Value="Quraşdırmanın gedişi" />
+  <String Id="ProgressDlgStatusLabel" Value="Vəziyyət" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] dəyişdirilir" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] quraşdırılır" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] silinir" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] təmir edilir" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] yenilənir" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] dəyişdirilir" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] quraşdırılır" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] silinir" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] təmir edilir" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] yenilənir" />
+  <String Id="ProgressTextCreateShortcuts" Value="Qısayollar yaradılır" />
+  <String Id="ProgressTextInstallFiles" Value="Fayllar köçürülür" />
+  <String Id="ProgressTextRemoveFiles" Value="Fayllar silinir" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Qısayollar silinir" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="ResumeDlgDescription" Value="Yarımçıq quraşdırmaya davam etmək üçün Quraşdır düyməsini seçin." />
+  <String Id="ResumeDlgInstall" Value="Quraşdır" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] quraşdırılmasına davam edin" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Tam" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Bütün mövcud komponentləri quraşdırın." />
+  <String Id="SetupTypeDlgCompleteText" Value="Bütün mövcud komponentləri quraşdırın." />
+  <String Id="SetupTypeDlgCustomButton" Value="Fərdi" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Lazım olan komponentləri seçin." />
+  <String Id="SetupTypeDlgCustomText" Value="Lazım olan komponentləri seçin." />
+  <String Id="SetupTypeDlgDescription" Value="Quraşdırma növünü seçin." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Quraşdırma növü" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Standart" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Standart komponentləri quraşdırın." />
+  <String Id="SetupTypeDlgTypicalText" Value="Standart komponentləri quraşdırın." />
+  <String Id="ShortcutName" Value="Qovluqdan MSI yarat" />
+  <String Id="UITextMenuAbsent" Value="Bu komponenti quraşdırma" />
+  <String Id="UITextMenuAdvertise" Value="Komponenti lazım olduqda quraşdır" />
+  <String Id="UITextMenuAllCD" Value="Komponenti və alt komponentləri CD-dən işə sal" />
+  <String Id="UITextMenuAllLocal" Value="Komponenti və alt komponentləri yerli diskə quraşdır" />
+  <String Id="UITextMenuAllNetwork" Value="Komponenti və alt komponentləri şəbəkədən işə sal" />
+  <String Id="UITextMenuCD" Value="Komponenti CD-dən işə sal" />
+  <String Id="UITextMenuLocal" Value="Komponenti yerli diskə quraşdır" />
+  <String Id="UITextMenuNetwork" Value="Komponenti şəbəkədən işə sal" />
+  <String Id="UITextNewFolder" Value="Qovluq|Yeni qovluq" />
+  <String Id="UITextScriptInProgress" Value="Quraşdırma məlumatları toplanır..." />
+  <String Id="UITextSelAbsentAbsent" Value="Bu komponenti quraşdırma" />
+  <String Id="UITextSelAbsentAdvertise" Value="Komponenti lazım olduqda quraşdır" />
+  <String Id="UITextSelAbsentCD" Value="Komponenti CD-dən işə sal" />
+  <String Id="UITextSelAbsentLocal" Value="Komponenti yerli diskə quraşdır" />
+  <String Id="UITextSelAbsentNetwork" Value="Komponenti şəbəkədən işə sal" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Bu komponenti quraşdırma" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Komponenti lazım olduqda quraşdır" />
+  <String Id="UITextSelAdvertiseCD" Value="Komponenti CD-dən işə sal" />
+  <String Id="UITextSelAdvertiseLocal" Value="Komponenti yerli diskə quraşdır" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Komponenti şəbəkədən işə sal" />
+  <String Id="UITextSelCDAbsent" Value="Bu komponenti quraşdırma" />
+  <String Id="UITextSelCDAdvertise" Value="Komponenti lazım olduqda quraşdır" />
+  <String Id="UITextSelCDCD" Value="Komponenti CD-dən işə sal" />
+  <String Id="UITextSelCDLocal" Value="Komponenti yerli diskə quraşdır" />
+  <String Id="UITextSelChildCostNeg" Value="Bu komponent [1] yer boşaldır." />
+  <String Id="UITextSelChildCostPos" Value="Bu komponentə [1] yer lazımdır." />
+  <String Id="UITextSelCostPending" Value="Komponent üçün yer hesablanır..." />
+  <String Id="UITextSelLocalAbsent" Value="Bu komponenti quraşdırma" />
+  <String Id="UITextSelLocalAdvertise" Value="Komponenti lazım olduqda quraşdır" />
+  <String Id="UITextSelLocalCD" Value="Komponenti CD-dən işə sal" />
+  <String Id="UITextSelLocalLocal" Value="Komponenti yerli diskə quraşdır" />
+  <String Id="UITextSelLocalNetwork" Value="Komponenti şəbəkədən işə sal" />
+  <String Id="UITextSelNetworkAbsent" Value="Bu komponenti quraşdırma" />
+  <String Id="UITextSelNetworkAdvertise" Value="Komponenti lazım olduqda quraşdır" />
+  <String Id="UITextSelNetworkLocal" Value="Komponenti yerli diskə quraşdır" />
+  <String Id="UITextSelNetworkNetwork" Value="Komponenti şəbəkədən işə sal" />
+  <String Id="UITextVolumeCostAvailable" Value="Boş yer" />
+  <String Id="UITextVolumeCostDifference" Value="Fərq" />
+  <String Id="UITextVolumeCostRequired" Value="Tələb olunan yer" />
+  <String Id="UITextVolumeCostSize" Value="Tutum" />
+  <String Id="UITextVolumeCostVolume" Value="Disk" />
+  <String Id="UserExit_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="UserExitDescription1" Value="Hazır olduqda quraşdırıcını yenidən başladın." />
+  <String Id="UserExitDescription2" Value="Köməkçini bağlamaq üçün Bitir düyməsini seçin." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Quraşdırma ləğv edildi" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="VerifyReadyDlgChange" Value="Dəyişdir" />
+  <String Id="VerifyReadyDlgChangeText" Value="Parametrləri tətbiq etmək üçün Dəyişdir düyməsini seçin." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName] dəyişdirilməyə hazırdır" />
+  <String Id="VerifyReadyDlgInstall" Value="Quraşdır" />
+  <String Id="VerifyReadyDlgInstallText" Value="Başlamaq üçün Quraşdır, parametrlərə baxmaq üçün Geri düyməsini seçin." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] quraşdırılmağa hazırdır" />
+  <String Id="VerifyReadyDlgRemove" Value="Sil" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Proqramı silmək üçün Sil düyməsini seçin." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName] silinməyə hazırdır" />
+  <String Id="VerifyReadyDlgRepair" Value="Təmir et" />
+  <String Id="VerifyReadyDlgRepairText" Value="Quraşdırmanı bərpa etmək üçün Təmir et düyməsini seçin." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName] təmirə hazırdır" />
+  <String Id="VerifyReadyDlgUpdate" Value="Yenilə" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Yeni versiyanı quraşdırmaq üçün Yenilə düyməsini seçin." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName] yenilənməyə hazırdır" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="WaitForCostingDlgReturn" Value="Geri" />
+  <String Id="WaitForCostingDlgText" Value="Tələb olunan disk sahəsi hesablanır..." />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="WelcomeDlgDescription" Value="Köməkçi [ProductName] proqramını quraşdıracaq. Davam etmək üçün Növbəti düyməsini seçin." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] quraşdırılmasına xoş gəlmisiniz" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] quraşdırılması" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName] proqramını yeniləmək üçün Növbəti düyməsini seçin." />
+  <String Id="WixUIBack" Value="Geri" />
+  <String Id="WixUICancel" Value="Ləğv et" />
+  <String Id="WixUIFinish" Value="Bitir" />
+  <String Id="WixUIIgnore" Value="Nəzərə alma" />
+  <String Id="WixUINext" Value="Növbəti" />
+  <String Id="WixUINo" Value="Xeyr" />
+  <String Id="WixUIOK" Value="Oldu" />
+  <String Id="WixUIPrint" Value="Çap et" />
+  <String Id="WixUIRetry" Value="Yenidən cəhd et" />
+  <String Id="WixUIYes" Value="Bəli" />
+</WixLocalization>

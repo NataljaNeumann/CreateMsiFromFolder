@@ -290,8 +290,9 @@ jobs:
         run: |
           $setup = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Setup"
           $msi = Join-Path $setup "bin/x86/Release/${{ env.APP_NAME }}.Setup.msi"
-          $bundleProject = Join-Path $setup "Bundle/${{ env.APP_NAME }}.Bundle.wixproj"
-          $bundle = Join-Path $setup "Bundle/bin/x86/Release/${{ env.APP_NAME }}.Setup.exe"
+          $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Bundle"
+          $bundleProject = Join-Path $bundleDirectory "${{ env.APP_NAME }}.Bundle.wixproj"
+          $bundle = Join-Path $bundleDirectory "bin/x86/Release/${{ env.APP_NAME }}.Setup.exe"
           $signed = ($env:IS_DEV_PUSH -eq 'true' -or $env:IS_MAIN_PUSH -eq 'true') -and $env:HAS_SIGNING_SECRETS -eq 'true'
           $env:SETUP_SIGNING_CERTIFICATE = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}/MyCert.pfx"
           try {
@@ -299,13 +300,35 @@ jobs:
               & signtool.exe sign /f $env:SETUP_SIGNING_CERTIFICATE /p $env:SETUP_SIGNING_PASSWORD /tr http://timestamp.digicert.com /td sha256 /fd sha256 $msi
               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
             }
-            & msbuild $bundleProject /restore /p:Configuration=Release /p:Platform=x86 "/p:SignOutput=$signed"
+            & msbuild $bundleProject /restore /p:Configuration=Release /p:Platform=x86 /p:BuildProjectReferences=false "/p:SignOutput=$signed"
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
             $release = Join-Path $setup 'bin/x86/Release'
             $version = '${{ steps.increment.outputs.version }}'
-            Copy-Item -LiteralPath $msi -Destination (Join-Path $release "${{ env.APP_NAME }}_v$version.msi") -Force
+            [string]$msiFileName = "$($env:APP_NAME)_v$version.msi"
+            if ($msiFileName -cnotmatch '\ACreateMsiFromFolder_v[0-9A-Za-z.+-]+\.msi\z') { throw 'Invalid MSI release filename.' }
+            Copy-Item -LiteralPath $msi -Destination (Join-Path $release $msiFileName) -Force
             Copy-Item -LiteralPath $bundle -Destination (Join-Path $release "${{ env.APP_NAME }}_Setup_v$version.exe") -Force
+            # Stamp the adjacent MSI filename into the CMD and append the PS1 in full.
+            [string]$strSourcePath = Join-Path $release 'InstallMsiLocalized.ps1'
+            [string]$strOutputPath = Join-Path $release 'InstallMsiLocalized.cmd'
+            [string]$strPowerShell = [IO.File]::ReadAllText($strSourcePath)
+            # Pass paths via environment variables. CMD stops before the marker, and PowerShell
+            # executes the text below it with the absolute path to the adjacent MSI.
+            [string]$strHeader = @'
+            @echo off
+            setlocal DisableDelayedExpansion
+            set "CMF_MSI_LAUNCHER=%~f0"
+            set "CMF_MSI_PATH=%~dp0@MSI@"
+            if not "%~1"=="" set "CMF_MSI_PATH=%~f1"
+            "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$ErrorActionPreference = 'Stop'; $source = [IO.File]::ReadAllText($env:CMF_MSI_LAUNCHER); $body = ($source -split '(?m)^:CMF_POWERSHELL\r?\n', 2)[1]; & ([scriptblock]::Create($body)) -Path $env:CMF_MSI_PATH; exit $LASTEXITCODE"
+            exit /b %errorlevel%
+            :CMF_POWERSHELL
+            '@
+
+            $strHeader = $strHeader.Replace('@MSI@', $msiFileName)
+            [string]$strCommandFile = ($strHeader -creplace '\r?\n', [Environment]::NewLine) + [Environment]::NewLine + $strPowerShell
+            [IO.File]::WriteAllText($strOutputPath, $strCommandFile, [Text.UTF8Encoding]::new($false))
           } finally {
             if ($signed) {
               Remove-Item -LiteralPath $env:SETUP_SIGNING_CERTIFICATE -Force
@@ -396,6 +419,7 @@ jobs:
           path: |
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_v${{ steps.increment.outputs.version }}.msi
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_Setup_v${{ steps.increment.outputs.version }}.exe
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.ps1
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.cmd
 
       - name: Generate release notes (commits since last tag and same major.minor)
@@ -627,8 +651,9 @@ jobs:
 
           $files = Get-ChildItem -Path $pattern -File -ErrorAction SilentlyContinue
           $bundlePath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/${app}_Setup_v$version.exe"
-          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.cmd"
-          $files2 = Get-ChildItem -LiteralPath $pattern2, $bundlePath, $launcherPath -File -ErrorAction SilentlyContinue
+          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.ps1"
+          $commandLauncherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.cmd"
+          $files2 = Get-ChildItem -LiteralPath $pattern2, $bundlePath, $launcherPath, $commandLauncherPath -File -ErrorAction SilentlyContinue
 
           if ((-not $files -or $files.Count -eq 0) -and
               (-not $files2 -or $files2.Count -eq 0)){

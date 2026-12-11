@@ -1,0 +1,183 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="mt-MT" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Installa" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Naċċetta l-kundizzjonijiet tal-liċenzja" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Ftehim tal-liċenzja" />
+  <String Id="BrowseDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Fittex fi:" />
+  <String Id="BrowseDlgDescription" Value="Agħżel folder ieħor" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Oħloq folder ġdid" />
+  <String Id="BrowseDlgPathLabel" Value="Isem il-folder:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Agħżel folder ieħor" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Itla’ livell wieħed" />
+  <String Id="CancelDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="CancelDlgText" Value="Trid tikkanċella l-installazzjoni?" />
+  <String Id="CustomizeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Fittex" />
+  <String Id="CustomizeDlgDescription" Value="Agħżel il-komponenti li trid tinstalla." />
+  <String Id="CustomizeDlgDiskCost" Value="Spazju meħtieġ fuq id-diska" />
+  <String Id="CustomizeDlgLocationLabel" Value="Post:" />
+  <String Id="CustomizeDlgReset" Value="Irrisettja" />
+  <String Id="CustomizeDlgText" Value="Uża l-ikoni biex tagħżel kif jiġi installat kull komponent." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Ippersonalizza l-installazzjoni" />
+  <String Id="CustomizeDlgTree" Value="Agħżel il-komponenti" />
+  <String Id="DiskCostDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Spazju meħtieġ fuq id-diska" />
+  <String Id="DiskCostDlgText" Value="M’hemmx biżżejjed spazju fid-drajvs immarkati. Ħeles spazju, agħżel inqas komponenti jew uża drajv ieħor." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Spazju meħtieġ fuq id-diska" />
+  <String Id="DowngradeError" Value="Verżjoni aktar ġdida ta’ [ProductName] diġà installata." />
+  <String Id="ErrorDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Agħżel «Temm» biex tagħlaq l-assistent." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Lest" />
+  <String Id="FatalError_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Agħżel «Temm» biex tagħlaq l-assistent." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}L-operazzjoni falliet" />
+  <String Id="FeaturesDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Ibdel" />
+  <String Id="FeaturesDlgDescription" Value="Agħżel il-komponenti li trid tinstalla." />
+  <String Id="FeaturesDlgInstall" Value="Installa" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Agħżel il-komponenti" />
+  <String Id="FeaturesDlgTree" Value="Agħżel il-komponenti" />
+  <String Id="FilesInUse_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="FilesInUseExit" Value="Agħlaq" />
+  <String Id="InstallDirDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Ibdel…" />
+  <String Id="InstallDirDlgDescription" Value="Agħżel «Li jmiss» biex tuża dan il-folder jew «Ibdel» biex tagħżel ieħor." />
+  <String Id="InstallDirDlgFolderLabel" Value="Fowlder tal-installazzjoni" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Fowlder tal-installazzjoni" />
+  <String Id="InstallScopeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Ibdel…" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Fowlder tal-installazzjoni" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Għall-utenti kollha" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Għalija biss" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Tip ta’ installazzjoni" />
+  <String Id="InvalidDirDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Agħżel folder fuq drajv lokali." />
+  <String Id="LicenseAgreementDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Aqra sew il-ftehim tal-liċenzja." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Naċċetta l-kundizzjonijiet tal-liċenzja" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Ftehim tal-liċenzja" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Ibdel" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Ibdel il-komponenti installati." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Ibdel il-komponenti installati." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Agħżel azzjoni għall-installazzjoni eżistenti." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Iddiżinstalla" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Iddiżinstalla" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Neħħi [ProductName] mit-tagħmir." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Sewwi" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Sewwi" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Irrestawra l-fajls neqsin jew bil-ħsara." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Manutenzjoni" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Manutenzjoni" />
+  <String Id="MsiRMFilesInUse_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="M’hemmx biżżejjed spazju fid-drajvs immarkati. Ħeles spazju, agħżel inqas komponenti jew uża drajv ieħor." />
+  <String Id="OutOfDiskDlgText" Value="M’hemmx biżżejjed spazju fid-drajvs immarkati. Ħeles spazju, agħżel inqas komponenti jew uża drajv ieħor." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Spazju meħtieġ fuq id-diska" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Spazju meħtieġ fuq id-diska" />
+  <String Id="OutOfRbDiskDlgText" Value="M’hemmx biżżejjed spazju fid-drajvs immarkati. Ħeles spazju, agħżel inqas komponenti jew uża drajv ieħor." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Spazju meħtieġ fuq id-diska" />
+  <String Id="PrepareDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Qed titħejja l-installazzjoni." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Merħba fl-installazzjoni ta’ [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="ProductLanguage" Value="1082" />
+  <String Id="ProgressDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Progress tal-installazzjoni" />
+  <String Id="ProgressDlgStatusLabel" Value="Stat" />
+  <String Id="ProgressDlgTextInstalling" Value="Progress tal-installazzjoni" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Progress tal-installazzjoni" />
+  <String Id="ResumeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Agħżel il-buttuna tal-installazzjoni biex tibda." />
+  <String Id="ResumeDlgInstall" Value="Installa" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Installazzjoni ta' [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Sħiħa" />
+  <String Id="SetupTypeDlgCustomButton" Value="Personalizzata" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Tip ta’ installazzjoni" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Tipika" />
+  <String Id="ShortcutName" Value="Oħloq MSI minn folder" />
+  <String Id="UITextMenuAbsent" Value="Tinstallax dan il-komponent" />
+  <String Id="UITextMenuAdvertise" Value="Installa l-komponent meta jkun meħtieġ" />
+  <String Id="UITextMenuAllCD" Value="Ħaddem il-komponent minn CD" />
+  <String Id="UITextMenuAllLocal" Value="Installa l-komponent u s-subkomponenti fuq drajv lokali" />
+  <String Id="UITextMenuAllNetwork" Value="Ħaddem il-komponent min-netwerk" />
+  <String Id="UITextMenuCD" Value="Ħaddem il-komponent minn CD" />
+  <String Id="UITextMenuLocal" Value="Installa l-komponent fuq drajv lokali" />
+  <String Id="UITextMenuNetwork" Value="Ħaddem il-komponent min-netwerk" />
+  <String Id="UITextNewFolder" Value="Folder|Folder ġdid" />
+  <String Id="UITextSelAbsentAbsent" Value="Tinstallax dan il-komponent" />
+  <String Id="UITextSelAbsentAdvertise" Value="Installa l-komponent meta jkun meħtieġ" />
+  <String Id="UITextSelAbsentCD" Value="Ħaddem il-komponent minn CD" />
+  <String Id="UITextSelAbsentLocal" Value="Installa l-komponent fuq drajv lokali" />
+  <String Id="UITextSelAbsentNetwork" Value="Ħaddem il-komponent min-netwerk" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Tinstallax dan il-komponent" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Installa l-komponent meta jkun meħtieġ" />
+  <String Id="UITextSelAdvertiseCD" Value="Ħaddem il-komponent minn CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Installa l-komponent fuq drajv lokali" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Ħaddem il-komponent min-netwerk" />
+  <String Id="UITextSelCDAbsent" Value="Tinstallax dan il-komponent" />
+  <String Id="UITextSelCDAdvertise" Value="Installa l-komponent meta jkun meħtieġ" />
+  <String Id="UITextSelCDCD" Value="Ħaddem il-komponent minn CD" />
+  <String Id="UITextSelCDLocal" Value="Installa l-komponent fuq drajv lokali" />
+  <String Id="UITextSelChildCostNeg" Value="Dan il-komponent jeħles [1] spazju." />
+  <String Id="UITextSelChildCostPos" Value="Dan il-komponent jeħtieġ [1] spazju." />
+  <String Id="UITextSelLocalAbsent" Value="Tinstallax dan il-komponent" />
+  <String Id="UITextSelLocalAdvertise" Value="Installa l-komponent meta jkun meħtieġ" />
+  <String Id="UITextSelLocalCD" Value="Ħaddem il-komponent minn CD" />
+  <String Id="UITextSelLocalLocal" Value="Installa l-komponent fuq drajv lokali" />
+  <String Id="UITextSelLocalNetwork" Value="Ħaddem il-komponent min-netwerk" />
+  <String Id="UITextSelNetworkAbsent" Value="Tinstallax dan il-komponent" />
+  <String Id="UITextSelNetworkAdvertise" Value="Installa l-komponent meta jkun meħtieġ" />
+  <String Id="UITextSelNetworkLocal" Value="Installa l-komponent fuq drajv lokali" />
+  <String Id="UITextSelNetworkNetwork" Value="Ħaddem il-komponent min-netwerk" />
+  <String Id="UITextVolumeCostAvailable" Value="Spazju disponibbli" />
+  <String Id="UITextVolumeCostDifference" Value="Differenza" />
+  <String Id="UITextVolumeCostRequired" Value="Spazju meħtieġ" />
+  <String Id="UITextVolumeCostSize" Value="Kapaċità" />
+  <String Id="UITextVolumeCostVolume" Value="Drajv" />
+  <String Id="UserExit_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="UserExitDescription2" Value="Agħżel «Temm» biex tagħlaq l-assistent." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Ikkanċella" />
+  <String Id="VerifyReadyDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Ibdel" />
+  <String Id="VerifyReadyDlgInstall" Value="Installa" />
+  <String Id="VerifyReadyDlgInstallText" Value="Agħżel il-buttuna tal-installazzjoni biex tibda." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Installazzjoni ta' [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Iddiżinstalla" />
+  <String Id="VerifyReadyDlgRepair" Value="Sewwi" />
+  <String Id="WaitForCostingDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Lura" />
+  <String Id="WelcomeDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Dan l-assistent se jinstalla [ProductName]. Agħżel «Li jmiss» biex tkompli." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Merħba fl-installazzjoni ta’ [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Installazzjoni ta' [ProductName]" />
+  <String Id="WixUIBack" Value="Lura" />
+  <String Id="WixUICancel" Value="Ikkanċella" />
+  <String Id="WixUIFinish" Value="Temm" />
+  <String Id="WixUIIgnore" Value="Injora" />
+  <String Id="WixUINext" Value="Li jmiss" />
+  <String Id="WixUINo" Value="Le" />
+  <String Id="WixUIOK" Value="Tajjeb" />
+  <String Id="WixUIPrint" Value="Stampa" />
+  <String Id="WixUIRetry" Value="Erġa’ pprova" />
+  <String Id="WixUIYes" Value="Iva" />
+  <String Id="WaitForCostingDlgText" Value="Qed jiġi kkalkulat l-ispazju meħtieġ…" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Qed jinbidel [ProductName]" />
+  <String Id="ProgressDlgTextChanging" Value="Qed jinbidel [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Qed jissewwa [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Qed jissewwa [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Qed jitneħħa [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Qed jitneħħa [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Qed jiġi aġġornat [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Qed jiġi aġġornat [ProductName]" />
+  <String Id="VerifyReadyDlgChangeText" Value="Agħżel «Ibdel» biex tapplika l-bidliet." />
+  <String Id="VerifyReadyDlgRepairText" Value="Agħżel il-buttuna tat-tiswija biex tkompli." />
+  <String Id="VerifyReadyDlgRemoveText" Value="Agħżel il-buttuna tat-tneħħija biex tkompli." />
+  <String Id="FatalErrorDescription1" Value="L-installazzjoni waqfet minħabba żball. Erġa’ ħaddem l-assistent biex tipprova mill-ġdid." />
+</WixLocalization>

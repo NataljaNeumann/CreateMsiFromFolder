@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="nl-NL">
+  <String Id="ProductLanguage" Value="1043" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="DowngradeError" Value="Er is al een nieuwere versie van [ProductName] geïnstalleerd." />
+  <String Id="ShortcutName" Value="MSI maken vanuit een map" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

@@ -1,6 +1,6 @@
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
-  <Package Name="CreateMsiFromFolder" Language="1033" Version="1.0.15.0" Manufacturer="NataljaNeumann@gmx.de" UpgradeCode="B0C7BFBE-4F66-4C6D-B6A4-3A77A7A8F5A2" Scope="perMachine">
-    <MajorUpgrade DowngradeErrorMessage="A newer version of CreateMsiFromFolder has already been installed." />
+  <Package Name="CreateMsiFromFolder" Language="!(loc.ProductLanguage)" Codepage="!(loc.ProductCodepage)" Version="1.0.15.0" Manufacturer="NataljaNeumann@gmx.de" UpgradeCode="B0C7BFBE-4F66-4C6D-B6A4-3A77A7A8F5A2" Scope="perMachine">
+    <MajorUpgrade IgnoreLanguage="yes" DowngradeErrorMessage="!(loc.DowngradeError)" />
     <MediaTemplate EmbedCab="yes" />
     <Directory Id="TARGETDIR" Name="SourceDir">
       <Directory Id="ProgramFilesFolder">
@@ -13,7 +13,7 @@
       <Directory Id="WindowsMenuFolder" Name="CreateMsiFromFolder" />
     </StandardDirectory>
     <StandardDirectory Id="DesktopFolder" />
-    <WixVariable Id="WixUILicenseRtf" Value="$(var.CreateMsiFromFolder.TargetDir).\license.rtf" />
+    <WixVariable Id="WixUILicenseRtf" Value="!(loc.LicenseRtf)" />
     <ui:WixUI Id="WixUI_InstallDir" InstallDirectory="INSTALLFOLDER" />
     <DirectoryRef Id="INSTALLFOLDER">
       <Component Id="_" Guid="E94CE521-1170-4BB2-80C3-971822225B6E">
@@ -29,9 +29,9 @@
     <DirectoryRef Id="WindowsMenuFolder">
       <Component Id="WindowsMenuShortcuts" Guid="2845423E-CAE2-492A-BF59-1519B4ED5465">
         <RemoveFolder Id="RemoveWindowsMenuFolder" Directory="WindowsMenuFolder" On="uninstall" />
-        <RegistryValue Root="HKCU" Key="Software\NataljaNeumann@gmx.de\CreateMsiFromFolder" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
-        <Shortcut Id="CreateMsiFromFolder_exe_pfx" Directory="WindowsMenuFolder" Name="Create Msi From Folder" Target="[INSTALLFOLDER]CreateMsiFromFolder.exe" WorkingDirectory="INSTALLFOLDER" />
-        <Shortcut Id="CreateMsiFromFolder_exe_2_pfx" Directory="DesktopFolder" Name="Create Msi From Folder" Target="[INSTALLFOLDER]CreateMsiFromFolder.exe" WorkingDirectory="INSTALLFOLDER" />
+        <RegistryValue Root="HKCU" Key="Software\NataljaNeumann\CreateMsiFromFolder" Name="Installed" Type="integer" Value="1" KeyPath="yes" />
+        <Shortcut Id="CreateMsiFromFolder_exe_pfx" Directory="WindowsMenuFolder" Name="!(loc.ShortcutName)" Target="[INSTALLFOLDER]CreateMsiFromFolder.exe" WorkingDirectory="INSTALLFOLDER" />
+        <Shortcut Id="CreateMsiFromFolder_exe_2_pfx" Directory="DesktopFolder" Name="!(loc.ShortcutName)" Target="[INSTALLFOLDER]CreateMsiFromFolder.exe" WorkingDirectory="INSTALLFOLDER" />
       </Component>
     </DirectoryRef>
     <Feature Id="CreateMsiFromFolder" Title="CreateMsiFromFolder" Level="1">

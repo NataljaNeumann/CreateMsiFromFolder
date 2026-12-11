@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="quz-PE" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] churay" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Churay" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Licenciapa kamachiykunata chaskini" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Saqillpa rimanakuy" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] churay" />
+  <String Id="BrowseDlgComboLabel" Value="Maskay" />
+  <String Id="BrowseDlgDescription" Value="Huk waqaychanata akllay" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Musuq waqaychana" />
+  <String Id="BrowseDlgPathLabel" Value="Waqaychanap sutin" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Huk waqaychanata akllay" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Wichay" />
+  <String Id="CancelDlg_Title" Value="[ProductName] churay" />
+  <String Id="CancelDlgText" Value="Churayta saqiyta munankichu?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] churay" />
+  <String Id="CustomizeDlgBrowse" Value="Maskay" />
+  <String Id="CustomizeDlgDescription" Value="Churana rakikunata akllay" />
+  <String Id="CustomizeDlgDiskCost" Value="Diskupi kiti" />
+  <String Id="CustomizeDlgLocationLabel" Value="Churana willañiqi waqaychana" />
+  <String Id="CustomizeDlgReset" Value="Kutichiy" />
+  <String Id="CustomizeDlgText" Value="Sapa rakipa sanampanta ñitiy imayna churanapaq akllanaykipaq." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Churana rakikunata akllay" />
+  <String Id="CustomizeDlgTree" Value="Churana rakikunata akllay" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] churay" />
+  <String Id="DiskCostDlgDescription" Value="Diskupi kiti" />
+  <String Id="DiskCostDlgText" Value="Sapa diskupi chusaq kitita churaypaq munasqa kititawan qaway." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Diskupi kiti" />
+  <String Id="DowngradeError" Value="[ProductName] nisqap aswan musuq mirachiqnin ñam churasqaña." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] churay" />
+  <String Id="ExitDialog_Title" Value="[ProductName] churay" />
+  <String Id="ExitDialogDescription" Value="Tukuy" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Tukurqun" />
+  <String Id="FatalError_Title" Value="[ProductName] churay" />
+  <String Id="FatalErrorDescription2" Value="Tukuy" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Rurayqa manam atikurqanchu" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] churay" />
+  <String Id="FeaturesDlgChange" Value="Tikray" />
+  <String Id="FeaturesDlgDescription" Value="Churana rakikunata akllay" />
+  <String Id="FeaturesDlgInstall" Value="Churay" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Churana rakikunata akllay" />
+  <String Id="FeaturesDlgTree" Value="Churana rakikunata akllay" />
+  <String Id="FilesInUse_Title" Value="[ProductName] churay" />
+  <String Id="FilesInUseExit" Value="Wisqay" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] churay" />
+  <String Id="InstallDirDlgChange" Value="Tikray…" />
+  <String Id="InstallDirDlgDescription" Value="Kay waqaychanapaq «Qatiq» nisqata, hukpaq «Tikray» nisqata akllay." />
+  <String Id="InstallDirDlgFolderLabel" Value="Churana willañiqi waqaychana" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Churana willañiqi waqaychana" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] churay" />
+  <String Id="InstallScopeDlgChange" Value="Tikray" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Churana willañiqi waqaychana" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Kay computadorapi churay" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Akllanakuna" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] churay" />
+  <String Id="InvalidDirDlgText" Value="Huk waqaychanata akllay" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] churay" />
+  <String Id="LicenseAgreementDlgDescription" Value="Saqillpa kamachiykunata allinta ñawinchay." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Licenciapa kamachiykunata chaskini" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Saqillpa rimanakuy" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] churay" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Tikray" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Tikray" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Tikray" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Akllanakuna" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Qichuy" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Qichuy" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Qichuy" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Allinchay" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Allinchay" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Allinchay" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Allichay" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] churay" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Allichay" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] churay" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] churay" />
+  <String Id="OutOfDiskDlgDescription" Value="Diskupi chusaq kiti mana aypanchu." />
+  <String Id="OutOfDiskDlgText" Value="Diskupi chusaq kiti mana aypanchu." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Diskupi kiti" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] churay" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Diskupi chusaq kiti mana aypanchu." />
+  <String Id="OutOfRbDiskDlgText" Value="Diskupi chusaq kiti mana aypanchu." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Diskupi kiti" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] churay" />
+  <String Id="PrepareDlgDescription" Value="Churaypa puririynin" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Churana yanapaqman allin hamusqayki" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 3179 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] churay" />
+  <String Id="ProgressDlgProgressBar" Value="Churaypa puririynin" />
+  <String Id="ProgressDlgStatusLabel" Value="Kaynin" />
+  <String Id="ProgressDlgTextInstalling" Value="Churaypa puririynin" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Churaypa puririynin" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] churay" />
+  <String Id="ResumeDlgDescription" Value="Churay" />
+  <String Id="ResumeDlgInstall" Value="Churay" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] churay" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] churay" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Lliw" />
+  <String Id="SetupTypeDlgCustomButton" Value="Akllasqa" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Akllanakuna" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Sapa kuti" />
+  <String Id="ShortcutName" Value="Waqaychanamanta MSI ruray" />
+  <String Id="UITextMenuAbsent" Value="Ama churaychu" />
+  <String Id="UITextMenuAdvertise" Value="Munaspa churay" />
+  <String Id="UITextMenuAllCD" Value="CDmanta llamk’achiy" />
+  <String Id="UITextMenuAllLocal" Value="Rakinta huchuy rakinkunatawan churay" />
+  <String Id="UITextMenuAllNetwork" Value="Llikamanta llamk’achiy" />
+  <String Id="UITextMenuCD" Value="CDmanta llamk’achiy" />
+  <String Id="UITextMenuLocal" Value="Kay computadorapi churay" />
+  <String Id="UITextMenuNetwork" Value="Llikamanta llamk’achiy" />
+  <String Id="UITextNewFolder" Value="Churana willañiqi waqaychana|Musuq waqaychana" />
+  <String Id="UITextSelAbsentAbsent" Value="Ama churaychu" />
+  <String Id="UITextSelAbsentAdvertise" Value="Munaspa churay" />
+  <String Id="UITextSelAbsentCD" Value="CDmanta llamk’achiy" />
+  <String Id="UITextSelAbsentLocal" Value="Kay computadorapi churay" />
+  <String Id="UITextSelAbsentNetwork" Value="Llikamanta llamk’achiy" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Ama churaychu" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Munaspa churay" />
+  <String Id="UITextSelAdvertiseCD" Value="CDmanta llamk’achiy" />
+  <String Id="UITextSelAdvertiseLocal" Value="Kay computadorapi churay" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Llikamanta llamk’achiy" />
+  <String Id="UITextSelCDAbsent" Value="Ama churaychu" />
+  <String Id="UITextSelCDAdvertise" Value="Munaspa churay" />
+  <String Id="UITextSelCDCD" Value="CDmanta llamk’achiy" />
+  <String Id="UITextSelCDLocal" Value="Kay computadorapi churay" />
+  <String Id="UITextSelLocalAbsent" Value="Ama churaychu" />
+  <String Id="UITextSelLocalAdvertise" Value="Munaspa churay" />
+  <String Id="UITextSelLocalCD" Value="CDmanta llamk’achiy" />
+  <String Id="UITextSelLocalLocal" Value="Kay computadorapi churay" />
+  <String Id="UITextSelLocalNetwork" Value="Llikamanta llamk’achiy" />
+  <String Id="UITextSelNetworkAbsent" Value="Ama churaychu" />
+  <String Id="UITextSelNetworkAdvertise" Value="Munaspa churay" />
+  <String Id="UITextSelNetworkLocal" Value="Kay computadorapi churay" />
+  <String Id="UITextSelNetworkNetwork" Value="Llikamanta llamk’achiy" />
+  <String Id="UITextVolumeCostAvailable" Value="Chusaq kiti" />
+  <String Id="UITextVolumeCostDifference" Value="Hukniray" />
+  <String Id="UITextVolumeCostRequired" Value="Munasqa" />
+  <String Id="UITextVolumeCostSize" Value="Sayay" />
+  <String Id="UITextVolumeCostVolume" Value="Disku" />
+  <String Id="UserExit_Title" Value="[ProductName] churay" />
+  <String Id="UserExitDescription2" Value="Tukuy" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Saqiy" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] churay" />
+  <String Id="VerifyReadyDlgChange" Value="Tikray" />
+  <String Id="VerifyReadyDlgInstall" Value="Churay" />
+  <String Id="VerifyReadyDlgInstallText" Value="Churay" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] churay" />
+  <String Id="VerifyReadyDlgRemove" Value="Qichuy" />
+  <String Id="VerifyReadyDlgRepair" Value="Allinchay" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] churay" />
+  <String Id="WaitForCostingDlgReturn" Value="Kutiy" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] churay" />
+  <String Id="WelcomeDlgDescription" Value="Kay yanapaqmi [ProductName] nisqata dispositivoykipi churachinqa." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Churana yanapaqman allin hamusqayki" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] churay" />
+  <String Id="WixUIBack" Value="Kutiy" />
+  <String Id="WixUICancel" Value="Saqiy" />
+  <String Id="WixUIFinish" Value="Tukuy" />
+  <String Id="WixUIIgnore" Value="Saqiy" />
+  <String Id="WixUINext" Value="Qatiq" />
+  <String Id="WixUINo" Value="Mana" />
+  <String Id="WixUIOK" Value="Churay" />
+  <String Id="WixUIPrint" Value="Ñitiy" />
+  <String Id="WixUIRetry" Value="Watiqmanta" />
+  <String Id="WixUIYes" Value="Arí" />
+  <String Id="WaitForCostingDlgText" Value="Diskupi kiti" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Tikray" />
+  <String Id="ProgressDlgTextChanging" Value="Tikray" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Allinchay" />
+  <String Id="ProgressDlgTextRepairing" Value="Allinchay" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Qichuy" />
+  <String Id="ProgressDlgTextRemoving" Value="Qichuy" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Churaypa puririynin" />
+  <String Id="ProgressDlgTextUpdating" Value="Churaypa puririynin" />
+  <String Id="VerifyReadyDlgChangeText" Value="Tikray" />
+  <String Id="VerifyReadyDlgRepairText" Value="Allinchay" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Qichuy" />
+  <String Id="FatalErrorDescription1" Value="Rurayqa manam atikurqanchu" />
+</WixLocalization>

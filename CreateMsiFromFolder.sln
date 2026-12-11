@@ -6,6 +6,20 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CreateMsiFromFolder", "Crea
 EndProject
 Project("{B7DD6F7E-DEF8-4E67-B5B7-07EF123DB6F0}") = "CreateMsiFromFolder.Setup", "CreateMsiFromFolder.Setup\CreateMsiFromFolder.Setup.wixproj", "{A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73}"
 EndProject
+Project("{B7DD6F7E-DEF8-4E67-B5B7-07EF123DB6F0}") = "CreateMsiFromFolder.Bundle", "CreateMsiFromFolder.Bundle\CreateMsiFromFolder.Bundle.wixproj", "{39FA4CCA-FF4F-4235-9B17-653B9F38CFE6}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "BundleLanguageUi", "CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.vcxproj", "{4A610552-DA47-4E9D-9996-939F9239BE14}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CreateMsiFromFolder.MsiBundle", "CreateMsiFromFolder.MsiBundle\CreateMsiFromFolder.MsiBundle.vcxproj", "{D77B46F8-60B5-4A66-86BC-A06778EDF02A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73} = {A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "CreateMsiFromFolder.MsiBundleUncompressed", "CreateMsiFromFolder.MsiBundleUncompressed\CreateMsiFromFolder.MsiBundleUncompressed.vcxproj", "{E8E58551-B84A-44B6-990F-9318B4FBC743}"
+	ProjectSection(ProjectDependencies) = postProject
+		{A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73} = {A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73}
+	EndProjectSection
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -19,6 +33,18 @@ Global
 		{A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73}.Debug|Any CPU.ActiveCfg = Debug|x86
 		{A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73}.Release|Any CPU.ActiveCfg = Release|x86
 		{A9F2B1B6-2FC5-4A9A-BB53-C8A3B29E5A73}.Release|Any CPU.Build.0 = Release|x86
+		{39FA4CCA-FF4F-4235-9B17-653B9F38CFE6}.Debug|Any CPU.ActiveCfg = Debug|x86
+		{39FA4CCA-FF4F-4235-9B17-653B9F38CFE6}.Release|Any CPU.ActiveCfg = Release|x86
+		{39FA4CCA-FF4F-4235-9B17-653B9F38CFE6}.Release|Any CPU.Build.0 = Release|x86
+		{4A610552-DA47-4E9D-9996-939F9239BE14}.Debug|Any CPU.ActiveCfg = Debug|Win32
+		{4A610552-DA47-4E9D-9996-939F9239BE14}.Release|Any CPU.ActiveCfg = Release|Win32
+		{4A610552-DA47-4E9D-9996-939F9239BE14}.Release|Any CPU.Build.0 = Release|Win32
+		{D77B46F8-60B5-4A66-86BC-A06778EDF02A}.Debug|Any CPU.ActiveCfg = Debug|Win32
+		{D77B46F8-60B5-4A66-86BC-A06778EDF02A}.Release|Any CPU.ActiveCfg = Release|Win32
+		{D77B46F8-60B5-4A66-86BC-A06778EDF02A}.Release|Any CPU.Build.0 = Release|Win32
+		{E8E58551-B84A-44B6-990F-9318B4FBC743}.Debug|Any CPU.ActiveCfg = Debug|Win32
+		{E8E58551-B84A-44B6-990F-9318B4FBC743}.Release|Any CPU.ActiveCfg = Release|Win32
+		{E8E58551-B84A-44B6-990F-9318B4FBC743}.Release|Any CPU.Build.0 = Release|Win32
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

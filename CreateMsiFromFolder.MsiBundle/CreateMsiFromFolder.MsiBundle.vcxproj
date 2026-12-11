@@ -1,0 +1,79 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32"><Configuration>Debug</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32"><Configuration>Release</Configuration><Platform>Win32</Platform></ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{D77B46F8-60B5-4A66-86BC-A06778EDF02A}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <PropertyGroup>
+    <!-- Set CompressEmbeddedMsi to false to embed the original MSI bytes without compression. -->
+    <CompressEmbeddedMsi Condition="'$(CompressEmbeddedMsi)' == ''">true</CompressEmbeddedMsi>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OutDir>$(MSBuildProjectDirectory)\bin\Win32\$(Configuration)\</OutDir>
+    <IntDir>$(MSBuildProjectDirectory)\obj\Win32\$(Configuration)\</IntDir>
+    <MsiResourceFile>$(IntDir)EmbeddedMsi.rc</MsiResourceFile>
+    <LocalizedMsi Condition="'$(LocalizedMsi)' == ''">$(MSBuildProjectDirectory)\..\CreateMsiFromFolder.Setup\bin\x86\$(Configuration)\CreateMsiFromFolder.Setup.msi</LocalizedMsi>
+  </PropertyGroup>
+  <ItemDefinitionGroup>
+    <ClCompile>
+      <LanguageStandard>stdcpp17</LanguageStandard>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <WarningLevel>Level4</WarningLevel>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <PreprocessorDefinitions>CMF_STANDALONE_MSI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <AdditionalDependencies>comctl32.lib;msi.lib;ole32.lib;shell32.lib;cabinet.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.cpp" />
+    <ClInclude Include="$(MSBuildThisFileDirectory)MsiLauncher.inl" />
+    <ResourceCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.rc" />
+    <ResourceCompile Include="$(MsiResourceFile)" />
+    <None Include="$(MSBuildThisFileDirectory)CompressMsiPayload.ps1" Condition="'$(CompressEmbeddedMsi)' == 'true'" />
+  </ItemGroup>
+  <Target Name="CheckMsiPayload">
+    <Error Condition="!Exists('$(LocalizedMsi)')" Text="The localized MSI has not been built. Build the Setup project first or pass /p:LocalizedMsi=path-to-msi." />
+  </Target>
+  <Target Name="WriteMsiPayloadSource" DependsOnTargets="CheckMsiPayload">
+    <MakeDir Directories="$(IntDir)" />
+    <!-- Track the source path as well as its timestamp when selecting a different MSI. -->
+    <WriteLinesToFile File="$(IntDir)MsiPayloadSource.txt" Lines="$(LocalizedMsi)"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
+  <Target Name="CompressMsiPayload" Condition="'$(CompressEmbeddedMsi)' == 'true'"
+          DependsOnTargets="WriteMsiPayloadSource"
+          Inputs="$(LocalizedMsi);$(IntDir)MsiPayloadSource.txt;$(MSBuildThisFileDirectory)CompressMsiPayload.ps1"
+          Outputs="$(IntDir)EmbeddedMsi.lzms">
+    <!-- The managed compiler does not need the native VC library search path. -->
+    <Exec EnvironmentVariables="LIB=" Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildThisFileDirectory)CompressMsiPayload.ps1&quot; -InputPath &quot;$(LocalizedMsi)&quot; -OutputPath &quot;$(IntDir)EmbeddedMsi.lzms&quot;" />
+  </Target>
+  <Target Name="WriteMsiResource" BeforeTargets="ResourceCompile" DependsOnTargets="WriteMsiPayloadSource;CompressMsiPayload">
+    <PropertyGroup>
+      <_MsiPayload Condition="'$(CompressEmbeddedMsi)' == 'true'">$(IntDir)EmbeddedMsi.lzms</_MsiPayload>
+      <_MsiPayload Condition="'$(CompressEmbeddedMsi)' != 'true'">$(LocalizedMsi)</_MsiPayload>
+      <_MsiResourceId Condition="'$(CompressEmbeddedMsi)' == 'true'">104</_MsiResourceId>
+      <_MsiResourceId Condition="'$(CompressEmbeddedMsi)' != 'true'">103</_MsiResourceId>
+    </PropertyGroup>
+    <!-- Forward slashes keep RC from interpreting Windows path separators as escapes. -->
+    <WriteLinesToFile File="$(MsiResourceFile)"
+                      Lines="$(_MsiResourceId) RCDATA &quot;$([System.String]::Copy('$(_MsiPayload)').Replace('\','/'))&quot;"
+                      Overwrite="true" WriteOnlyWhenDifferent="true" />
+  </Target>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

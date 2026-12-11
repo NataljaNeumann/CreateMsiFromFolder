@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="he-IL">
+  <String Id="ProductLanguage" Value="1037" />
+  <String Id="ProductCodepage" Value="1255" />
+  <String Id="DowngradeError" Value="גרסה חדשה יותר של [ProductName] כבר מותקנת." />
+  <String Id="ShortcutName" Value="יצירת MSI מתיקייה" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

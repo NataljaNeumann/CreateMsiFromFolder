@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="uk-UA">
+  <String Id="ProductLanguage" Value="1058" />
+  <String Id="ProductCodepage" Value="1251" />
+  <String Id="DowngradeError" Value="Новішу версію [ProductName] уже встановлено." />
+  <String Id="ShortcutName" Value="Створити MSI з папки" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

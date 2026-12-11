@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="dz-BT" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="བཙུགས།" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ང་གིས་ཆོག་ཐམ་གྱི་གནས་ཚིག་ཚུ་དང་ལེན་འབདཝ་ཨིན།" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ཆོག་ཐམ་གྱི་གན་རྒྱ།" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="BrowseDlgComboLabel" Value="བརྡ་འཚོལ།" />
+  <String Id="BrowseDlgDescription" Value="སྣོད་འཛིན་གཞན་གདམ་ཁ་རྐྱབ།" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="སྣོད་འཛིན་གསརཔ།" />
+  <String Id="BrowseDlgPathLabel" Value="སྣོད་འཛིན་གྱི་མིང་།" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}སྣོད་འཛིན་གཞན་གདམ་ཁ་རྐྱབ།" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ཡར།" />
+  <String Id="CancelDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="CancelDlgText" Value="གཞི་བཙུགས་ཆ་མེད་གཏང་ནི་ཨིན་ན།" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="CustomizeDlgBrowse" Value="བརྡ་འཚོལ།" />
+  <String Id="CustomizeDlgDescription" Value="གཞི་བཙུགས་ནིའི་ཆ་ཤས་ཚུ་གདམ་ཁ་རྐྱབ།" />
+  <String Id="CustomizeDlgDiskCost" Value="ཌིསིཀ་གི་ས་སྟོང་།" />
+  <String Id="CustomizeDlgLocationLabel" Value="གཞི་བཙུགས་ཀྱི་སྣོད་འཛིན།" />
+  <String Id="CustomizeDlgReset" Value="སྔར་སྒྲིག" />
+  <String Id="CustomizeDlgText" Value="ཆ་ཤས་རེ་རེ་ག་དེ་སྦེ་བཙུགས་ནི་ཨིན་ན་ མིང་གི་སྦོ་ལོགས་ཁའི་ངོ་རྟགས་ལག་ལེན་འཐབ།" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}གཞི་བཙུགས་ནིའི་ཆ་ཤས་ཚུ་གདམ་ཁ་རྐྱབ།" />
+  <String Id="CustomizeDlgTree" Value="གཞི་བཙུགས་ནིའི་ཆ་ཤས་ཚུ་གདམ་ཁ་རྐྱབ།" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="DiskCostDlgDescription" Value="ཌིསིཀ་གི་ས་སྟོང་།" />
+  <String Id="DiskCostDlgText" Value="ཌིསིཀ་རེ་རེ་ནང་ཡོད་པའི་ས་སྟོང་དང་ གཞི་བཙུགས་ལུ་དགོ་པའི་ས་སྟོང་བལྟ།" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ཌིསིཀ་གི་ས་སྟོང་།" />
+  <String Id="DowngradeError" Value="[ProductName] གི་ཐོན་རིམ་གསརཔ་ཅིག་ཧེ་མ་ལས་བཙུགས་ནུག།" />
+  <String Id="ErrorDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="ExitDialog_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="ExitDialogDescription" Value="མཇུག" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}ལས་ཀ་མཇུག་བསྡུ་ཡི།" />
+  <String Id="FatalError_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="FatalErrorDescription2" Value="མཇུག" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}ལས་ཀ་འབད་མ་ཚུགས།" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="FeaturesDlgChange" Value="སོར།" />
+  <String Id="FeaturesDlgDescription" Value="གཞི་བཙུགས་ནིའི་ཆ་ཤས་ཚུ་གདམ་ཁ་རྐྱབ།" />
+  <String Id="FeaturesDlgInstall" Value="བཙུགས།" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}གཞི་བཙུགས་ནིའི་ཆ་ཤས་ཚུ་གདམ་ཁ་རྐྱབ།" />
+  <String Id="FeaturesDlgTree" Value="གཞི་བཙུགས་ནིའི་ཆ་ཤས་ཚུ་གདམ་ཁ་རྐྱབ།" />
+  <String Id="FilesInUse_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="FilesInUseExit" Value="ཁ་བསྡམས།" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="InstallDirDlgChange" Value="སོར།…" />
+  <String Id="InstallDirDlgDescription" Value="སྣོད་འཛིན་འདི་ལག་ལེན་འཐབ་ནི་ལུ་ «ཤུལ་མ།» དང་ གཞན་གདམ་ནི་ལུ་ «སོར།» གདམ་ཁ་རྐྱབ།" />
+  <String Id="InstallDirDlgFolderLabel" Value="གཞི་བཙུགས་ཀྱི་སྣོད་འཛིན།" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}གཞི་བཙུགས་ཀྱི་སྣོད་འཛིན།" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="InstallScopeDlgChange" Value="སོར།" />
+  <String Id="InstallScopeDlgFolderLabel" Value="གཞི་བཙུགས་ཀྱི་སྣོད་འཛིན།" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}གདམ་ཁ།" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="InvalidDirDlgText" Value="སྣོད་འཛིན་གཞན་གདམ་ཁ་རྐྱབ།" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="LicenseAgreementDlgDescription" Value="ཆོག་ཐམ་གྱི་གནས་ཚིག་ཚུ་ལྷག་གནང་།" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ང་གིས་ཆོག་ཐམ་གྱི་གནས་ཚིག་ཚུ་དང་ལེན་འབདཝ་ཨིན།" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ཆོག་ཐམ་གྱི་གན་རྒྱ།" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="སོར།" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="སོར།" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="སོར།" />
+  <String Id="MaintenanceTypeDlgDescription" Value="གདམ་ཁ།" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="བཏོན་གཏང་།" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="བཏོན་གཏང་།" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="བཏོན་གཏང་།" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ཉམས་བཅོས།" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ཉམས་བཅོས།" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ཉམས་བཅོས།" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}རྒྱུན་སྐྱོང་།" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}རྒྱུན་སྐྱོང་།" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="OutOfDiskDlgDescription" Value="ཌིསིཀ་ནང་ས་སྟོང་ལངམ་མེད།" />
+  <String Id="OutOfDiskDlgText" Value="ཌིསིཀ་ནང་ས་སྟོང་ལངམ་མེད།" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ཌིསིཀ་གི་ས་སྟོང་།" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ཌིསིཀ་ནང་ས་སྟོང་ལངམ་མེད།" />
+  <String Id="OutOfRbDiskDlgText" Value="ཌིསིཀ་ནང་ས་སྟོང་ལངམ་མེད།" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ཌིསིཀ་གི་ས་སྟོང་།" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="PrepareDlgDescription" Value="གཞི་བཙུགས་ཀྱི་ཡར་འཕེལ།" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}གཞི་བཙུགས་ལས་རིམ་ནང་བྱོན་པ་ལེགས་སོ།" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 3153 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="ProgressDlgProgressBar" Value="གཞི་བཙུགས་ཀྱི་ཡར་འཕེལ།" />
+  <String Id="ProgressDlgStatusLabel" Value="གནས་ཚད།" />
+  <String Id="ProgressDlgTextInstalling" Value="གཞི་བཙུགས་ཀྱི་ཡར་འཕེལ།" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}གཞི་བཙུགས་ཀྱི་ཡར་འཕེལ།" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="ResumeDlgDescription" Value="བཙུགས།" />
+  <String Id="ResumeDlgInstall" Value="བཙུགས།" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] གཞི་བཙུགས།" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="SetupTypeDlgCompleteButton" Value="ཆ་ཚང་།" />
+  <String Id="SetupTypeDlgCustomButton" Value="རང་གི་གདམ་ཁ།" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}གདམ་ཁ།" />
+  <String Id="SetupTypeDlgTypicalButton" Value="སྤྱིར་བཏང་།" />
+  <String Id="ShortcutName" Value="སྣོད་འཛིན་ནང་ལས་ MSI བཟོ།" />
+  <String Id="UITextMenuAbsent" Value="མ་བཙུགས།" />
+  <String Id="UITextMenuAdvertise" Value="དགོཔ་ད་བཙུགས།" />
+  <String Id="UITextMenuAllCD" Value="སི་ཌི་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextMenuAllLocal" Value="ཆ་ཤས་དང་ཡན་ལག་ཚུ་བཙུགས།" />
+  <String Id="UITextMenuAllNetwork" Value="ཡོངས་འབྲེལ་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextMenuCD" Value="སི་ཌི་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextMenuLocal" Value="གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="UITextMenuNetwork" Value="ཡོངས་འབྲེལ་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextNewFolder" Value="གཞི་བཙུགས་ཀྱི་སྣོད་འཛིན།|སྣོད་འཛིན་གསརཔ།" />
+  <String Id="UITextSelAbsentAbsent" Value="མ་བཙུགས།" />
+  <String Id="UITextSelAbsentAdvertise" Value="དགོཔ་ད་བཙུགས།" />
+  <String Id="UITextSelAbsentCD" Value="སི་ཌི་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelAbsentLocal" Value="གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="UITextSelAbsentNetwork" Value="ཡོངས་འབྲེལ་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelAdvertiseAbsent" Value="མ་བཙུགས།" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="དགོཔ་ད་བཙུགས།" />
+  <String Id="UITextSelAdvertiseCD" Value="སི་ཌི་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelAdvertiseLocal" Value="གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ཡོངས་འབྲེལ་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelCDAbsent" Value="མ་བཙུགས།" />
+  <String Id="UITextSelCDAdvertise" Value="དགོཔ་ད་བཙུགས།" />
+  <String Id="UITextSelCDCD" Value="སི་ཌི་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelCDLocal" Value="གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="UITextSelLocalAbsent" Value="མ་བཙུགས།" />
+  <String Id="UITextSelLocalAdvertise" Value="དགོཔ་ད་བཙུགས།" />
+  <String Id="UITextSelLocalCD" Value="སི་ཌི་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelLocalLocal" Value="གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="UITextSelLocalNetwork" Value="ཡོངས་འབྲེལ་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextSelNetworkAbsent" Value="མ་བཙུགས།" />
+  <String Id="UITextSelNetworkAdvertise" Value="དགོཔ་ད་བཙུགས།" />
+  <String Id="UITextSelNetworkLocal" Value="གློག་རིག་འདི་ནང་བཙུགས།" />
+  <String Id="UITextSelNetworkNetwork" Value="ཡོངས་འབྲེལ་ནང་ལས་གཡོག་བཀོལ།" />
+  <String Id="UITextVolumeCostAvailable" Value="ས་སྟོང་།" />
+  <String Id="UITextVolumeCostDifference" Value="ཁྱད་པར།" />
+  <String Id="UITextVolumeCostRequired" Value="དགོ་པའི་ས་སྟོང་།" />
+  <String Id="UITextVolumeCostSize" Value="ཚད།" />
+  <String Id="UITextVolumeCostVolume" Value="ཌིསིཀ" />
+  <String Id="UserExit_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="UserExitDescription2" Value="མཇུག" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}ཆ་མེད།" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="VerifyReadyDlgChange" Value="སོར།" />
+  <String Id="VerifyReadyDlgInstall" Value="བཙུགས།" />
+  <String Id="VerifyReadyDlgInstallText" Value="བཙུགས།" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] གཞི་བཙུགས།" />
+  <String Id="VerifyReadyDlgRemove" Value="བཏོན་གཏང་།" />
+  <String Id="VerifyReadyDlgRepair" Value="ཉམས་བཅོས།" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="WaitForCostingDlgReturn" Value="ལོག" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="WelcomeDlgDescription" Value="ལས་རིམ་འདི་གིས་ཁྱོད་ཀྱི་འཕྲུལ་ཆས་ནང་ [ProductName] གཞི་བཙུགས་འབད་འོང་།" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}གཞི་བཙུགས་ལས་རིམ་ནང་བྱོན་པ་ལེགས་སོ།" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] གཞི་བཙུགས།" />
+  <String Id="WixUIBack" Value="ལོག" />
+  <String Id="WixUICancel" Value="ཆ་མེད།" />
+  <String Id="WixUIFinish" Value="མཇུག" />
+  <String Id="WixUIIgnore" Value="བཞག" />
+  <String Id="WixUINext" Value="ཤུལ་མ།" />
+  <String Id="WixUINo" Value="མེན།" />
+  <String Id="WixUIOK" Value="ལག་ལེན།" />
+  <String Id="WixUIPrint" Value="དཔར།" />
+  <String Id="WixUIRetry" Value="ལོག་འབད།" />
+  <String Id="WixUIYes" Value="ཨིན།" />
+  <String Id="WaitForCostingDlgText" Value="ཌིསིཀ་གི་ས་སྟོང་།" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}སོར།" />
+  <String Id="ProgressDlgTextChanging" Value="སོར།" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}ཉམས་བཅོས།" />
+  <String Id="ProgressDlgTextRepairing" Value="ཉམས་བཅོས།" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}བཏོན་གཏང་།" />
+  <String Id="ProgressDlgTextRemoving" Value="བཏོན་གཏང་།" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}གཞི་བཙུགས་ཀྱི་ཡར་འཕེལ།" />
+  <String Id="ProgressDlgTextUpdating" Value="གཞི་བཙུགས་ཀྱི་ཡར་འཕེལ།" />
+  <String Id="VerifyReadyDlgChangeText" Value="སོར།" />
+  <String Id="VerifyReadyDlgRepairText" Value="ཉམས་བཅོས།" />
+  <String Id="VerifyReadyDlgRemoveText" Value="བཏོན་གཏང་།" />
+  <String Id="FatalErrorDescription1" Value="ལས་ཀ་འབད་མ་ཚུགས།" />
+</WixLocalization>

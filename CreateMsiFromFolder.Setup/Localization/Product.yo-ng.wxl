@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="yo-NG" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Fi sori ẹrọ" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Mo gba àwọn àdéhùn ìwé-àṣẹ" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Àdéhùn ìwé-àṣẹ" />
+  <String Id="BrowseDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="BrowseDlgComboLabel" Value="Ṣàwárí" />
+  <String Id="BrowseDlgDescription" Value="Yan àpò mìíràn" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Àpò tuntun" />
+  <String Id="BrowseDlgPathLabel" Value="Orúkọ àpò" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Yan àpò mìíràn" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Sókè" />
+  <String Id="CancelDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="CancelDlgText" Value="Ṣé o fẹ́ fagilé fifi sori ẹrọ?" />
+  <String Id="CustomizeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="CustomizeDlgBrowse" Value="Ṣàwárí" />
+  <String Id="CustomizeDlgDescription" Value="Yan àwọn ẹ̀ka tí a ó fi sori ẹrọ" />
+  <String Id="CustomizeDlgDiskCost" Value="Ààyè disiki" />
+  <String Id="CustomizeDlgLocationLabel" Value="Àpò fifi sori ẹrọ" />
+  <String Id="CustomizeDlgReset" Value="Padà sí ìpilẹ̀" />
+  <String Id="CustomizeDlgText" Value="Lo àmì lẹ́gbẹ̀ẹ́ ẹ̀ka kọ̀ọ̀kan láti yan bí a ṣe máa fi í sori ẹrọ." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Yan àwọn ẹ̀ka tí a ó fi sori ẹrọ" />
+  <String Id="CustomizeDlgTree" Value="Yan àwọn ẹ̀ka tí a ó fi sori ẹrọ" />
+  <String Id="DiskCostDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="DiskCostDlgDescription" Value="Ààyè disiki" />
+  <String Id="DiskCostDlgText" Value="Wo ààyè òfìfo àti ààyè tí a nílò lórí disiki kọ̀ọ̀kan." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Ààyè disiki" />
+  <String Id="DowngradeError" Value="A ti fi ẹ̀dà [ProductName] tó tuntun jù sí ẹrọ tẹ́lẹ̀." />
+  <String Id="ErrorDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="ExitDialog_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="ExitDialogDescription" Value="Parí" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Ó parí" />
+  <String Id="FatalError_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="FatalErrorDescription2" Value="Parí" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Iṣẹ́ náà kò ṣàṣeyọrí" />
+  <String Id="FeaturesDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="FeaturesDlgChange" Value="Yípadà" />
+  <String Id="FeaturesDlgDescription" Value="Yan àwọn ẹ̀ka tí a ó fi sori ẹrọ" />
+  <String Id="FeaturesDlgInstall" Value="Fi sori ẹrọ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Yan àwọn ẹ̀ka tí a ó fi sori ẹrọ" />
+  <String Id="FeaturesDlgTree" Value="Yan àwọn ẹ̀ka tí a ó fi sori ẹrọ" />
+  <String Id="FilesInUse_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="FilesInUseExit" Value="Pa dé" />
+  <String Id="InstallDirDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="InstallDirDlgChange" Value="Yípadà…" />
+  <String Id="InstallDirDlgDescription" Value="Yan «Tẹ̀síwájú» fún àpò yìí tàbí «Yípadà» láti yan àpò mìíràn." />
+  <String Id="InstallDirDlgFolderLabel" Value="Àpò fifi sori ẹrọ" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Àpò fifi sori ẹrọ" />
+  <String Id="InstallScopeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="InstallScopeDlgChange" Value="Yípadà" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Àpò fifi sori ẹrọ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Fi sori kọ̀ǹpútà yìí" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Àwọn àṣàyàn" />
+  <String Id="InvalidDirDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="InvalidDirDlgText" Value="Yan àpò mìíràn" />
+  <String Id="LicenseAgreementDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="LicenseAgreementDlgDescription" Value="Fara balẹ̀ ka àwọn ìlànà ìwé-àṣẹ." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Mo gba àwọn àdéhùn ìwé-àṣẹ" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Àdéhùn ìwé-àṣẹ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Yípadà" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Yípadà" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Yípadà" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Àwọn àṣàyàn" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Yọ kúrò" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Yọ kúrò" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Yọ kúrò" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Ṣàtúnṣe" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Ṣàtúnṣe" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Ṣàtúnṣe" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Ìtọ́jú" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Ìtọ́jú" />
+  <String Id="MsiRMFilesInUse_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="OutOfDiskDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="OutOfDiskDlgDescription" Value="Ààyè òfìfo lórí disiki kò tó." />
+  <String Id="OutOfDiskDlgText" Value="Ààyè òfìfo lórí disiki kò tó." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Ààyè disiki" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Ààyè òfìfo lórí disiki kò tó." />
+  <String Id="OutOfRbDiskDlgText" Value="Ààyè òfìfo lórí disiki kò tó." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Ààyè disiki" />
+  <String Id="PrepareDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="PrepareDlgDescription" Value="Ìlọsíwájú fifi sori ẹrọ" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Káàbọ̀ sí olùrànlọ́wọ́ fifi sori ẹrọ" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1130 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="ProgressDlgProgressBar" Value="Ìlọsíwájú fifi sori ẹrọ" />
+  <String Id="ProgressDlgStatusLabel" Value="Ipò" />
+  <String Id="ProgressDlgTextInstalling" Value="Ìlọsíwájú fifi sori ẹrọ" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Ìlọsíwájú fifi sori ẹrọ" />
+  <String Id="ResumeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="ResumeDlgDescription" Value="Fi sori ẹrọ" />
+  <String Id="ResumeDlgInstall" Value="Fi sori ẹrọ" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Fifi [ProductName] sori ẹrọ" />
+  <String Id="SetupTypeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Kíkún" />
+  <String Id="SetupTypeDlgCustomButton" Value="Àṣàyàn tirẹ" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Àwọn àṣàyàn" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Déédéé" />
+  <String Id="ShortcutName" Value="Ṣẹ̀dá MSI láti inú àpò" />
+  <String Id="UITextMenuAbsent" Value="Má fi sori ẹrọ" />
+  <String Id="UITextMenuAdvertise" Value="Fi sori ẹrọ nígbà tí a bá nílò rẹ̀" />
+  <String Id="UITextMenuAllCD" Value="Ṣiṣẹ́ láti inú CD" />
+  <String Id="UITextMenuAllLocal" Value="Fi ẹ̀ka àti àwọn ẹ̀ka abẹ́ rẹ̀ sori ẹrọ" />
+  <String Id="UITextMenuAllNetwork" Value="Ṣiṣẹ́ láti inú nẹ́tíwọ́ọ̀kì" />
+  <String Id="UITextMenuCD" Value="Ṣiṣẹ́ láti inú CD" />
+  <String Id="UITextMenuLocal" Value="Fi sori kọ̀ǹpútà yìí" />
+  <String Id="UITextMenuNetwork" Value="Ṣiṣẹ́ láti inú nẹ́tíwọ́ọ̀kì" />
+  <String Id="UITextNewFolder" Value="Àpò fifi sori ẹrọ|Àpò tuntun" />
+  <String Id="UITextSelAbsentAbsent" Value="Má fi sori ẹrọ" />
+  <String Id="UITextSelAbsentAdvertise" Value="Fi sori ẹrọ nígbà tí a bá nílò rẹ̀" />
+  <String Id="UITextSelAbsentCD" Value="Ṣiṣẹ́ láti inú CD" />
+  <String Id="UITextSelAbsentLocal" Value="Fi sori kọ̀ǹpútà yìí" />
+  <String Id="UITextSelAbsentNetwork" Value="Ṣiṣẹ́ láti inú nẹ́tíwọ́ọ̀kì" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Má fi sori ẹrọ" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Fi sori ẹrọ nígbà tí a bá nílò rẹ̀" />
+  <String Id="UITextSelAdvertiseCD" Value="Ṣiṣẹ́ láti inú CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Fi sori kọ̀ǹpútà yìí" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Ṣiṣẹ́ láti inú nẹ́tíwọ́ọ̀kì" />
+  <String Id="UITextSelCDAbsent" Value="Má fi sori ẹrọ" />
+  <String Id="UITextSelCDAdvertise" Value="Fi sori ẹrọ nígbà tí a bá nílò rẹ̀" />
+  <String Id="UITextSelCDCD" Value="Ṣiṣẹ́ láti inú CD" />
+  <String Id="UITextSelCDLocal" Value="Fi sori kọ̀ǹpútà yìí" />
+  <String Id="UITextSelLocalAbsent" Value="Má fi sori ẹrọ" />
+  <String Id="UITextSelLocalAdvertise" Value="Fi sori ẹrọ nígbà tí a bá nílò rẹ̀" />
+  <String Id="UITextSelLocalCD" Value="Ṣiṣẹ́ láti inú CD" />
+  <String Id="UITextSelLocalLocal" Value="Fi sori kọ̀ǹpútà yìí" />
+  <String Id="UITextSelLocalNetwork" Value="Ṣiṣẹ́ láti inú nẹ́tíwọ́ọ̀kì" />
+  <String Id="UITextSelNetworkAbsent" Value="Má fi sori ẹrọ" />
+  <String Id="UITextSelNetworkAdvertise" Value="Fi sori ẹrọ nígbà tí a bá nílò rẹ̀" />
+  <String Id="UITextSelNetworkLocal" Value="Fi sori kọ̀ǹpútà yìí" />
+  <String Id="UITextSelNetworkNetwork" Value="Ṣiṣẹ́ láti inú nẹ́tíwọ́ọ̀kì" />
+  <String Id="UITextVolumeCostAvailable" Value="Ààyè òfìfo" />
+  <String Id="UITextVolumeCostDifference" Value="Ìyàtọ̀" />
+  <String Id="UITextVolumeCostRequired" Value="Tí a nílò" />
+  <String Id="UITextVolumeCostSize" Value="Ìwọ̀n" />
+  <String Id="UITextVolumeCostVolume" Value="Disiki" />
+  <String Id="UserExit_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="UserExitDescription2" Value="Parí" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Fagilé" />
+  <String Id="VerifyReadyDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="VerifyReadyDlgChange" Value="Yípadà" />
+  <String Id="VerifyReadyDlgInstall" Value="Fi sori ẹrọ" />
+  <String Id="VerifyReadyDlgInstallText" Value="Fi sori ẹrọ" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Fifi [ProductName] sori ẹrọ" />
+  <String Id="VerifyReadyDlgRemove" Value="Yọ kúrò" />
+  <String Id="VerifyReadyDlgRepair" Value="Ṣàtúnṣe" />
+  <String Id="WaitForCostingDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="WaitForCostingDlgReturn" Value="Padà" />
+  <String Id="WelcomeDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="WelcomeDlgDescription" Value="Olùrànlọ́wọ́ yìí yóò fi [ProductName] sórí ẹ̀rọ rẹ." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Káàbọ̀ sí olùrànlọ́wọ́ fifi sori ẹrọ" />
+  <String Id="WelcomeEulaDlg_Title" Value="Fifi [ProductName] sori ẹrọ" />
+  <String Id="WixUIBack" Value="Padà" />
+  <String Id="WixUICancel" Value="Fagilé" />
+  <String Id="WixUIFinish" Value="Parí" />
+  <String Id="WixUIIgnore" Value="Fojú fo" />
+  <String Id="WixUINext" Value="Tẹ̀síwájú" />
+  <String Id="WixUINo" Value="Rárá" />
+  <String Id="WixUIOK" Value="Lò ó" />
+  <String Id="WixUIPrint" Value="Tẹ̀wé" />
+  <String Id="WixUIRetry" Value="Gbìyànjú lẹ́ẹ̀kan sí i" />
+  <String Id="WixUIYes" Value="Bẹ́ẹ̀ni" />
+  <String Id="WaitForCostingDlgText" Value="Ààyè disiki" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Yípadà" />
+  <String Id="ProgressDlgTextChanging" Value="Yípadà" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Ṣàtúnṣe" />
+  <String Id="ProgressDlgTextRepairing" Value="Ṣàtúnṣe" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Yọ kúrò" />
+  <String Id="ProgressDlgTextRemoving" Value="Yọ kúrò" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Ìlọsíwájú fifi sori ẹrọ" />
+  <String Id="ProgressDlgTextUpdating" Value="Ìlọsíwájú fifi sori ẹrọ" />
+  <String Id="VerifyReadyDlgChangeText" Value="Yípadà" />
+  <String Id="VerifyReadyDlgRepairText" Value="Ṣàtúnṣe" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Yọ kúrò" />
+  <String Id="FatalErrorDescription1" Value="Iṣẹ́ náà kò ṣàṣeyọrí" />
+</WixLocalization>

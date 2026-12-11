@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ug-CN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ئورنىتىش" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ئىجازەتنامە شەرتلىرىگە قوشۇلىمەن" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ئىجازەتنامە كېلىشىمى" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="BrowseDlgComboLabel" Value="كۆرۈش" />
+  <String Id="BrowseDlgDescription" Value="باشقا قىسقۇچنى تاللاڭ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="يېڭى قىسقۇچ" />
+  <String Id="BrowseDlgPathLabel" Value="قىسقۇچ نامى" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}باشقا قىسقۇچنى تاللاڭ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="يۇقىرىغا" />
+  <String Id="CancelDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="CancelDlgText" Value="ئورنىتىشنى بىكار قىلامسىز؟" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="CustomizeDlgBrowse" Value="كۆرۈش" />
+  <String Id="CustomizeDlgDescription" Value="ئورنىتىلىدىغان بۆلەكلەرنى تاللاڭ" />
+  <String Id="CustomizeDlgDiskCost" Value="دىسكا بوشلۇقى" />
+  <String Id="CustomizeDlgLocationLabel" Value="ئورنىتىش قىسقۇچى" />
+  <String Id="CustomizeDlgReset" Value="ئەسلىگە قايتۇرۇش" />
+  <String Id="CustomizeDlgText" Value="ھەر بىر بۆلەكنىڭ يېنىدىكى سىنبەلگە ئارقىلىق ئورنىتىش ئۇسۇلىنى تاللاڭ." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ئورنىتىلىدىغان بۆلەكلەرنى تاللاڭ" />
+  <String Id="CustomizeDlgTree" Value="ئورنىتىلىدىغان بۆلەكلەرنى تاللاڭ" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="DiskCostDlgDescription" Value="دىسكا بوشلۇقى" />
+  <String Id="DiskCostDlgText" Value="ھەر بىر دىسكىدىكى بوش ئورۇن ۋە ئورنىتىشقا لازىملىق ئورۇننى كۆرۈڭ." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}دىسكا بوشلۇقى" />
+  <String Id="DowngradeError" Value="[ProductName] نىڭ يېڭىراق نەشرى ئاللىبۇرۇن ئورنىتىلغان." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="ExitDialog_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="ExitDialogDescription" Value="تاماملاش" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}تاماملاندى" />
+  <String Id="FatalError_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="FatalErrorDescription2" Value="تاماملاش" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}مەشغۇلات مەغلۇپ بولدى" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="FeaturesDlgChange" Value="ئۆزگەرتىش" />
+  <String Id="FeaturesDlgDescription" Value="ئورنىتىلىدىغان بۆلەكلەرنى تاللاڭ" />
+  <String Id="FeaturesDlgInstall" Value="ئورنىتىش" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ئورنىتىلىدىغان بۆلەكلەرنى تاللاڭ" />
+  <String Id="FeaturesDlgTree" Value="ئورنىتىلىدىغان بۆلەكلەرنى تاللاڭ" />
+  <String Id="FilesInUse_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="FilesInUseExit" Value="تاقاش" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="InstallDirDlgChange" Value="ئۆزگەرتىش…" />
+  <String Id="InstallDirDlgDescription" Value="بۇ قىسقۇچنى ئىشلىتىش ئۈچۈن «كېيىنكى»، باشقا قىسقۇچنى تاللاش ئۈچۈن «ئۆزگەرتىش» نى بېسىڭ." />
+  <String Id="InstallDirDlgFolderLabel" Value="ئورنىتىش قىسقۇچى" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ئورنىتىش قىسقۇچى" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="InstallScopeDlgChange" Value="ئۆزگەرتىش" />
+  <String Id="InstallScopeDlgFolderLabel" Value="ئورنىتىش قىسقۇچى" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}تاللانمىلار" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="InvalidDirDlgText" Value="باشقا قىسقۇچنى تاللاڭ" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="LicenseAgreementDlgDescription" Value="ئىجازەتنامە شەرتلىرىنى ئەستايىدىل ئوقۇڭ." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ئىجازەتنامە شەرتلىرىگە قوشۇلىمەن" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ئىجازەتنامە كېلىشىمى" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ئۆزگەرتىش" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ئۆزگەرتىش" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ئۆزگەرتىش" />
+  <String Id="MaintenanceTypeDlgDescription" Value="تاللانمىلار" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="ئۆچۈرۈش" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="ئۆچۈرۈش" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ئۆچۈرۈش" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="رېمونت قىلىش" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="رېمونت قىلىش" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="رېمونت قىلىش" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ئاسراش" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ئاسراش" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="OutOfDiskDlgDescription" Value="دىسكىدا يېتەرلىك بوش ئورۇن يوق." />
+  <String Id="OutOfDiskDlgText" Value="دىسكىدا يېتەرلىك بوش ئورۇن يوق." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}دىسكا بوشلۇقى" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="OutOfRbDiskDlgDescription" Value="دىسكىدا يېتەرلىك بوش ئورۇن يوق." />
+  <String Id="OutOfRbDiskDlgText" Value="دىسكىدا يېتەرلىك بوش ئورۇن يوق." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}دىسكا بوشلۇقى" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="PrepareDlgDescription" Value="ئورنىتىش جەريانى" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}ئورنىتىش ياردەمچىسىگە خۇش كەلدىڭىز" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1152 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="ProgressDlgProgressBar" Value="ئورنىتىش جەريانى" />
+  <String Id="ProgressDlgStatusLabel" Value="ھالىتى" />
+  <String Id="ProgressDlgTextInstalling" Value="ئورنىتىش جەريانى" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}ئورنىتىش جەريانى" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="ResumeDlgDescription" Value="ئورنىتىش" />
+  <String Id="ResumeDlgInstall" Value="ئورنىتىش" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] نى ئورنىتىش" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="SetupTypeDlgCompleteButton" Value="تولۇق" />
+  <String Id="SetupTypeDlgCustomButton" Value="ئىختىيارىي" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}تاللانمىلار" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ئادەتتىكى" />
+  <String Id="ShortcutName" Value="قىسقۇچتىن MSI قۇرۇش" />
+  <String Id="UITextMenuAbsent" Value="ئورناتماسلىق" />
+  <String Id="UITextMenuAdvertise" Value="لازىم بولغاندا ئورنىتىش" />
+  <String Id="UITextMenuAllCD" Value="CD دىن ئىجرا قىلىش" />
+  <String Id="UITextMenuAllLocal" Value="بۆلەك ۋە تارماق بۆلەكلەرنى ئورنىتىش" />
+  <String Id="UITextMenuAllNetwork" Value="توردىن ئىجرا قىلىش" />
+  <String Id="UITextMenuCD" Value="CD دىن ئىجرا قىلىش" />
+  <String Id="UITextMenuLocal" Value="بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="UITextMenuNetwork" Value="توردىن ئىجرا قىلىش" />
+  <String Id="UITextNewFolder" Value="ئورنىتىش قىسقۇچى|يېڭى قىسقۇچ" />
+  <String Id="UITextSelAbsentAbsent" Value="ئورناتماسلىق" />
+  <String Id="UITextSelAbsentAdvertise" Value="لازىم بولغاندا ئورنىتىش" />
+  <String Id="UITextSelAbsentCD" Value="CD دىن ئىجرا قىلىش" />
+  <String Id="UITextSelAbsentLocal" Value="بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="UITextSelAbsentNetwork" Value="توردىن ئىجرا قىلىش" />
+  <String Id="UITextSelAdvertiseAbsent" Value="ئورناتماسلىق" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="لازىم بولغاندا ئورنىتىش" />
+  <String Id="UITextSelAdvertiseCD" Value="CD دىن ئىجرا قىلىش" />
+  <String Id="UITextSelAdvertiseLocal" Value="بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="UITextSelAdvertiseNetwork" Value="توردىن ئىجرا قىلىش" />
+  <String Id="UITextSelCDAbsent" Value="ئورناتماسلىق" />
+  <String Id="UITextSelCDAdvertise" Value="لازىم بولغاندا ئورنىتىش" />
+  <String Id="UITextSelCDCD" Value="CD دىن ئىجرا قىلىش" />
+  <String Id="UITextSelCDLocal" Value="بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="UITextSelLocalAbsent" Value="ئورناتماسلىق" />
+  <String Id="UITextSelLocalAdvertise" Value="لازىم بولغاندا ئورنىتىش" />
+  <String Id="UITextSelLocalCD" Value="CD دىن ئىجرا قىلىش" />
+  <String Id="UITextSelLocalLocal" Value="بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="UITextSelLocalNetwork" Value="توردىن ئىجرا قىلىش" />
+  <String Id="UITextSelNetworkAbsent" Value="ئورناتماسلىق" />
+  <String Id="UITextSelNetworkAdvertise" Value="لازىم بولغاندا ئورنىتىش" />
+  <String Id="UITextSelNetworkLocal" Value="بۇ كومپيۇتېرغا ئورنىتىش" />
+  <String Id="UITextSelNetworkNetwork" Value="توردىن ئىجرا قىلىش" />
+  <String Id="UITextVolumeCostAvailable" Value="بوش ئورۇن" />
+  <String Id="UITextVolumeCostDifference" Value="پەرق" />
+  <String Id="UITextVolumeCostRequired" Value="لازىملىق" />
+  <String Id="UITextVolumeCostSize" Value="چوڭلۇقى" />
+  <String Id="UITextVolumeCostVolume" Value="دىسكا" />
+  <String Id="UserExit_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="UserExitDescription2" Value="تاماملاش" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}بىكار قىلىش" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="VerifyReadyDlgChange" Value="ئۆزگەرتىش" />
+  <String Id="VerifyReadyDlgInstall" Value="ئورنىتىش" />
+  <String Id="VerifyReadyDlgInstallText" Value="ئورنىتىش" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] نى ئورنىتىش" />
+  <String Id="VerifyReadyDlgRemove" Value="ئۆچۈرۈش" />
+  <String Id="VerifyReadyDlgRepair" Value="رېمونت قىلىش" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="WaitForCostingDlgReturn" Value="كەينىگە" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="WelcomeDlgDescription" Value="بۇ ياردەمچى ئۈسكۈنىڭىزگە [ProductName] نى ئورنىتىدۇ." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ئورنىتىش ياردەمچىسىگە خۇش كەلدىڭىز" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] نى ئورنىتىش" />
+  <String Id="WixUIBack" Value="كەينىگە" />
+  <String Id="WixUICancel" Value="بىكار قىلىش" />
+  <String Id="WixUIFinish" Value="تاماملاش" />
+  <String Id="WixUIIgnore" Value="ئاتلاپ ئۆتۈش" />
+  <String Id="WixUINext" Value="كېيىنكى" />
+  <String Id="WixUINo" Value="ياق" />
+  <String Id="WixUIOK" Value="قوللىنىش" />
+  <String Id="WixUIPrint" Value="بېسىش" />
+  <String Id="WixUIRetry" Value="قايتا سىناش" />
+  <String Id="WixUIYes" Value="ھەئە" />
+  <String Id="WaitForCostingDlgText" Value="دىسكا بوشلۇقى" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}ئۆزگەرتىش" />
+  <String Id="ProgressDlgTextChanging" Value="ئۆزگەرتىش" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}رېمونت قىلىش" />
+  <String Id="ProgressDlgTextRepairing" Value="رېمونت قىلىش" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}ئۆچۈرۈش" />
+  <String Id="ProgressDlgTextRemoving" Value="ئۆچۈرۈش" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}ئورنىتىش جەريانى" />
+  <String Id="ProgressDlgTextUpdating" Value="ئورنىتىش جەريانى" />
+  <String Id="VerifyReadyDlgChangeText" Value="ئۆزگەرتىش" />
+  <String Id="VerifyReadyDlgRepairText" Value="رېمونت قىلىش" />
+  <String Id="VerifyReadyDlgRemoveText" Value="ئۆچۈرۈش" />
+  <String Id="FatalErrorDescription1" Value="مەشغۇلات مەغلۇپ بولدى" />
+</WixLocalization>

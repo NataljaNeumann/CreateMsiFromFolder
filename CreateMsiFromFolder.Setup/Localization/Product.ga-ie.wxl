@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ga-IE" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Ardsocruithe" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Do gach úsáideoir" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Domsa amháin" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Suiteáil" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Glacaim le téarmaí an cheadúnais" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Comhaontú ceadúnais" />
+  <String Id="BrowseDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Cuardaigh i:" />
+  <String Id="BrowseDlgDescription" Value="Roghnaigh fillteán do na comhaid." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Cruthaigh fillteán nua" />
+  <String Id="BrowseDlgPathLabel" Value="Ainm an fhillteáin:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Roghnaigh fillteán eile" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Téigh suas leibhéal amháin" />
+  <String Id="CancelDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="CancelDlgText" Value="Ar mhaith leat an tsuiteáil a chealú?" />
+  <String Id="CustomizeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Brabhsáil" />
+  <String Id="CustomizeDlgDescription" Value="Roghnaigh comhpháirteanna agus an dóigh lena suiteáil." />
+  <String Id="CustomizeDlgDiskCost" Value="Spás diosca" />
+  <String Id="CustomizeDlgLocationLabel" Value="Suíomh:" />
+  <String Id="CustomizeDlgReset" Value="Athshocraigh" />
+  <String Id="CustomizeDlgText" Value="Úsáid na deilbhíní chun an modh suiteála do gach comhpháirt a roghnú." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Saincheap an tsuiteáil" />
+  <String Id="CustomizeDlgTree" Value="Comhpháirteanna atá ar fáil" />
+  <String Id="DiskCostDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Spás do na comhpháirteanna roghnaithe" />
+  <String Id="DiskCostDlgText" Value="Níl dóthain spáis ar na tiomántáin mharcáilte. Saor spás, roghnaigh níos lú comhpháirteanna nó úsáid tiomántán eile." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Spás diosca riachtanach" />
+  <String Id="DowngradeError" Value="Tá leagan níos nuaí de [ProductName] suiteáilte cheana." />
+  <String Id="ErrorDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Suiteáil [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Roghnaigh Críochnaigh chun an draoi a dhúnadh." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Críochnaithe" />
+  <String Id="FatalError_Title" Value="Suiteáil [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Stop an tsuiteáil de bharr earráide. Rith an suiteálaí arís le triail eile a bhaint as." />
+  <String Id="FatalErrorDescription2" Value="Roghnaigh Críochnaigh chun an draoi a dhúnadh." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Theip ar an oibríocht" />
+  <String Id="FeaturesDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Athraigh" />
+  <String Id="FeaturesDlgDescription" Value="Roghnaigh na comhpháirteanna atá le suiteáil." />
+  <String Id="FeaturesDlgInstall" Value="Suiteáil" />
+  <String Id="FeaturesDlgItemDescription" Value="Cur síos ar an gcomhpháirt" />
+  <String Id="FeaturesDlgItemSize" Value="Méid na comhpháirte" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Roghnaigh comhpháirteanna" />
+  <String Id="FeaturesDlgTree" Value="Comhpháirteanna atá ar fáil" />
+  <String Id="FilesInUse_Title" Value="Suiteáil [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Tá aipeanna eile ag úsáid comhad nach mór a nuashonrú." />
+  <String Id="FilesInUseExit" Value="Dún" />
+  <String Id="FilesInUseText" Value="Dún na haipeanna sa liosta agus roghnaigh Bain triail eile as." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Comhaid atá in úsáid" />
+  <String Id="InstallDirDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Athraigh..." />
+  <String Id="InstallDirDlgDescription" Value="Roghnaigh Ar aghaidh chun an fillteán seo a úsáid nó Athraigh chun ceann eile a roghnú." />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Fillteán suiteála" />
+  <String Id="InstallScopeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Athraigh..." />
+  <String Id="InstallScopeDlgDescription" Value="Roghnaigh cé a fhéadfaidh an aip a úsáid." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Fillteán suiteála" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Do gach úsáideoir" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Do gach úsáideoir" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Do gach úsáideoir" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Domsa amháin" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Domsa amháin" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Úsáideoirí agus an fillteán suiteála" />
+  <String Id="InvalidDirDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Roghnaigh fillteán ar thiomántán áitiúil." />
+  <String Id="LicenseAgreementDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Léigh an comhaontú ceadúnais go cúramach." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Glacaim le téarmaí an cheadúnais" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Comhaontú ceadúnais" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Athraigh" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Athraigh na comhpháirteanna suiteáilte." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Ní féidir comhpháirt ar bith a roghnú ina haonar." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Athraigh na comhpháirteanna suiteáilte." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Roghnaigh gníomh don tsuiteáil reatha." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Díshuiteáil" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Díshuiteáil" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Bain [ProductName] den ghléas." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Deisigh" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Deisigh" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Athchóirigh comhaid nó socruithe atá ar iarraidh nó damáistithe." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Cothabháil" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Is féidir [ProductName] a athrú, a dheisiú nó a bhaint. Roghnaigh Ar aghaidh chun leanúint." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Cothabháil [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Suiteáil [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Tá aipeanna eile ag úsáid comhad nach mór a nuashonrú." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Fág na haipeanna ar oscailt agus atosaigh an ríomhaire níos déanaí." />
+  <String Id="MsiRMFilesInUseText" Value="Tá aipeanna eile ag úsáid comhad nach mór a nuashonrú." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Comhaid atá in úsáid" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Dún na haipeanna agus déan iarracht iad a oscailt arís tar éis suiteála." />
+  <String Id="OutOfDiskDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Níl dóthain spáis ar an diosca" />
+  <String Id="OutOfDiskDlgText" Value="Níl dóthain spáis ar na tiomántáin mharcáilte. Saor spás, roghnaigh níos lú comhpháirteanna nó úsáid tiomántán eile." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Níl dóthain spáis ar an diosca" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Níl dóthain spáis ar an diosca" />
+  <String Id="OutOfRbDiskDlgText" Value="Níl dóthain spáis ar na tiomántáin mharcáilte. Saor spás, roghnaigh níos lú comhpháirteanna nó úsáid tiomántán eile." />
+  <String Id="OutOfRbDiskDlgText2" Value="Is féidir an aisiompú a mhúchadh. Má chuirtear isteach ar an tsuiteáil, ní féidir an staid roimhe seo a athbhunú. Roghnaigh Tá chun glacadh leis an riosca." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Níl dóthain spáis ar an diosca" />
+  <String Id="PrepareDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Tá an tsuiteáil á hullmhú." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Fáilte chuig suiteáil [ProductName]" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="ProductLanguage" Value="2108" />
+  <String Id="ProgressDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Dul chun cinn na suiteála" />
+  <String Id="ProgressDlgStatusLabel" Value="Stádas" />
+  <String Id="ProgressDlgTextChanging" Value="Tá [ProductName] á athrú" />
+  <String Id="ProgressDlgTextInstalling" Value="Tá [ProductName] á shuiteáil" />
+  <String Id="ProgressDlgTextRemoving" Value="Tá [ProductName] á bhaint" />
+  <String Id="ProgressDlgTextRepairing" Value="Tá [ProductName] á dheisiú" />
+  <String Id="ProgressDlgTextUpdating" Value="Tá [ProductName] á nuashonrú" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Tá [ProductName] á athrú" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Tá [ProductName] á shuiteáil" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Tá [ProductName] á bhaint" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Tá [ProductName] á dheisiú" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Tá [ProductName] á nuashonrú" />
+  <String Id="ProgressTextCreateShortcuts" Value="Aicearraí á gcruthú" />
+  <String Id="ProgressTextInstallFiles" Value="Comhaid á gcóipeáil" />
+  <String Id="ProgressTextRemoveFiles" Value="Comhaid á mbaint" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Aicearraí á mbaint" />
+  <String Id="ResumeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Roghnaigh Suiteáil chun leanúint leis an tsuiteáil ar cuireadh isteach uirthi." />
+  <String Id="ResumeDlgInstall" Value="Suiteáil" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Lean le suiteáil [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Iomlán" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Suiteáil na comhpháirteanna go léir atá ar fáil." />
+  <String Id="SetupTypeDlgCompleteText" Value="Suiteáil na comhpháirteanna go léir atá ar fáil." />
+  <String Id="SetupTypeDlgCustomButton" Value="Saincheaptha" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Roghnaigh na comhpháirteanna atá uait." />
+  <String Id="SetupTypeDlgCustomText" Value="Roghnaigh na comhpháirteanna atá uait." />
+  <String Id="SetupTypeDlgDescription" Value="Roghnaigh cineál suiteála." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Cineál suiteála" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Gnáth" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Suiteáil na gnáth-chomhpháirteanna." />
+  <String Id="SetupTypeDlgTypicalText" Value="Suiteáil na gnáth-chomhpháirteanna." />
+  <String Id="ShortcutName" Value="Cruthaigh MSI ó fhillteán" />
+  <String Id="UITextMenuAbsent" Value="Ná suiteáil an chomhpháirt seo" />
+  <String Id="UITextMenuAdvertise" Value="Suiteáil an chomhpháirt nuair is gá" />
+  <String Id="UITextMenuAllCD" Value="Rith an chomhpháirt agus a fochomhpháirteanna ón CD" />
+  <String Id="UITextMenuAllLocal" Value="Suiteáil an chomhpháirt agus a fochomhpháirteanna go háitiúil" />
+  <String Id="UITextMenuAllNetwork" Value="Rith an chomhpháirt agus a fochomhpháirteanna ón líonra" />
+  <String Id="UITextMenuCD" Value="Rith an chomhpháirt ón CD" />
+  <String Id="UITextMenuLocal" Value="Suiteáil an chomhpháirt ar thiomántán áitiúil" />
+  <String Id="UITextMenuNetwork" Value="Rith an chomhpháirt ón líonra" />
+  <String Id="UITextNewFolder" Value="Fillteán|Fillteán nua" />
+  <String Id="UITextScriptInProgress" Value="Tá faisnéis suiteála á bailiú..." />
+  <String Id="UITextSelAbsentAbsent" Value="Ná suiteáil an chomhpháirt seo" />
+  <String Id="UITextSelAbsentAdvertise" Value="Suiteáil an chomhpháirt nuair is gá" />
+  <String Id="UITextSelAbsentCD" Value="Rith an chomhpháirt ón CD" />
+  <String Id="UITextSelAbsentLocal" Value="Suiteáil an chomhpháirt ar thiomántán áitiúil" />
+  <String Id="UITextSelAbsentNetwork" Value="Rith an chomhpháirt ón líonra" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Ná suiteáil an chomhpháirt seo" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Suiteáil an chomhpháirt nuair is gá" />
+  <String Id="UITextSelAdvertiseCD" Value="Rith an chomhpháirt ón CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Suiteáil an chomhpháirt ar thiomántán áitiúil" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Rith an chomhpháirt ón líonra" />
+  <String Id="UITextSelCDAbsent" Value="Ná suiteáil an chomhpháirt seo" />
+  <String Id="UITextSelCDAdvertise" Value="Suiteáil an chomhpháirt nuair is gá" />
+  <String Id="UITextSelCDCD" Value="Rith an chomhpháirt ón CD" />
+  <String Id="UITextSelCDLocal" Value="Suiteáil an chomhpháirt ar thiomántán áitiúil" />
+  <String Id="UITextSelChildCostNeg" Value="Saorfaidh an chomhpháirt seo [1] de spás." />
+  <String Id="UITextSelChildCostPos" Value="Tá [1] de spás ag teastáil ón gcomhpháirt seo." />
+  <String Id="UITextSelCostPending" Value="Tá spás na comhpháirte á ríomh..." />
+  <String Id="UITextSelLocalAbsent" Value="Ná suiteáil an chomhpháirt seo" />
+  <String Id="UITextSelLocalAdvertise" Value="Suiteáil an chomhpháirt nuair is gá" />
+  <String Id="UITextSelLocalCD" Value="Rith an chomhpháirt ón CD" />
+  <String Id="UITextSelLocalLocal" Value="Suiteáil an chomhpháirt ar thiomántán áitiúil" />
+  <String Id="UITextSelLocalNetwork" Value="Rith an chomhpháirt ón líonra" />
+  <String Id="UITextSelNetworkAbsent" Value="Ná suiteáil an chomhpháirt seo" />
+  <String Id="UITextSelNetworkAdvertise" Value="Suiteáil an chomhpháirt nuair is gá" />
+  <String Id="UITextSelNetworkLocal" Value="Suiteáil an chomhpháirt ar thiomántán áitiúil" />
+  <String Id="UITextSelNetworkNetwork" Value="Rith an chomhpháirt ón líonra" />
+  <String Id="UITextVolumeCostAvailable" Value="Spás saor" />
+  <String Id="UITextVolumeCostDifference" Value="Difríocht" />
+  <String Id="UITextVolumeCostRequired" Value="Spás riachtanach" />
+  <String Id="UITextVolumeCostSize" Value="Toilleadh" />
+  <String Id="UITextVolumeCostVolume" Value="Tiomántán" />
+  <String Id="UserExit_Title" Value="Suiteáil [ProductName]" />
+  <String Id="UserExitDescription1" Value="Rith an suiteálaí arís nuair a bheidh tú réidh." />
+  <String Id="UserExitDescription2" Value="Roghnaigh Críochnaigh chun an draoi a dhúnadh." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Cealaíodh an tsuiteáil" />
+  <String Id="VerifyReadyDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Athraigh" />
+  <String Id="VerifyReadyDlgChangeText" Value="Roghnaigh Athraigh chun na socruithe a chur i bhfeidhm." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Réidh le [ProductName] a athrú" />
+  <String Id="VerifyReadyDlgInstall" Value="Suiteáil" />
+  <String Id="VerifyReadyDlgInstallText" Value="Roghnaigh Suiteáil chun tosú nó Ar ais le socruithe a sheiceáil." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Réidh le [ProductName] a shuiteáil" />
+  <String Id="VerifyReadyDlgRemove" Value="Díshuiteáil" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Roghnaigh Díshuiteáil chun an aip a bhaint." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Réidh le [ProductName] a bhaint" />
+  <String Id="VerifyReadyDlgRepair" Value="Deisigh" />
+  <String Id="VerifyReadyDlgRepairText" Value="Roghnaigh Deisigh chun an tsuiteáil a athchóiriú." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Réidh le [ProductName] a dheisiú" />
+  <String Id="VerifyReadyDlgUpdate" Value="Nuashonraigh" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Roghnaigh Nuashonraigh chun an leagan nua a shuiteáil." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Réidh le [ProductName] a nuashonrú" />
+  <String Id="WaitForCostingDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Ar ais" />
+  <String Id="WaitForCostingDlgText" Value="Tá an spás diosca riachtanach á ríomh..." />
+  <String Id="WelcomeDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Suiteálfaidh an draoi [ProductName]. Roghnaigh Ar aghaidh chun leanúint ar aghaidh." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Fáilte chuig suiteáil [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Suiteáil [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Roghnaigh Ar aghaidh chun [ProductName] a nuashonrú." />
+  <String Id="WixUIBack" Value="Ar ais" />
+  <String Id="WixUICancel" Value="Cealaigh" />
+  <String Id="WixUIFinish" Value="Críochnaigh" />
+  <String Id="WixUIIgnore" Value="Déan neamhaird de" />
+  <String Id="WixUINext" Value="Ar aghaidh" />
+  <String Id="WixUINo" Value="Níl" />
+  <String Id="WixUIOK" Value="Ceart go leor" />
+  <String Id="WixUIPrint" Value="Priontáil" />
+  <String Id="WixUIRetry" Value="Bain triail eile as" />
+  <String Id="WixUIYes" Value="Tá" />
+</WixLocalization>

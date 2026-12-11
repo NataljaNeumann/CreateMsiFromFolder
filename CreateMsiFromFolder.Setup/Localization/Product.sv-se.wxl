@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sv-SE">
+  <String Id="ProductLanguage" Value="1053" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="DowngradeError" Value="En nyare version av [ProductName] är redan installerad." />
+  <String Id="ShortcutName" Value="Skapa MSI från mapp" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>
