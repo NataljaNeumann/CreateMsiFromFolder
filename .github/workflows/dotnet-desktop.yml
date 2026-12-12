@@ -381,7 +381,7 @@ jobs:
       # Threat: If no files are found, this step will be skipped and no commit will be made.
       - name: Commit version change
         uses: EndBug/add-and-commit@a94899bca583c204427a224a7af87c02f9b325d5 # v9
-        if: env.IS_MAIN_PUSH == 'true' && steps.find_files_to_commit.outputs.files_to_commit != ''
+        if: (env.IS_MAIN_PUSH == 'true' || env.IS_DEV_PUSH == 'true')  && steps.find_files_to_commit.outputs.files_to_commit != ''
         with:
           message: "Set version to ${{ steps.increment.outputs.version }}"
           add: ${{ steps.find_files_to_commit.outputs.files_to_commit }}
