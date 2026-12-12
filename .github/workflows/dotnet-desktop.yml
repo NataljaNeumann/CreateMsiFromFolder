@@ -317,7 +317,10 @@ jobs:
             Copy-Item -LiteralPath $bundle -Destination (Join-Path $release "${{ env.APP_NAME }}_Setup_v$version.exe") -Force
             # Stamp the adjacent MSI filename into the CMD and append the PS1 in full.
             [string]$strSourcePath = Join-Path $release 'InstallMsiLocalized.ps1'
-            [string]$strOutputPath = Join-Path $release 'InstallMsiLocalized.cmd'
+            [string]$strLauncherName = "InstallMsiLocalized_v$version"
+            [string]$strVersionedPs1 = Join-Path $release "$strLauncherName.ps1"
+            [string]$strOutputPath = Join-Path $release "$strLauncherName.cmd"
+            Copy-Item -LiteralPath $strSourcePath -Destination $strVersionedPs1 -Force
             [string]$strPowerShell = [IO.File]::ReadAllText($strSourcePath)
             # Pass paths via environment variables. CMD stops before the marker, and PowerShell
             # executes the text below it with the absolute path to the adjacent MSI.
@@ -425,8 +428,8 @@ jobs:
           path: |
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_v${{ steps.increment.outputs.version }}.msi
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_Setup_v${{ steps.increment.outputs.version }}.exe
-            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.ps1
-            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.cmd
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized_v${{ steps.increment.outputs.version }}.ps1
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized_v${{ steps.increment.outputs.version }}.cmd
 
       - name: Generate release notes (commits since last tag and same major.minor)
         if: env.IS_MAIN_PUSH == 'true'
@@ -657,8 +660,8 @@ jobs:
 
           $files = Get-ChildItem -Path $pattern -File -ErrorAction SilentlyContinue
           $bundlePath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/${app}_Setup_v$version.exe"
-          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.ps1"
-          $commandLauncherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.cmd"
+          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized_v$version.ps1"
+          $commandLauncherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized_v$version.cmd"
           $files2 = Get-ChildItem -LiteralPath $pattern2, $bundlePath, $launcherPath, $commandLauncherPath -File -ErrorAction SilentlyContinue
 
           if ((-not $files -or $files.Count -eq 0) -and

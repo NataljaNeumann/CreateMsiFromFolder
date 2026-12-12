@@ -8,9 +8,9 @@ hierarchy, it checks for an exact match, an explicit alternative, and a sole reg
 English uses the base MSI without a transform.
 
 .PARAMETER strPath
-Optional MSI path, also accepted as -Path or as the first positional argument. If omitted,
-the launcher looks beside itself for the standard MSI or a single versioned MSI, then checks
-the local Release build. Multiple versioned candidates require an explicit path.
+Optional MSI path, also accepted as -Path or as the first positional argument. A versioned
+launcher looks for the MSI of the same version beside itself. The unversioned launcher
+looks for the standard MSI or a single versioned MSI, then checks the local Release build.
 
 .EXAMPLE
 .\InstallMsiLocalized.ps1
@@ -185,6 +185,16 @@ function Get-MsiLanguageSelector {
 
 try 
 {
+    [string]$strVersionedMsiPattern = 'CreateMsiFromFolder_v*.msi'
+    [string]$strLauncherName = [IO.Path]::GetFileNameWithoutExtension($PSCommandPath)
+
+    # A release launcher selects its matching MSI even when other versions share the directory.
+    if (!$strPath -and $strLauncherName -cmatch '^InstallMsiLocalized_v([0-9A-Za-z.+-]+)$')
+    {
+        [string]$strVersionedMsiName = $strVersionedMsiPattern.Replace('*', $Matches[1])
+        $strPath = Join-Path $PSScriptRoot $strVersionedMsiName
+    }
+
     if (!$strPath) 
     {
         # Prefer the standard filename over any versioned packages in the same directory.
@@ -199,7 +209,7 @@ try
             [System.IO.FileInfo[]]$aoVersionedMsi = @(
                 Get-ChildItem `
                     -LiteralPath $PSScriptRoot `
-                    -Filter 'CreateMsiFromFolder_v*.msi' `
+                    -Filter $strVersionedMsiPattern `
                     -File
             )
 
