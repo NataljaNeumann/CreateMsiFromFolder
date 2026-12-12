@@ -18,6 +18,9 @@ strInputDirectory is used for both transform generation and publication.
 .PARAMETER strOutputFile
 Destination for the assembled MSI after validation and commit.
 
+.PARAMETER strPackageName
+Filename of the working MSI in each culture directory.
+
 .PARAMETER strWix
 Path to the WiX executable used to generate transforms.
 
@@ -50,7 +53,8 @@ param(
     [Alias('CultureGroups')]
     [string]$strCultureGroups,
     [Alias('BaseMsi')]
-    [string]$strBaseMsi
+    [string]$strBaseMsi,
+    [string]$strPackageName = 'CreateMsiFromFolder.Setup.msi'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -61,7 +65,6 @@ Add-Type -Path (Join-Path $PSScriptRoot 'InstallerDatabase.cs')
 # Import the font scaling rules shared with bundle generation.
 . (Join-Path $PSScriptRoot 'InstallerTypography.ps1')
 
-[string]$strPackageName = 'CreateMsiFromFolder.Setup.msi'
 [string]$strWorkPath = Join-Path $strInputDirectory 'Transforms'
 
 [IO.DirectoryInfo]$oWork = New-Item `
@@ -244,6 +247,8 @@ try {
             'msi', 'transform', '-val', 'r', '-serr', 'f',
             $strReferenceFile, $strLocalizedFile, '-o', $strTransform
         )
+        [string]$strProgress = "Building transform ($strCulture): $strName"
+        Write-Output $strProgress
         & $strWix @astrWixArguments
 
         if ($LASTEXITCODE -cne 0) 

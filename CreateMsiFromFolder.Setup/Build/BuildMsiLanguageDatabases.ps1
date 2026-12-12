@@ -32,6 +32,18 @@ strings where its own translations are missing.
 The SuppressValidation value from MSBuild. The string 'false' enables Windows Installer
 Internal Consistency Evaluator (ICE) checks for each working database.
 
+.PARAMETER strProductFile
+Name of the WiX source file in the setup project.
+
+.PARAMETER strPayloadProjectName
+Startup project name used in WiX's TargetDir preprocessor variable.
+
+.PARAMETER strPackageName
+MSI filename used for each working database.
+
+.PARAMETER strApplicationDirectory
+Additional bind path for resources such as license RTF files, relative to the setup project.
+
 .NOTES
 An unsupported File source or a nonzero WiX exit code stops the script. The build target
 can mark the working set complete only after the script returns successfully.
@@ -41,7 +53,11 @@ param(
     [Parameter(Mandatory)][string]$strWix,
     [Parameter(Mandatory)][string]$strUiExtension,
     [Parameter(Mandatory)][string]$strCultureGroups,
-    [Parameter(Mandatory)][string]$strSuppressValidation
+    [Parameter(Mandatory)][string]$strSuppressValidation,
+    [string]$strProductFile = 'Product.wxs',
+    [string]$strPayloadProjectName = 'CreateMsiFromFolder',
+    [string]$strPackageName = 'CreateMsiFromFolder.Setup.msi',
+    [string]$strApplicationDirectory = '..\CreateMsiFromFolder'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -49,8 +65,8 @@ $ErrorActionPreference = 'Stop'
 # Give WiX absolute paths so its binder can resolve inputs independently of its working directory.
 $strOutputDirectory = [IO.Path]::GetFullPath($strOutputDirectory)
 [string]$strSetupDirectory = Split-Path -Parent $PSScriptRoot
-[string]$strAppDirectory = Join-Path $strSetupDirectory '..\CreateMsiFromFolder'
-[string]$strProductSource = Join-Path $strSetupDirectory 'Product.wxs'
+[string]$strAppDirectory = Join-Path $strSetupDirectory $strApplicationDirectory
+[string]$strProductSource = Join-Path $strSetupDirectory $strProductFile
 [string]$strPlaceholderPath = Join-Path $strOutputDirectory 'PlaceholderPayload'
 [void][IO.Directory]::CreateDirectory($strPlaceholderPath)
 
@@ -60,28 +76,33 @@ $strOutputDirectory = [IO.Path]::GetFullPath($strOutputDirectory)
 
 # Match File elements regardless of the namespace prefix used in the WiX XML.
 [Xml.XmlNodeList]$oFiles = $oProductSource.SelectNodes('//*[local-name()="File"]')
+[string]$strSourcePrefix = '$(var.{0}.TargetDir)' -f $strPayloadProjectName
 [Xml.XmlElement]$oFile = $null
 foreach ($oFile in $oFiles)
 {
     [string]$strSource = $oFile.GetAttribute('Source')
 
-    # Capture only a filename from the expected TargetDir reference. A leaf name keeps
-    # the placeholder inside its assigned directory, and the explicit check excludes "." and "..".
-    [bool]$bPlaceholderSource = $strSource -cmatch '^\$\(var\.CreateMsiFromFolder\.TargetDir\)([A-Za-z0-9._-]+)$'
-    if (!$bPlaceholderSource -or $Matches[1] -cin '.', '..')
+    # Keep the relative path used by WiX, including subdirectories. Reject paths that
+    # could escape the placeholder directory or resolve to a drive or alternate stream.
+    [bool]$bUsesTargetDir = $strSource.StartsWith($strSourcePrefix, [StringComparison]::Ordinal)
+    [string]$strRelativePath = if ($bUsesTargetDir) { $strSource.Substring($strSourcePrefix.Length) } else { '' }
+    [string[]]$astrSegments = $strRelativePath -split '[\\/]'
+    [bool]$bInvalidSegment = ($astrSegments -cmatch '(^$|[ .]$|[<>:"|?*\x00-\x1F])').Count -gt 0
+    if (!$bUsesTargetDir -or $bInvalidSegment)
     {
         [string]$strError = "Unsupported application payload path in Product.wxs: $strSource"
         throw $strError
     }
-    # Preserve the authored filename and use identical placeholder content for all cultures.
-    [string]$strPlaceholder = Join-Path $strPlaceholderPath $Matches[1]
+    # Preserve the authored path and use identical placeholder content for all cultures.
+    [string]$strPlaceholder = Join-Path $strPlaceholderPath $strRelativePath
+    [void][IO.Directory]::CreateDirectory([IO.Path]::GetDirectoryName($strPlaceholder))
     [IO.File]::WriteAllText($strPlaceholder, 'Placeholder for generating an MSI language transform.')
 }
 
 [string]$strLocalization = Join-Path $strSetupDirectory 'Localization'
 
 # Product.wxs appends filenames directly to TargetDir, so the definition needs a trailing separator.
-[string]$strPayloadDefinition = 'CreateMsiFromFolder.TargetDir={0}/' -f $strPlaceholderPath.TrimEnd('\', '/')
+[string]$strPayloadDefinition = '{0}.TargetDir={1}/' -f $strPayloadProjectName, $strPlaceholderPath.TrimEnd('\', '/')
 [string]$strGroup = ''
 foreach ($strGroup in ($strCultureGroups -split ';'))
 {
@@ -90,12 +111,13 @@ foreach ($strGroup in ($strCultureGroups -split ';'))
     [string]$strPrimary = $astrCultures[0]
     [string]$strCulturePath = Join-Path $strOutputDirectory $strPrimary
     [void][IO.Directory]::CreateDirectory($strCulturePath)
-    [string]$strMsi = Join-Path $strCulturePath 'CreateMsiFromFolder.Setup.msi'
+    [string]$strMsi = Join-Path $strCulturePath $strPackageName
 
     # Keep the production UI extension and bind paths so localized resources such as
     # license RTFs resolve the same way as they do in the full MSI build.
     [System.Collections.Generic.List[string]]$oArguments = [System.Collections.Generic.List[string]]::new()
-    $oArguments.AddRange([string[]]@('build', '-nologo', '-arch', 'x86', '-ext', $strUiExtension, '-d', $strPayloadDefinition,
+    # Match the setup project's suppression of the standard-directory warning.
+    $oArguments.AddRange([string[]]@('build', '-nologo', '-sw5437', '-arch', 'x86', '-ext', $strUiExtension, '-d', $strPayloadDefinition,
         '-bindpath', $strSetupDirectory, '-bindpath', $strAppDirectory, '-o', $strMsi))
     [string]$strCulture = ''
 
@@ -118,6 +140,8 @@ foreach ($strGroup in ($strCultureGroups -split ';'))
 
     # Splat separate arguments so paths containing spaces stay intact.
     [string[]]$astrArguments = $oArguments.ToArray()
+    [string]$strProgress = "Building language MSI ($strPrimary): $strPackageName"
+    Write-Output $strProgress
     & $strWix @astrArguments
 
     if ($LASTEXITCODE -cne 0)
