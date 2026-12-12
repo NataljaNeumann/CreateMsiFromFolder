@@ -55,6 +55,8 @@ namespace CreateMsiFromFolder
         {
             // Input parameters
             string strWixProjectFile = "";
+            string strBundleProject = null;
+            string strSolutionFile = null;
             string strStartupProject = "";
             string strWxsFile = "";
             string strReleaseDir = Environment.CurrentDirectory;
@@ -103,6 +105,25 @@ namespace CreateMsiFromFolder
                         {
                             strWixProjectFile = astrArgs[++i];
                         }
+                        break;
+                    case "--solution":
+                        if (i + 1 >= astrArgs.Length || astrArgs[i + 1].StartsWith("--", StringComparison.Ordinal))
+                        {
+                            Console.Error.WriteLine("Use --solution <path to an existing .sln>.");
+                            Environment.ExitCode = 1;
+                            return;
+                        }
+                        strSolutionFile = astrArgs[++i];
+                        break;
+                    case "--bundleproject":
+                    case "--bundleproj":
+                        if (i + 1 >= astrArgs.Length || astrArgs[i + 1].StartsWith("--", StringComparison.Ordinal))
+                        {
+                            Console.Error.WriteLine("Use --bundleproject <name or path to a .vcxproj>.");
+                            Environment.ExitCode = 1;
+                            return;
+                        }
+                        strBundleProject = astrArgs[++i];
                         break;
                     case "--startupproj":
                         if (i+1 < astrArgs.Length)
@@ -238,6 +259,8 @@ namespace CreateMsiFromFolder
                         WriteWrappedText(
                             "CreateMsiFromFolder  --releasedir . --outputdir ..\\..\\..\\CreateMsiFromFolder.Setup --wixproj CreateMsiFromFolder.Setup.wixproj --startupproj CreateMsiFromFolder.csproj  --wxsfile Product.wxs --licencefile license.rtf --applicationname CreateMsiFromFolder --skippdb yes");
                         WriteWrappedText("Optional: --productname <display name> --companyname <company name>");
+                        WriteWrappedText("Optional: --bundleproject <name or path to a .vcxproj>. By default, the bundle directory and project names are the MSI directory and project names with .Bundle appended.");
+                        WriteWrappedText("Optional: --solution <path to an existing .sln>. The default search starts in the startup project directory, then checks its parent.");
                         WriteWrappedText("Repeat --localizedlicense <culture> <RTF path> for each translated license. For example: --localizedlicense de-DE license.de.rtf --localizedlicense ja-JP license.ja.rtf");
                         System.Console.ReadKey();
 
@@ -280,13 +303,26 @@ namespace CreateMsiFromFolder
 
             try
             {
+                string strSetupDirectory = Path.GetFullPath(strOutputDir);
+                string strStartupPath = Path.GetFullPath(Path.Combine(strSetupDirectory,
+                    SetupProjectGenerator.ResolveProjectReference(strSetupDirectory, strStartupProject)));
+                string strSolutionPath = SetupSolutionUpdater.FindSolution(strSolutionFile, Path.GetDirectoryName(strStartupPath));
+
+                // Create missing template files
                 SetupProjectGenerator.CreateMissingFiles(
-                    Path.GetFullPath(strOutputDir), strWixProjectFile, strWxsFile, strStartupProject,
+                    strSetupDirectory, strWixProjectFile, strWxsFile, strStartupProject,
                     strProductName, strApplicationName, strCompanyName, strVersion, strUpgradeCodeGuid,
                     strDefaultLicense, oLocalizedLicenses);
 
                 // Populate the payload only after the setup sources have been initialized.
                 GenerateWxsFileContent(Path.Combine(strOutputDir, strWxsFile), strReleaseDir, strStartupName, bSkipPdb, strVersion);
+
+                // Create also the bundle project (Setup.exe)
+                string strBundlePath = SetupProjectGenerator.CreateBundleProject(
+                    strSetupDirectory, strWixProjectFile, strBundleProject, strProductName);
+                if (strSolutionPath != null)
+                    SetupSolutionUpdater.AddMissingProjects(strSolutionPath,
+                        Path.Combine(strSetupDirectory, strWixProjectFile), strBundlePath);
             }
             catch (Exception oException) when (oException is IOException || oException is UnauthorizedAccessException
                 || oException is ArgumentException || oException is XmlException || oException is InvalidOperationException)
