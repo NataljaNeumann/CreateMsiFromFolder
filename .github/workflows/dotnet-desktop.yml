@@ -283,7 +283,7 @@ jobs:
           $pfxBytes = [System.Convert]::FromBase64String("${{ secrets.PFX_FILE }}")
           [System.IO.File]::WriteAllBytes("${{ env.APP_NAME }}/MyCert.pfx", $pfxBytes)
 
-      - name: Build and sign the installer bundle
+      - name: Build the installer bundle and sign on main
         env:
           SETUP_SIGNING_PASSWORD: ${{ secrets.PFX_PASSWORD }}
         run: |
@@ -292,7 +292,7 @@ jobs:
           $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Bundle"
           $bundleProject = Join-Path $bundleDirectory "${{ env.APP_NAME }}.Bundle.wixproj"
           $bundle = Join-Path $bundleDirectory "bin/x86/Release/${{ env.APP_NAME }}.Setup.exe"
-          $signed = ($env:IS_DEV_PUSH -eq 'true' -or $env:IS_MAIN_PUSH -eq 'true') -and $env:HAS_SIGNING_SECRETS -eq 'true'
+          $signed = $env:IS_MAIN_PUSH -ceq 'true' -and $env:HAS_SIGNING_SECRETS -ceq 'true'
           $env:SETUP_SIGNING_CERTIFICATE = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}/MyCert.pfx"
           try {
             if ($signed) {
@@ -314,19 +314,19 @@ jobs:
             [string]$strPowerShell = [IO.File]::ReadAllText($strSourcePath)
             # Pass paths via environment variables. CMD stops before the marker, and PowerShell
             # executes the text below it with the absolute path to the adjacent MSI.
-            [string]$strHeader = @'
-            @echo off
-            setlocal DisableDelayedExpansion
-            set "CMF_MSI_LAUNCHER=%~f0"
-            set "CMF_MSI_PATH=%~dp0@MSI@"
-            if not "%~1"=="" set "CMF_MSI_PATH=%~f1"
-            "%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$ErrorActionPreference = 'Stop'; $source = [IO.File]::ReadAllText($env:CMF_MSI_LAUNCHER); $body = ($source -split '(?m)^:CMF_POWERSHELL\r?\n', 2)[1]; & ([scriptblock]::Create($body)) -Path $env:CMF_MSI_PATH; exit $LASTEXITCODE"
-            exit /b %errorlevel%
-            :CMF_POWERSHELL
-            '@
+            [string[]]$astrHeader = @(
+                '@echo off'
+                'setlocal DisableDelayedExpansion'
+                'set "CMF_MSI_LAUNCHER=%~f0"'
+                'set "CMF_MSI_PATH=%~dp0@MSI@"'
+                'if not "%~1"=="" set "CMF_MSI_PATH=%~f1"'
+                '"%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe" -NoProfile -NonInteractive -ExecutionPolicy Bypass -Command "$ErrorActionPreference = ''Stop''; $source = [IO.File]::ReadAllText($env:CMF_MSI_LAUNCHER); $body = ($source -split ''(?m)^:CMF_POWERSHELL\r?\n'', 2)[1]; & ([scriptblock]::Create($body)) -Path $env:CMF_MSI_PATH; exit $LASTEXITCODE"'
+                'exit /b %errorlevel%'
+                ':CMF_POWERSHELL'
+            )
 
-            $strHeader = $strHeader.Replace('@MSI@', $msiFileName)
-            [string]$strCommandFile = ($strHeader -creplace '\r?\n', [Environment]::NewLine) + [Environment]::NewLine + $strPowerShell
+            [string]$strHeader = ($astrHeader -join [Environment]::NewLine).Replace('@MSI@', $msiFileName)
+            [string]$strCommandFile = $strHeader + [Environment]::NewLine + $strPowerShell
             [IO.File]::WriteAllText($strOutputPath, $strCommandFile, [Text.UTF8Encoding]::new($false))
           } finally {
             if ($signed) {
