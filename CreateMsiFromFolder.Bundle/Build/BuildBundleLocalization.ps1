@@ -121,7 +121,7 @@ foreach ($strAction in 'Cache','Install','Layout','Modify','Repair','Uninstall',
 # The first locale in each WiX culture group identifies the MSI transform.
 [string]$strGroup = ''
 [string[]]$astrMsiCultures = @(
-    foreach ($strGroup in ($oProject.Project.PropertyGroup.Cultures -split ';'))
+    foreach ($strGroup in ($oProject.Project.PropertyGroup.MsiLanguageGroups -split ';'))
     {
         ($strGroup -split ',', 2)[0]
     }

@@ -3,14 +3,17 @@
 Builds and embeds validated language transforms in the release MSI.
 
 .DESCRIPTION
-MSBuild supplies one intermediate MSI per culture. The script prepares an English reference,
-creates a WiX transform for each additional culture, and tests each transform against a copy
-of that reference. It embeds the validated transforms in a staged package and publishes that
-package after committing the MSI database.
+MSBuild supplies one full English MSI and small working databases for the language variants.
+WiX computes differences between working databases with matching placeholder payloads.
+The script tests each transform against the full MSI before embedding and publishing it.
 
 .PARAMETER strInputDirectory
 Directory containing one CreateMsiFromFolder.Setup.msi per culture subdirectory.
 The script creates or reuses a Transforms subdirectory for working files.
+
+.PARAMETER strBaseMsi
+Full English MSI containing the application files. If omitted, the English package in
+strInputDirectory is used for both transform generation and publication.
 
 .PARAMETER strOutputFile
 Destination for the assembled MSI after validation and commit.
@@ -45,7 +48,9 @@ param(
     [string]$strWix,
     [Parameter(Mandatory)]
     [Alias('CultureGroups')]
-    [string]$strCultureGroups
+    [string]$strCultureGroups,
+    [Alias('BaseMsi')]
+    [string]$strBaseMsi
 )
 
 $ErrorActionPreference = 'Stop'
@@ -66,7 +71,9 @@ Add-Type -Path (Join-Path $PSScriptRoot 'InstallerDatabase.cs')
 
 [string]$strBaseFile = Join-Path $oWork.FullName 'Base.msi'
 [string]$strBaseRelativePath = "en-US\$strPackageName"
-[string]$strBaseSource = Join-Path $strInputDirectory $strBaseRelativePath
+[string]$strReferenceSource = Join-Path $strInputDirectory $strBaseRelativePath
+[string]$strBaseSource = if ($strBaseMsi) { $strBaseMsi } else { $strReferenceSource }
+[string]$strReferenceFile = $strBaseFile
 
 Copy-Item `
     -LiteralPath $strBaseSource `
@@ -115,6 +122,29 @@ Copy-Item `
 try {
     # Reuse the base ProductCode across languages. Reserve its selector in the duplicate check.
     [string]$strProductCode = $oDatabase.Query($strProductCodeQuery)
+    [string]$strProductUpdate = 'UPDATE `Property` SET `Value` = ''{0}'' WHERE `Property` = ''ProductCode''' -f $strProductCode
+    if ($strBaseMsi)
+    {
+        # Match the full package's identity and typography before diffing the small databases.
+        $strReferenceFile = Join-Path $oWork.FullName 'Reference.msi'
+        Copy-Item `
+            -LiteralPath $strReferenceSource `
+            -Destination $strReferenceFile `
+            -Force
+
+        [InstallerDatabase]$oReference = [InstallerDatabase]::new($strReferenceFile, $true)
+        try
+        {
+            $oReference.Execute($strProductUpdate)
+            $oReference.ScaleInterface($dblBaseScale, $false)
+            $oReference.Commit()
+        }
+        finally
+        {
+            $oReference.Dispose()
+        }
+    }
+
     [System.Collections.Generic.List[string]]$oSelectors = [System.Collections.Generic.List[string]]::new()
     [string]$strBaseLanguage = $oDatabase.Query($strLanguageQuery)
 
@@ -178,7 +208,6 @@ try {
             $oSelectors.Add($strSelector)
 
             # Burn detects and services the same product regardless of the initial language.
-            [string]$strProductUpdate = 'UPDATE `Property` SET `Value` = ''{0}'' WHERE `Property` = ''ProductCode''' -f $strProductCode
             $oLocalized.Execute($strProductUpdate)
 
             # Select direction, scale, and optional font family before committing the working MSI.
@@ -213,7 +242,7 @@ try {
         # when the transform is applied. The -serr f flag allows a code page change.
         [string[]]$astrWixArguments = @(
             'msi', 'transform', '-val', 'r', '-serr', 'f',
-            $strBaseFile, $strLocalizedFile, '-o', $strTransform
+            $strReferenceFile, $strLocalizedFile, '-o', $strTransform
         )
         & $strWix @astrWixArguments
 
