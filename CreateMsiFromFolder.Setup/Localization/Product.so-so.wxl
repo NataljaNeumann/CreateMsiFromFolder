@@ -1,0 +1,184 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="so-SO" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Rakib" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Waxaan aqbalayaa shuruudaha shatiga" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Heshiiska shatiga" />
+  <String Id="BrowseDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Ka raadi:" />
+  <String Id="BrowseDlgDescription" Value="Dooro gal kale" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Samee gal cusub" />
+  <String Id="BrowseDlgPathLabel" Value="Magaca galka:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Dooro gal kale" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Kor u kac hal heer" />
+  <String Id="CancelDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="CancelDlgText" Value="Ma rabtaa inaad joojiso rakibidda?" />
+  <String Id="CustomizeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Baadh" />
+  <String Id="CustomizeDlgDescription" Value="Dooro qaybaha la rakibayo." />
+  <String Id="CustomizeDlgDiskCost" Value="Booska diskiga loo baahan yahay" />
+  <String Id="CustomizeDlgLocationLabel" Value="Goobta:" />
+  <String Id="CustomizeDlgReset" Value="Dib u deji" />
+  <String Id="CustomizeDlgText" Value="Adeegso astaamaha si aad u doorato habka qayb walba loo rakibo." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Habee rakibidda" />
+  <String Id="CustomizeDlgTree" Value="Dooro qaybaha" />
+  <String Id="DiskCostDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Booska diskiga loo baahan yahay" />
+  <String Id="DiskCostDlgText" Value="Diskiyada la calaamadeeyay boos kuma filna. Boos bannee, qaybo yar dooro ama disk kale isticmaal." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Booska diskiga loo baahan yahay" />
+  <String Id="DowngradeError" Value="Nooc ka cusub oo [ProductName] ah ayaa hore u rakiban." />
+  <String Id="ErrorDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Rakibidda [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Dooro «Dhammaystir» si aad u xirto kaaliyaha." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Waa la dhammeeyay" />
+  <String Id="FatalError_Title" Value="Rakibidda [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Dooro «Dhammaystir» si aad u xirto kaaliyaha." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Hawshu way fashilantay" />
+  <String Id="FeaturesDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Beddel" />
+  <String Id="FeaturesDlgDescription" Value="Dooro qaybaha la rakibayo." />
+  <String Id="FeaturesDlgInstall" Value="Rakib" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Dooro qaybaha" />
+  <String Id="FeaturesDlgTree" Value="Dooro qaybaha" />
+  <String Id="FilesInUse_Title" Value="Rakibidda [ProductName]" />
+  <String Id="FilesInUseExit" Value="Xir" />
+  <String Id="InstallDirDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Beddel…" />
+  <String Id="InstallDirDlgDescription" Value="Dooro «Xiga» si aad u isticmaasho galkan ama «Beddel» si aad u doorato mid kale." />
+  <String Id="InstallDirDlgFolderLabel" Value="Gal rakibid" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Gal rakibid" />
+  <String Id="InstallScopeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Beddel…" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Gal rakibid" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Dhammaan isticmaalayaasha" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Aniga keliya" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Nooca rakibidda" />
+  <String Id="InvalidDirDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Dooro gal ku yaal diskiga gudaha." />
+  <String Id="LicenseAgreementDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Si taxaddar leh u akhri heshiiska shatiga." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Waxaan aqbalayaa shuruudaha shatiga" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Heshiiska shatiga" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Beddel" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Beddel qaybaha rakiban." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Beddel qaybaha rakiban." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Dooro tallaabo loogu talagalay rakibidda hadda jirta." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Ka saar" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Ka saar" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Ka saar [ProductName] qalabka." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Hagaaji" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Hagaaji" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Soo celi faylasha maqan ama dhaawacan." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Dayactir" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Dayactir" />
+  <String Id="MsiRMFilesInUse_Title" Value="Rakibidda [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Diskiyada la calaamadeeyay boos kuma filna. Boos bannee, qaybo yar dooro ama disk kale isticmaal." />
+  <String Id="OutOfDiskDlgText" Value="Diskiyada la calaamadeeyay boos kuma filna. Boos bannee, qaybo yar dooro ama disk kale isticmaal." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Booska diskiga loo baahan yahay" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Booska diskiga loo baahan yahay" />
+  <String Id="OutOfRbDiskDlgText" Value="Diskiyada la calaamadeeyay boos kuma filna. Boos bannee, qaybo yar dooro ama disk kale isticmaal." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Booska diskiga loo baahan yahay" />
+  <String Id="PrepareDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Rakibidda ayaa la diyaarinayaa." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Ku soo dhowow rakibidda [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1143. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Horumarka rakibidda" />
+  <String Id="ProgressDlgStatusLabel" Value="Xaalad" />
+  <String Id="ProgressDlgTextInstalling" Value="Horumarka rakibidda" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Horumarka rakibidda" />
+  <String Id="ResumeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Dooro badhanka rakibidda si aad u bilowdo." />
+  <String Id="ResumeDlgInstall" Value="Rakib" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Rakibidda [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Buuxda" />
+  <String Id="SetupTypeDlgCustomButton" Value="Habaysan" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Nooca rakibidda" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Caadi" />
+  <String Id="ShortcutName" Value="Ka samee MSI gal" />
+  <String Id="UITextMenuAbsent" Value="Qaybtan ha rakibin" />
+  <String Id="UITextMenuAdvertise" Value="Rakib qaybta marka loo baahdo" />
+  <String Id="UITextMenuAllCD" Value="Qaybta ka socodsii CD-ga" />
+  <String Id="UITextMenuAllLocal" Value="Qaybta iyo qaybaha hoosaad ku rakib diskiga gudaha" />
+  <String Id="UITextMenuAllNetwork" Value="Qaybta ka socodsii shabakadda" />
+  <String Id="UITextMenuCD" Value="Qaybta ka socodsii CD-ga" />
+  <String Id="UITextMenuLocal" Value="Qaybta ku rakib diskiga gudaha" />
+  <String Id="UITextMenuNetwork" Value="Qaybta ka socodsii shabakadda" />
+  <String Id="UITextNewFolder" Value="Gal|Gal cusub" />
+  <String Id="UITextSelAbsentAbsent" Value="Qaybtan ha rakibin" />
+  <String Id="UITextSelAbsentAdvertise" Value="Rakib qaybta marka loo baahdo" />
+  <String Id="UITextSelAbsentCD" Value="Qaybta ka socodsii CD-ga" />
+  <String Id="UITextSelAbsentLocal" Value="Qaybta ku rakib diskiga gudaha" />
+  <String Id="UITextSelAbsentNetwork" Value="Qaybta ka socodsii shabakadda" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Qaybtan ha rakibin" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Rakib qaybta marka loo baahdo" />
+  <String Id="UITextSelAdvertiseCD" Value="Qaybta ka socodsii CD-ga" />
+  <String Id="UITextSelAdvertiseLocal" Value="Qaybta ku rakib diskiga gudaha" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Qaybta ka socodsii shabakadda" />
+  <String Id="UITextSelCDAbsent" Value="Qaybtan ha rakibin" />
+  <String Id="UITextSelCDAdvertise" Value="Rakib qaybta marka loo baahdo" />
+  <String Id="UITextSelCDCD" Value="Qaybta ka socodsii CD-ga" />
+  <String Id="UITextSelCDLocal" Value="Qaybta ku rakib diskiga gudaha" />
+  <String Id="UITextSelChildCostNeg" Value="Qaybtani waxay bannaynaysaa [1] oo boos ah." />
+  <String Id="UITextSelChildCostPos" Value="Qaybtani waxay u baahan tahay [1] oo boos ah." />
+  <String Id="UITextSelLocalAbsent" Value="Qaybtan ha rakibin" />
+  <String Id="UITextSelLocalAdvertise" Value="Rakib qaybta marka loo baahdo" />
+  <String Id="UITextSelLocalCD" Value="Qaybta ka socodsii CD-ga" />
+  <String Id="UITextSelLocalLocal" Value="Qaybta ku rakib diskiga gudaha" />
+  <String Id="UITextSelLocalNetwork" Value="Qaybta ka socodsii shabakadda" />
+  <String Id="UITextSelNetworkAbsent" Value="Qaybtan ha rakibin" />
+  <String Id="UITextSelNetworkAdvertise" Value="Rakib qaybta marka loo baahdo" />
+  <String Id="UITextSelNetworkLocal" Value="Qaybta ku rakib diskiga gudaha" />
+  <String Id="UITextSelNetworkNetwork" Value="Qaybta ka socodsii shabakadda" />
+  <String Id="UITextVolumeCostAvailable" Value="Boos bannaan" />
+  <String Id="UITextVolumeCostDifference" Value="Farqiga" />
+  <String Id="UITextVolumeCostRequired" Value="Boos loo baahan yahay" />
+  <String Id="UITextVolumeCostSize" Value="Awoodda" />
+  <String Id="UITextVolumeCostVolume" Value="Diski" />
+  <String Id="UserExit_Title" Value="Rakibidda [ProductName]" />
+  <String Id="UserExitDescription2" Value="Dooro «Dhammaystir» si aad u xirto kaaliyaha." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Jooji" />
+  <String Id="VerifyReadyDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Beddel" />
+  <String Id="VerifyReadyDlgInstall" Value="Rakib" />
+  <String Id="VerifyReadyDlgInstallText" Value="Dooro badhanka rakibidda si aad u bilowdo." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Rakibidda [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Ka saar" />
+  <String Id="VerifyReadyDlgRepair" Value="Hagaaji" />
+  <String Id="WaitForCostingDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Dib" />
+  <String Id="WelcomeDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Kaaliyahani wuxuu rakibayaa [ProductName]. Door «Xiga» si aad u sii waddo." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Ku soo dhowow rakibidda [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Rakibidda [ProductName]" />
+  <String Id="WixUIBack" Value="Dib" />
+  <String Id="WixUICancel" Value="Jooji" />
+  <String Id="WixUIFinish" Value="Dhammaystir" />
+  <String Id="WixUIIgnore" Value="Ka bood" />
+  <String Id="WixUINext" Value="Xiga" />
+  <String Id="WixUINo" Value="Maya" />
+  <String Id="WixUIOK" Value="Hagaag" />
+  <String Id="WixUIPrint" Value="Daabac" />
+  <String Id="WixUIRetry" Value="Isku day mar kale" />
+  <String Id="WixUIYes" Value="Haa" />
+  <String Id="WaitForCostingDlgText" Value="Booska diskiga loo baahan yahay waa la xisaabinayaa…" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] waa la beddelayaa" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] waa la beddelayaa" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] waa la hagaajinayaa" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] waa la hagaajinayaa" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] waa la saarayaa" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] waa la saarayaa" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] waa la cusboonaysiinayaa" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] waa la cusboonaysiinayaa" />
+  <String Id="VerifyReadyDlgChangeText" Value="Dooro «Beddel» si aad u hirgeliso isbeddellada." />
+  <String Id="VerifyReadyDlgRepairText" Value="Dooro badhanka hagaajinta si aad u sii waddo." />
+  <String Id="VerifyReadyDlgRemoveText" Value="Dooro badhanka saarista si aad u sii waddo." />
+  <String Id="FatalErrorDescription1" Value="Rakibiddu waxay u joogsatay qalad. Mar kale bilow kaaliyaha si aad dib ugu tijaabiso." />
+</WixLocalization>

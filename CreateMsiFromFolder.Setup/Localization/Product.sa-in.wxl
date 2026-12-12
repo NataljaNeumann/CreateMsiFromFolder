@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sa-IN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="संस्थापय" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="अनुज्ञापत्रस्य नियमान् स्वीकरोमि" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}अनुज्ञासन्धिः" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="BrowseDlgComboLabel" Value="अन्वेषय" />
+  <String Id="BrowseDlgDescription" Value="अन्यं सञ्चिकाकोशं चिनोतु" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="नवः सञ्चिकाकोशः" />
+  <String Id="BrowseDlgPathLabel" Value="सञ्चिकाकोशस्य नाम" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}अन्यं सञ्चिकाकोशं चिनोतु" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="उपरि" />
+  <String Id="CancelDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="CancelDlgText" Value="संस्थापनं निराकर्तुम् इच्छसि किम्?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="CustomizeDlgBrowse" Value="अन्वेषय" />
+  <String Id="CustomizeDlgDescription" Value="संस्थापनीयान् अंशान् चिनोतु" />
+  <String Id="CustomizeDlgDiskCost" Value="चक्रस्थानम्" />
+  <String Id="CustomizeDlgLocationLabel" Value="संस्थापनस्य सञ्चिका-कोशः" />
+  <String Id="CustomizeDlgReset" Value="पूर्ववत्" />
+  <String Id="CustomizeDlgText" Value="प्रत्येकस्य अंशस्य संस्थापनप्रकारं तस्य चिह्नेन चिनोतु।" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}संस्थापनीयान् अंशान् चिनोतु" />
+  <String Id="CustomizeDlgTree" Value="संस्थापनीयान् अंशान् चिनोतु" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="DiskCostDlgDescription" Value="चक्रस्थानम्" />
+  <String Id="DiskCostDlgText" Value="प्रत्येकस्मिन् चक्रे रिक्तम् आवश्यकं च स्थानं पश्यतु।" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}चक्रस्थानम्" />
+  <String Id="DowngradeError" Value="[ProductName] इत्यस्य नवीनतरं संस्करणं पूर्वमेव संस्थापितम्।" />
+  <String Id="ErrorDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="ExitDialog_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="ExitDialogDescription" Value="समापय" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}समाप्तम्" />
+  <String Id="FatalError_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="FatalErrorDescription2" Value="समापय" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}कार्यं विफलम्" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="FeaturesDlgChange" Value="परिवर्तय" />
+  <String Id="FeaturesDlgDescription" Value="संस्थापनीयान् अंशान् चिनोतु" />
+  <String Id="FeaturesDlgInstall" Value="संस्थापय" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}संस्थापनीयान् अंशान् चिनोतु" />
+  <String Id="FeaturesDlgTree" Value="संस्थापनीयान् अंशान् चिनोतु" />
+  <String Id="FilesInUse_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="FilesInUseExit" Value="पिधेहि" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="InstallDirDlgChange" Value="परिवर्तय…" />
+  <String Id="InstallDirDlgDescription" Value="अस्य कोशस्य उपयोगाय «अग्रे», अन्यस्य चयनाय «परिवर्तय» इति चिनोतु।" />
+  <String Id="InstallDirDlgFolderLabel" Value="संस्थापनस्य सञ्चिका-कोशः" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}संस्थापनस्य सञ्चिका-कोशः" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="InstallScopeDlgChange" Value="परिवर्तय" />
+  <String Id="InstallScopeDlgFolderLabel" Value="संस्थापनस्य सञ्चिका-कोशः" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}विकल्पाः" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="InvalidDirDlgText" Value="अन्यं सञ्चिकाकोशं चिनोतु" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="LicenseAgreementDlgDescription" Value="अनुज्ञायाः नियमान् सावधानतया पठतु।" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="अनुज्ञापत्रस्य नियमान् स्वीकरोमि" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}अनुज्ञासन्धिः" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="परिवर्तय" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="परिवर्तय" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="परिवर्तय" />
+  <String Id="MaintenanceTypeDlgDescription" Value="विकल्पाः" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="निष्कासय" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="निष्कासय" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="निष्कासय" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="संशोधय" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="संशोधय" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="संशोधय" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}परिपालनम्" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}परिपालनम्" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="OutOfDiskDlgDescription" Value="चक्रे पर्याप्तं रिक्तस्थानं नास्ति।" />
+  <String Id="OutOfDiskDlgText" Value="चक्रे पर्याप्तं रिक्तस्थानं नास्ति।" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}चक्रस्थानम्" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="OutOfRbDiskDlgDescription" Value="चक्रे पर्याप्तं रिक्तस्थानं नास्ति।" />
+  <String Id="OutOfRbDiskDlgText" Value="चक्रे पर्याप्तं रिक्तस्थानं नास्ति।" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}चक्रस्थानम्" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="PrepareDlgDescription" Value="संस्थापनस्य प्रगतिः" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}संस्थापनसहायके स्वागतम्" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1103 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="ProgressDlgProgressBar" Value="संस्थापनस्य प्रगतिः" />
+  <String Id="ProgressDlgStatusLabel" Value="स्थितिः" />
+  <String Id="ProgressDlgTextInstalling" Value="संस्थापनस्य प्रगतिः" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}संस्थापनस्य प्रगतिः" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="ResumeDlgDescription" Value="संस्थापय" />
+  <String Id="ResumeDlgInstall" Value="संस्थापय" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] संस्थापनम्" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="SetupTypeDlgCompleteButton" Value="सम्पूर्णम्" />
+  <String Id="SetupTypeDlgCustomButton" Value="स्वेच्छया" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}विकल्पाः" />
+  <String Id="SetupTypeDlgTypicalButton" Value="सामान्यम्" />
+  <String Id="ShortcutName" Value="सञ्चिकाकोशात् MSI रचय" />
+  <String Id="UITextMenuAbsent" Value="मा संस्थापयतु" />
+  <String Id="UITextMenuAdvertise" Value="आवश्यकतायां संस्थापयतु" />
+  <String Id="UITextMenuAllCD" Value="CD तः चालयतु" />
+  <String Id="UITextMenuAllLocal" Value="अंशम् उपांशांश्च संस्थापयतु" />
+  <String Id="UITextMenuAllNetwork" Value="जालात् चालयतु" />
+  <String Id="UITextMenuCD" Value="CD तः चालयतु" />
+  <String Id="UITextMenuLocal" Value="अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="UITextMenuNetwork" Value="जालात् चालयतु" />
+  <String Id="UITextNewFolder" Value="संस्थापनस्य सञ्चिका-कोशः|नवः सञ्चिकाकोशः" />
+  <String Id="UITextSelAbsentAbsent" Value="मा संस्थापयतु" />
+  <String Id="UITextSelAbsentAdvertise" Value="आवश्यकतायां संस्थापयतु" />
+  <String Id="UITextSelAbsentCD" Value="CD तः चालयतु" />
+  <String Id="UITextSelAbsentLocal" Value="अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="UITextSelAbsentNetwork" Value="जालात् चालयतु" />
+  <String Id="UITextSelAdvertiseAbsent" Value="मा संस्थापयतु" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="आवश्यकतायां संस्थापयतु" />
+  <String Id="UITextSelAdvertiseCD" Value="CD तः चालयतु" />
+  <String Id="UITextSelAdvertiseLocal" Value="अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="UITextSelAdvertiseNetwork" Value="जालात् चालयतु" />
+  <String Id="UITextSelCDAbsent" Value="मा संस्थापयतु" />
+  <String Id="UITextSelCDAdvertise" Value="आवश्यकतायां संस्थापयतु" />
+  <String Id="UITextSelCDCD" Value="CD तः चालयतु" />
+  <String Id="UITextSelCDLocal" Value="अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="UITextSelLocalAbsent" Value="मा संस्थापयतु" />
+  <String Id="UITextSelLocalAdvertise" Value="आवश्यकतायां संस्थापयतु" />
+  <String Id="UITextSelLocalCD" Value="CD तः चालयतु" />
+  <String Id="UITextSelLocalLocal" Value="अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="UITextSelLocalNetwork" Value="जालात् चालयतु" />
+  <String Id="UITextSelNetworkAbsent" Value="मा संस्थापयतु" />
+  <String Id="UITextSelNetworkAdvertise" Value="आवश्यकतायां संस्थापयतु" />
+  <String Id="UITextSelNetworkLocal" Value="अस्मिन् सङ्गणके संस्थापयतु" />
+  <String Id="UITextSelNetworkNetwork" Value="जालात् चालयतु" />
+  <String Id="UITextVolumeCostAvailable" Value="रिक्तस्थानम्" />
+  <String Id="UITextVolumeCostDifference" Value="भेदः" />
+  <String Id="UITextVolumeCostRequired" Value="आवश्यकम्" />
+  <String Id="UITextVolumeCostSize" Value="परिमाणम्" />
+  <String Id="UITextVolumeCostVolume" Value="चक्रम्" />
+  <String Id="UserExit_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="UserExitDescription2" Value="समापय" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}निराकुरु" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="VerifyReadyDlgChange" Value="परिवर्तय" />
+  <String Id="VerifyReadyDlgInstall" Value="संस्थापय" />
+  <String Id="VerifyReadyDlgInstallText" Value="संस्थापय" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] संस्थापनम्" />
+  <String Id="VerifyReadyDlgRemove" Value="निष्कासय" />
+  <String Id="VerifyReadyDlgRepair" Value="संशोधय" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="WaitForCostingDlgReturn" Value="पूर्वम्" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="WelcomeDlgDescription" Value="अयं सहायकः भवतः उपकरणे [ProductName] संस्थापयिष्यति। अनुज्ञासन्धेः नियमान् सावधानतया पठतु। अधिकविन्यासार्थं «[OptionsButton]» इति चिनोतु।" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}संस्थापनसहायके स्वागतम्" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] संस्थापनम्" />
+  <String Id="WixUIBack" Value="पूर्वम्" />
+  <String Id="WixUICancel" Value="निराकुरु" />
+  <String Id="WixUIFinish" Value="समापय" />
+  <String Id="WixUIIgnore" Value="उपेक्षस्व" />
+  <String Id="WixUINext" Value="अग्रे" />
+  <String Id="WixUINo" Value="न" />
+  <String Id="WixUIOK" Value="प्रयोजयतु" />
+  <String Id="WixUIPrint" Value="मुद्रय" />
+  <String Id="WixUIRetry" Value="पुनर्यत्नः" />
+  <String Id="WixUIYes" Value="आम्" />
+  <String Id="WaitForCostingDlgText" Value="चक्रस्थानम्" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}परिवर्तय" />
+  <String Id="ProgressDlgTextChanging" Value="परिवर्तय" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}संशोधय" />
+  <String Id="ProgressDlgTextRepairing" Value="संशोधय" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}निष्कासय" />
+  <String Id="ProgressDlgTextRemoving" Value="निष्कासय" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}संस्थापनस्य प्रगतिः" />
+  <String Id="ProgressDlgTextUpdating" Value="संस्थापनस्य प्रगतिः" />
+  <String Id="VerifyReadyDlgChangeText" Value="परिवर्तय" />
+  <String Id="VerifyReadyDlgRepairText" Value="संशोधय" />
+  <String Id="VerifyReadyDlgRemoveText" Value="निष्कासय" />
+  <String Id="FatalErrorDescription1" Value="कार्यं विफलम्" />
+</WixLocalization>

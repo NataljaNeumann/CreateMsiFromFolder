@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ro-RO">
+  <String Id="ProductLanguage" Value="1048" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Este deja instalată o versiune mai recentă a programului [ProductName]." />
+  <String Id="ShortcutName" Value="Creează un MSI dintr-un folder" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

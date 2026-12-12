@@ -1,13 +1,58 @@
-﻿<Project Sdk="WixToolset.Sdk/4.0.5" ToolsVersion="4.0">
+<Project Sdk="WixToolset.Sdk/4.0.5" ToolsVersion="4.0">
   <PropertyGroup>
     <OutputType>Package</OutputType>
     <OutputName>CreateMsiFromFolder.Setup</OutputName>
     <PlatformTarget>x86</PlatformTarget>
+    <!-- The shared source declares standard directories explicitly. Hide only that WiX warning. -->
+    <SuppressSpecificWarnings>$(SuppressSpecificWarnings);5437</SuppressSpecificWarnings>
+    <!-- WiX runs ICE validation on each intermediate MSI. Skip it in routine builds to save time.
+         For an explicit ICE check, rebuild with /t:Rebuild /p:SuppressValidation=false.
+         EmbedLanguageTransforms still validates each transform before adding it to the release MSI. -->
+    <SuppressValidation Condition="'$(SuppressValidation)' == ''">true</SuppressValidation>
+    <OutputPath>obj\LocalizedPackages\$(Platform)\$(Configuration)\</OutputPath>
+    <LocalizedMsi>$(MSBuildProjectDirectory)\bin\x86\$(Configuration)\$(OutputName).msi</LocalizedMsi>
+    <!-- Semicolons separate language work groups. Commas list cultures in fallback order within a variant.
+         The release payload is built once in English. In a group such as eo,en-US,
+         WiX uses Esperanto first and falls back to English for missing strings. -->
+    <MsiLanguageGroups>af-ZA,en-US;am-ET,en-US;ar-SA;as-IN,en-US;az-Latn-AZ,en-US;be-BY,en-US;bg-BG;bn-BD,en-US;bo-CN,en-US;bs-Latn-BA,en-US;ca-ES;cs-CZ;da-DK;de-DE;dz-BT,en-US;el-GR;en-US;eo,en-US;es-ES;et-EE;fa-AF,en-US;fa-IR,en-US;fi-FI;fil-PH,en-US;fr-FR;ga-IE,en-US;ha-Latn-NG,en-US;he-IL;hi-IN;hr-HR;hu-HU;hy-AM,en-US;id-ID,en-US;ig-NG,en-US;is-IS,en-US;it-IT;ja-JP;ka-GE,en-US;kk-KZ;km-KH,en-US;kn-IN,en-US;ko-KR;ku-Arab-IQ,en-US;ky-KG,en-US;la,en-US;ln-CD,en-US;lo-LA,en-US;lt-LT;lv-LV;mi-NZ,en-US;mk-MK,en-US;ml-IN,en-US;mn-MN,en-US;mr-IN,en-US;ms-MY,en-US;mt-MT,en-US;my-MM,en-US;nb-NO;ne-NP,en-US;nl-NL;or-IN,en-US;pa-Arab-PK,en-US;pa-IN,en-US;pl-PL;ps-AF,en-US;pt-BR;pt-PT;quz-PE,en-US;ro-RO;ru-RU;rw-RW,en-US;sa-IN,en-US;sd-Arab,en-US;sk-SK;sl-SI;so-SO,en-US;sq-AL,sq-SQ;sr-Latn-RS,sr-Latn-CS;sv-SE;sw-KE,en-US;ta-IN,en-US;tg-Cyrl-TJ,en-US;th-TH;ti-ET,en-US;tk-TM,en-US;tr-TR;ug-CN,en-US;uk-UA;ur-PK,en-US;uz-Latn-UZ,en-US;vi-VN,en-US;wo-SN,en-US;yo-NG,en-US;zh-CN;zh-TW</MsiLanguageGroups>
+    <Cultures>en-US</Cultures>
+    <InstallerSource>Product.wxs</InstallerSource>
+    <PayloadProjectName>CreateMsiFromFolder</PayloadProjectName>
+    <ApplicationDirectory>..\CreateMsiFromFolder</ApplicationDirectory>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="WixToolset.UI.wixext" Version="4.0.5" />
+    <PackageReference Include="WixToolset.UI.wixext" Version="4.0.5" GeneratePathProperty="true" />
   </ItemGroup>
   <ItemGroup>
+    <BindPath Include="$(MSBuildProjectDirectory)" />
+    <BindPath Include="$(MSBuildProjectDirectory)\$(ApplicationDirectory)" />
     <ProjectReference Include="..\CreateMsiFromFolder\CreateMsiFromFolder.csproj" />
   </ItemGroup>
+  <ItemGroup>
+    <_MsiLocalizationSource Include="Localization\*.wxl" />
+    <_MsiLicenseSource Include="..\CreateMsiFromFolder\license.rtf;..\CreateMsiFromFolder\license.de-de.rtf;Licenses\*.rtf" />
+    <_MsiPrimaryCulture Include="$([MSBuild]::Unescape($([System.Text.RegularExpressions.Regex]::Replace('$(MsiLanguageGroups)', ',[^;]*', ''))))" />
+  </ItemGroup>
+  <Target Name="ReportBaseMsi" BeforeTargets="CoreCompile">
+    <Message Importance="High" Text="Base MSI (en-US): $(OutputName).msi" />
+  </Target>
+  <Target Name="CleanMsiLanguageDatabaseStamp" BeforeTargets="CoreClean">
+    <Delete Files="$(IntermediateOutputPath)LanguageDatabases-true.stamp;$(IntermediateOutputPath)LanguageDatabases-false.stamp" />
+  </Target>
+  <Target Name="BuildMsiLanguageDatabases"
+          Inputs="$(MSBuildProjectFullPath);$(InstallerSource);@(_MsiLocalizationSource);@(_MsiLicenseSource);Build\BuildMsiLanguageDatabases.ps1;$(PkgWixToolset_UI_wixext)\wixext4\WixToolset.UI.wixext.dll;$(WixBinDir)x86\wix.exe"
+          Outputs="$(IntermediateOutputPath)LanguageDatabases-$(SuppressValidation).stamp;@(_MsiPrimaryCulture->'$(IntermediateOutputPath)LanguageDatabases\%(Identity)\$(OutputName).msi')">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\Build\BuildMsiLanguageDatabases.ps1&quot; -strOutputDirectory &quot;$(IntermediateOutputPath)LanguageDatabases&quot; -strWix &quot;$(WixBinDir)x86\wix.exe&quot; -strUiExtension &quot;$(PkgWixToolset_UI_wixext)\wixext4\WixToolset.UI.wixext.dll&quot; -strCultureGroups &quot;$(MsiLanguageGroups)&quot; -strSuppressValidation &quot;$(SuppressValidation)&quot; -strProductFile &quot;$(InstallerSource)&quot; -strPayloadProjectName &quot;$(PayloadProjectName)&quot; -strPackageName &quot;$(OutputName).msi&quot; -strApplicationDirectory &quot;$(ApplicationDirectory)&quot;" />
+    <Touch Files="$(IntermediateOutputPath)LanguageDatabases-$(SuppressValidation).stamp" AlwaysCreate="true" />
+  </Target>
+  <Target Name="EmbedLanguageTransforms" AfterTargets="Build" DependsOnTargets="BuildMsiLanguageDatabases"
+          Inputs="@(_CulturedTargetPath);$(MSBuildProjectFullPath);$(IntermediateOutputPath)LanguageDatabases-$(SuppressValidation).stamp;Build\EmbedTransforms.ps1;Build\InstallerDatabase.cs;Build\InstallerTypography.ps1"
+          Outputs="$(LocalizedMsi)">
+    <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)\Build\EmbedTransforms.ps1&quot; -InputDirectory &quot;$(IntermediateOutputPath)LanguageDatabases&quot; -BaseMsi &quot;@(_CulturedTargetPath)&quot; -OutputFile &quot;$(LocalizedMsi)&quot; -Wix &quot;$(WixBinDir)x86\wix.exe&quot; -CultureGroups &quot;$(MsiLanguageGroups)&quot; -strPackageName &quot;$(OutputName).msi&quot;" />
+  </Target>
+  <Target Name="StageLocalizedMsiLauncher" AfterTargets="EmbedLanguageTransforms">
+    <Copy SourceFiles="$(MSBuildProjectDirectory)\InstallMsiLocalized.ps1"
+          DestinationFolder="$(MSBuildProjectDirectory)\bin\x86\$(Configuration)"
+          SkipUnchangedFiles="true" />
+  </Target>
 </Project>

@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="eo" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Instali" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Mi akceptas la permesilkondiĉojn" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Permesila interkonsento" />
+  <String Id="BrowseDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Foliumi" />
+  <String Id="BrowseDlgDescription" Value="Elektu alian dosierujon" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Nova dosierujo" />
+  <String Id="BrowseDlgPathLabel" Value="Nomo de dosierujo" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Elektu alian dosierujon" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Supren" />
+  <String Id="CancelDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="CancelDlgText" Value="Ĉu vi volas nuligi la instaladon?" />
+  <String Id="CustomizeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Foliumi" />
+  <String Id="CustomizeDlgDescription" Value="Elektu la instalotajn komponantojn" />
+  <String Id="CustomizeDlgDiskCost" Value="Diskospaco" />
+  <String Id="CustomizeDlgLocationLabel" Value="Instala dosierujo" />
+  <String Id="CustomizeDlgReset" Value="Restarigi" />
+  <String Id="CustomizeDlgText" Value="Uzu la bildsimbolon apud ĉiu komponanto por elekti kiel instali ĝin." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Elektu la instalotajn komponantojn" />
+  <String Id="CustomizeDlgTree" Value="Elektu la instalotajn komponantojn" />
+  <String Id="DiskCostDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Diskospaco" />
+  <String Id="DiskCostDlgText" Value="Kontrolu la liberan kaj bezonatan spacon sur ĉiu disko." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Diskospaco" />
+  <String Id="DowngradeError" Value="Pli nova versio de [ProductName] jam estas instalita." />
+  <String Id="ErrorDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Instalado de [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Fini" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Plenumite" />
+  <String Id="FatalError_Title" Value="Instalado de [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Fini" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}La operacio malsukcesis" />
+  <String Id="FeaturesDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Ŝanĝi" />
+  <String Id="FeaturesDlgDescription" Value="Elektu la instalotajn komponantojn" />
+  <String Id="FeaturesDlgInstall" Value="Instali" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Elektu la instalotajn komponantojn" />
+  <String Id="FeaturesDlgTree" Value="Elektu la instalotajn komponantojn" />
+  <String Id="FilesInUse_Title" Value="Instalado de [ProductName]" />
+  <String Id="FilesInUseExit" Value="Fermi" />
+  <String Id="InstallDirDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Ŝanĝi…" />
+  <String Id="InstallDirDlgDescription" Value="Uzu «Sekva» por ĉi tiu dosierujo aŭ «Ŝanĝi» por elekti alian." />
+  <String Id="InstallDirDlgFolderLabel" Value="Instala dosierujo" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Instala dosierujo" />
+  <String Id="InstallScopeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Ŝanĝi" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Instala dosierujo" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Instali en ĉi tiu komputilo" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Opcioj" />
+  <String Id="InvalidDirDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Elektu alian dosierujon" />
+  <String Id="LicenseAgreementDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Atente legu la permesilkondiĉojn." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Mi akceptas la permesilkondiĉojn" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Permesila interkonsento" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Ŝanĝi" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Ŝanĝi" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Ŝanĝi" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Opcioj" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Malinstali" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Malinstali" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Malinstali" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Ripari" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Ripari" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Ripari" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Prizorgado" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Prizorgado" />
+  <String Id="MsiRMFilesInUse_Title" Value="Instalado de [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Ne sufiĉas libera diskospaco." />
+  <String Id="OutOfDiskDlgText" Value="Ne sufiĉas libera diskospaco." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Diskospaco" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Ne sufiĉas libera diskospaco." />
+  <String Id="OutOfRbDiskDlgText" Value="Ne sufiĉas libera diskospaco." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Diskospaco" />
+  <String Id="PrepareDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Instala progreso" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Bonvenon al la instalilo" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 4096 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Instala progreso" />
+  <String Id="ProgressDlgStatusLabel" Value="Stato" />
+  <String Id="ProgressDlgTextInstalling" Value="Instala progreso" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Instala progreso" />
+  <String Id="ResumeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Instali" />
+  <String Id="ResumeDlgInstall" Value="Instali" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Instalado de [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Kompleta" />
+  <String Id="SetupTypeDlgCustomButton" Value="Agordita" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Opcioj" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Tipa" />
+  <String Id="ShortcutName" Value="Krei MSI el dosierujo" />
+  <String Id="UITextMenuAbsent" Value="Ne instali" />
+  <String Id="UITextMenuAdvertise" Value="Instali laŭbezone" />
+  <String Id="UITextMenuAllCD" Value="Ruli de KD" />
+  <String Id="UITextMenuAllLocal" Value="Instali ankaŭ subkomponantojn" />
+  <String Id="UITextMenuAllNetwork" Value="Ruli de la reto" />
+  <String Id="UITextMenuCD" Value="Ruli de KD" />
+  <String Id="UITextMenuLocal" Value="Instali en ĉi tiu komputilo" />
+  <String Id="UITextMenuNetwork" Value="Ruli de la reto" />
+  <String Id="UITextNewFolder" Value="Instala dosierujo|Nova dosierujo" />
+  <String Id="UITextSelAbsentAbsent" Value="Ne instali" />
+  <String Id="UITextSelAbsentAdvertise" Value="Instali laŭbezone" />
+  <String Id="UITextSelAbsentCD" Value="Ruli de KD" />
+  <String Id="UITextSelAbsentLocal" Value="Instali en ĉi tiu komputilo" />
+  <String Id="UITextSelAbsentNetwork" Value="Ruli de la reto" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Ne instali" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Instali laŭbezone" />
+  <String Id="UITextSelAdvertiseCD" Value="Ruli de KD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Instali en ĉi tiu komputilo" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Ruli de la reto" />
+  <String Id="UITextSelCDAbsent" Value="Ne instali" />
+  <String Id="UITextSelCDAdvertise" Value="Instali laŭbezone" />
+  <String Id="UITextSelCDCD" Value="Ruli de KD" />
+  <String Id="UITextSelCDLocal" Value="Instali en ĉi tiu komputilo" />
+  <String Id="UITextSelLocalAbsent" Value="Ne instali" />
+  <String Id="UITextSelLocalAdvertise" Value="Instali laŭbezone" />
+  <String Id="UITextSelLocalCD" Value="Ruli de KD" />
+  <String Id="UITextSelLocalLocal" Value="Instali en ĉi tiu komputilo" />
+  <String Id="UITextSelLocalNetwork" Value="Ruli de la reto" />
+  <String Id="UITextSelNetworkAbsent" Value="Ne instali" />
+  <String Id="UITextSelNetworkAdvertise" Value="Instali laŭbezone" />
+  <String Id="UITextSelNetworkLocal" Value="Instali en ĉi tiu komputilo" />
+  <String Id="UITextSelNetworkNetwork" Value="Ruli de la reto" />
+  <String Id="UITextVolumeCostAvailable" Value="Libera" />
+  <String Id="UITextVolumeCostDifference" Value="Diferenco" />
+  <String Id="UITextVolumeCostRequired" Value="Bezonata" />
+  <String Id="UITextVolumeCostSize" Value="Grando" />
+  <String Id="UITextVolumeCostVolume" Value="Disko" />
+  <String Id="UserExit_Title" Value="Instalado de [ProductName]" />
+  <String Id="UserExitDescription2" Value="Fini" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Nuligi" />
+  <String Id="VerifyReadyDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Ŝanĝi" />
+  <String Id="VerifyReadyDlgInstall" Value="Instali" />
+  <String Id="VerifyReadyDlgInstallText" Value="Instali" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Instalado de [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Malinstali" />
+  <String Id="VerifyReadyDlgRepair" Value="Ripari" />
+  <String Id="WaitForCostingDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Reen" />
+  <String Id="WelcomeDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Ĉi tiu asistanto instalos [ProductName] sur via aparato." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Bonvenon al la instalilo" />
+  <String Id="WelcomeEulaDlg_Title" Value="Instalado de [ProductName]" />
+  <String Id="WixUIBack" Value="Reen" />
+  <String Id="WixUICancel" Value="Nuligi" />
+  <String Id="WixUIFinish" Value="Fini" />
+  <String Id="WixUIIgnore" Value="Ignori" />
+  <String Id="WixUINext" Value="Sekva" />
+  <String Id="WixUINo" Value="Ne" />
+  <String Id="WixUIOK" Value="Apliki" />
+  <String Id="WixUIPrint" Value="Presi" />
+  <String Id="WixUIRetry" Value="Reprovi" />
+  <String Id="WixUIYes" Value="Jes" />
+  <String Id="WaitForCostingDlgText" Value="Diskospaco" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Ŝanĝi" />
+  <String Id="ProgressDlgTextChanging" Value="Ŝanĝi" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Ripari" />
+  <String Id="ProgressDlgTextRepairing" Value="Ripari" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Malinstali" />
+  <String Id="ProgressDlgTextRemoving" Value="Malinstali" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Instala progreso" />
+  <String Id="ProgressDlgTextUpdating" Value="Instala progreso" />
+  <String Id="VerifyReadyDlgChangeText" Value="Ŝanĝi" />
+  <String Id="VerifyReadyDlgRepairText" Value="Ripari" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Malinstali" />
+  <String Id="FatalErrorDescription1" Value="La operacio malsukcesis" />
+</WixLocalization>

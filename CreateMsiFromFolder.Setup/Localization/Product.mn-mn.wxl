@@ -1,0 +1,225 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="mn-MN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Нэмэлт тохиргоо" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Бүх хэрэглэгчид" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Зөвхөн надад" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Суулгах" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Би лицензийн нөхцөлийг зөвшөөрч байна" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Лицензийн гэрээ" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="BrowseDlgComboLabel" Value="Хайх газар:" />
+  <String Id="BrowseDlgDescription" Value="Файлуудыг хадгалах хавтсыг сонгоно уу." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Шинэ хавтас үүсгэх" />
+  <String Id="BrowseDlgPathLabel" Value="Хавтасны нэр:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Өөр хавтас сонгох" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Нэг түвшин дээш" />
+  <String Id="CancelDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="CancelDlgText" Value="Суулгалтыг цуцлах уу?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="CustomizeDlgBrowse" Value="Хайх" />
+  <String Id="CustomizeDlgDescription" Value="Бүрэлдэхүүн хэсгүүд болон суулгах аргыг сонгоно уу." />
+  <String Id="CustomizeDlgDiskCost" Value="Дискний зай" />
+  <String Id="CustomizeDlgLocationLabel" Value="Байршил:" />
+  <String Id="CustomizeDlgReset" Value="Дахин тохируулах" />
+  <String Id="CustomizeDlgText" Value="Хэсэг бүрийг хэрхэн суулгахыг дүрсээр сонгоно уу." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Суулгалтыг өөртөө тохируулах" />
+  <String Id="CustomizeDlgTree" Value="Боломжтой бүрэлдэхүүн хэсгүүд" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="DiskCostDlgDescription" Value="Сонгосон хэсгүүдэд хэрэгтэй зай" />
+  <String Id="DiskCostDlgText" Value="Тэмдэглэсэн дискэнд зай хүрэлцэхгүй байна. Зай чөлөөлөх, цөөн хэсэг эсвэл өөр диск сонгоно уу." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Шаардлагатай дискний зай" />
+  <String Id="DowngradeError" Value="[ProductName]-ийн шинэ хувилбар аль хэдийн суусан байна." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="ExitDialog_Title" Value="[ProductName] суулгах" />
+  <String Id="ExitDialogDescription" Value="Туслагчийг хаахдаа «Дуусгах» товчийг дарна уу." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Дууссан" />
+  <String Id="FatalError_Title" Value="[ProductName] суулгах" />
+  <String Id="FatalErrorDescription1" Value="Алдааны улмаас суулгалт зогслоо. Дахин оролдохын тулд туслагчийг ажиллуулна уу." />
+  <String Id="FatalErrorDescription2" Value="Туслагчийг хаахдаа «Дуусгах» товчийг дарна уу." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Үйлдэл амжилтгүй боллоо" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="FeaturesDlgChange" Value="Өөрчлөх" />
+  <String Id="FeaturesDlgDescription" Value="Суулгах бүрэлдэхүүн хэсгүүдийг сонгоно уу." />
+  <String Id="FeaturesDlgInstall" Value="Суулгах" />
+  <String Id="FeaturesDlgItemDescription" Value="Хэсгийн тайлбар" />
+  <String Id="FeaturesDlgItemSize" Value="Хэсгийн хэмжээ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Бүрэлдэхүүн хэсэг сонгох" />
+  <String Id="FeaturesDlgTree" Value="Боломжтой бүрэлдэхүүн хэсгүүд" />
+  <String Id="FilesInUse_Title" Value="[ProductName] суулгах" />
+  <String Id="FilesInUseDescription" Value="Шинэчлэх шаардлагатай файлуудыг өөр програмууд ашиглаж байна." />
+  <String Id="FilesInUseExit" Value="Хаах" />
+  <String Id="FilesInUseText" Value="Жагсаалтад буй програмуудыг хааж, «Дахин оролдох» товчийг дарна уу." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Ашиглагдаж буй файлууд" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="InstallDirDlgChange" Value="Өөрчлөх..." />
+  <String Id="InstallDirDlgDescription" Value="Энэ хавтсыг ашиглах бол «Дараах», өөр хавтас сонгох бол «Өөрчлөх» товчийг дарна уу." />
+  <String Id="InstallDirDlgFolderLabel" Value="Суулгах хавтас" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Суулгах хавтас" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="InstallScopeDlgChange" Value="Өөрчлөх..." />
+  <String Id="InstallScopeDlgDescription" Value="Програмыг хэн ашиглаж болохыг сонгоно уу." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Суулгах хавтас" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Бүх хэрэглэгчид" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Бүх хэрэглэгчид" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Бүх хэрэглэгчид" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Зөвхөн надад" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Зөвхөн надад" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Хэрэглэгчид ба суулгах хавтас" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="InvalidDirDlgText" Value="Дотоод диск дээрх хавтсыг сонгоно уу." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="LicenseAgreementDlgDescription" Value="Лицензийн гэрээг анхааралтай уншина уу." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Би лицензийн нөхцөлийг зөвшөөрч байна" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Лицензийн гэрээ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Өөрчлөх" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Суулгасан хэсгүүдийг өөрчилнө үү." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Тусад нь сонгох хэсэг байхгүй." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Суулгасан хэсгүүдийг өөрчилнө үү." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Одоогийн суулгалтад хийх үйлдлийг сонгоно уу." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Устгах" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Устгах" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="[ProductName]-ийг төхөөрөмжөөс устгана уу." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Засварлах" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Засварлах" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Алга болсон, гэмтсэн файл болон тохиргоог сэргээнэ үү." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Үйлчилгээ" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Энд [ProductName]-ийг өөрчлөх, засах эсвэл устгаж болно. «Дараах» товчийг дарна уу." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName]-ийн засвар үйлчилгээ" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] суулгах" />
+  <String Id="MsiRMFilesInUseDescription" Value="Шинэчлэх шаардлагатай файлуудыг өөр програмууд ашиглаж байна." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Програмуудыг нээлттэй үлдээгээд компьютерийг дараа нь дахин асаах." />
+  <String Id="MsiRMFilesInUseText" Value="Шинэчлэх шаардлагатай файлуудыг өөр програмууд ашиглаж байна." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Ашиглагдаж буй файлууд" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Програмуудыг хааж, суулгасны дараа дахин нээхийг оролдох." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="OutOfDiskDlgDescription" Value="Дискний зай хүрэлцэхгүй" />
+  <String Id="OutOfDiskDlgText" Value="Тэмдэглэсэн дискэнд зай хүрэлцэхгүй байна. Зай чөлөөлөх, цөөн хэсэг эсвэл өөр диск сонгоно уу." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Дискний зай хүрэлцэхгүй" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Дискний зай хүрэлцэхгүй" />
+  <String Id="OutOfRbDiskDlgText" Value="Тэмдэглэсэн дискэнд зай хүрэлцэхгүй байна. Зай чөлөөлөх, цөөн хэсэг эсвэл өөр диск сонгоно уу." />
+  <String Id="OutOfRbDiskDlgText2" Value="Буцаах боломжийг унтрааж болно. Суулгалт тасарвал өмнөх төлөвийг сэргээх боломжгүй. Эрсдэлийг зөвшөөрвөл «Тийм» товчийг дарна уу." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Дискний зай хүрэлцэхгүй" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="PrepareDlgDescription" Value="Суулгалтыг бэлтгэж байна." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] суулгах явцад тавтай морилно уу" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1104. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="ProgressDlgProgressBar" Value="Суулгалтын явц" />
+  <String Id="ProgressDlgStatusLabel" Value="Төлөв" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName]-ийг өөрчилж байна" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName]-ийг суулгаж байна" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName]-ийг устгаж байна" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName]-ийг засаж байна" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName]-ийг шинэчилж байна" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName]-ийг өөрчилж байна" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName]-ийг суулгаж байна" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName]-ийг устгаж байна" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName]-ийг засаж байна" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName]-ийг шинэчилж байна" />
+  <String Id="ProgressTextCreateShortcuts" Value="Товчлолуудыг үүсгэж байна" />
+  <String Id="ProgressTextInstallFiles" Value="Файлуудыг хуулж байна" />
+  <String Id="ProgressTextRemoveFiles" Value="Файлуудыг устгаж байна" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Товчлолуудыг устгаж байна" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="ResumeDlgDescription" Value="Үргэлжлүүлэхдээ суулгах товчийг дарна уу." />
+  <String Id="ResumeDlgInstall" Value="Суулгах" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] суулгалтыг үргэлжлүүлэх" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Бүрэн" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Боломжтой бүх хэсгийг суулгах." />
+  <String Id="SetupTypeDlgCompleteText" Value="Боломжтой бүх хэсгийг суулгах." />
+  <String Id="SetupTypeDlgCustomButton" Value="Тохируулсан" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Хэрэгтэй хэсгүүдээ сонгоно уу." />
+  <String Id="SetupTypeDlgCustomText" Value="Хэрэгтэй хэсгүүдээ сонгоно уу." />
+  <String Id="SetupTypeDlgDescription" Value="Суулгалтын төрлийг сонгоно уу." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Суулгалтын төрөл" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Ердийн" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Ердийн хэсгүүдийг суулгах." />
+  <String Id="SetupTypeDlgTypicalText" Value="Ердийн хэсгүүдийг суулгах." />
+  <String Id="ShortcutName" Value="Хавтсаас MSI үүсгэх" />
+  <String Id="UITextMenuAbsent" Value="Энэ хэсгийг суулгахгүй" />
+  <String Id="UITextMenuAdvertise" Value="Шаардлагатай үед суулгах" />
+  <String Id="UITextMenuAllCD" Value="Хэсэг болон дэд хэсгүүдийг CD-ээс ажиллуулах" />
+  <String Id="UITextMenuAllLocal" Value="Хэсэг болон дэд хэсгүүдийг дотоод дискэнд суулгах" />
+  <String Id="UITextMenuAllNetwork" Value="Хэсэг болон дэд хэсгүүдийг сүлжээнээс ажиллуулах" />
+  <String Id="UITextMenuCD" Value="Хэсгийг CD-ээс ажиллуулах" />
+  <String Id="UITextMenuLocal" Value="Хэсгийг дотоод дискэнд суулгах" />
+  <String Id="UITextMenuNetwork" Value="Хэсгийг сүлжээнээс ажиллуулах" />
+  <String Id="UITextNewFolder" Value="Хавтас|Шинэ хавтас" />
+  <String Id="UITextScriptInProgress" Value="Суулгалтын мэдээллийг цуглуулж байна..." />
+  <String Id="UITextSelAbsentAbsent" Value="Энэ хэсгийг суулгахгүй" />
+  <String Id="UITextSelAbsentAdvertise" Value="Шаардлагатай үед суулгах" />
+  <String Id="UITextSelAbsentCD" Value="Хэсгийг CD-ээс ажиллуулах" />
+  <String Id="UITextSelAbsentLocal" Value="Хэсгийг дотоод дискэнд суулгах" />
+  <String Id="UITextSelAbsentNetwork" Value="Хэсгийг сүлжээнээс ажиллуулах" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Энэ хэсгийг суулгахгүй" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Шаардлагатай үед суулгах" />
+  <String Id="UITextSelAdvertiseCD" Value="Хэсгийг CD-ээс ажиллуулах" />
+  <String Id="UITextSelAdvertiseLocal" Value="Хэсгийг дотоод дискэнд суулгах" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Хэсгийг сүлжээнээс ажиллуулах" />
+  <String Id="UITextSelCDAbsent" Value="Энэ хэсгийг суулгахгүй" />
+  <String Id="UITextSelCDAdvertise" Value="Шаардлагатай үед суулгах" />
+  <String Id="UITextSelCDCD" Value="Хэсгийг CD-ээс ажиллуулах" />
+  <String Id="UITextSelCDLocal" Value="Хэсгийг дотоод дискэнд суулгах" />
+  <String Id="UITextSelChildCostNeg" Value="Энэ хэсэг [1] дискний зай чөлөөлнө." />
+  <String Id="UITextSelChildCostPos" Value="Энэ хэсэгт [1] дискний зай хэрэгтэй." />
+  <String Id="UITextSelCostPending" Value="Хэсэгт хэрэгтэй зайг тооцоолж байна..." />
+  <String Id="UITextSelLocalAbsent" Value="Энэ хэсгийг суулгахгүй" />
+  <String Id="UITextSelLocalAdvertise" Value="Шаардлагатай үед суулгах" />
+  <String Id="UITextSelLocalCD" Value="Хэсгийг CD-ээс ажиллуулах" />
+  <String Id="UITextSelLocalLocal" Value="Хэсгийг дотоод дискэнд суулгах" />
+  <String Id="UITextSelLocalNetwork" Value="Хэсгийг сүлжээнээс ажиллуулах" />
+  <String Id="UITextSelNetworkAbsent" Value="Энэ хэсгийг суулгахгүй" />
+  <String Id="UITextSelNetworkAdvertise" Value="Шаардлагатай үед суулгах" />
+  <String Id="UITextSelNetworkLocal" Value="Хэсгийг дотоод дискэнд суулгах" />
+  <String Id="UITextSelNetworkNetwork" Value="Хэсгийг сүлжээнээс ажиллуулах" />
+  <String Id="UITextVolumeCostAvailable" Value="Сул зай" />
+  <String Id="UITextVolumeCostDifference" Value="Зөрүү" />
+  <String Id="UITextVolumeCostRequired" Value="Шаардлагатай зай" />
+  <String Id="UITextVolumeCostSize" Value="Багтаамж" />
+  <String Id="UITextVolumeCostVolume" Value="Диск" />
+  <String Id="UserExit_Title" Value="[ProductName] суулгах" />
+  <String Id="UserExitDescription1" Value="[ProductName]-ийг суулгахад бэлэн болбол туслагчийг дахин ажиллуулна уу." />
+  <String Id="UserExitDescription2" Value="Туслагчийг хаахдаа «Дуусгах» товчийг дарна уу." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Суулгалтыг цуцаллаа" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="VerifyReadyDlgChange" Value="Өөрчлөх" />
+  <String Id="VerifyReadyDlgChangeText" Value="Тохиргоог хэрэглэхдээ «Өөрчлөх» товчийг дарна уу." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName]-ийг өөрчлөхөд бэлэн" />
+  <String Id="VerifyReadyDlgInstall" Value="Суулгах" />
+  <String Id="VerifyReadyDlgInstallText" Value="Эхлэхдээ суулгах товчийг дарна уу." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName]-ийг суулгахад бэлэн" />
+  <String Id="VerifyReadyDlgRemove" Value="Устгах" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Үргэлжлүүлэхдээ устгах товчийг дарна уу." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName]-ийг устгахад бэлэн" />
+  <String Id="VerifyReadyDlgRepair" Value="Засварлах" />
+  <String Id="VerifyReadyDlgRepairText" Value="Үргэлжлүүлэхдээ засах товчийг дарна уу." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName]-ийг засахад бэлэн" />
+  <String Id="VerifyReadyDlgUpdate" Value="Шинэчлэх" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Шинэ хувилбар суулгахдаа «Шинэчлэх» товчийг дарна уу." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName]-ийг шинэчлэхэд бэлэн" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="WaitForCostingDlgReturn" Value="Буцах" />
+  <String Id="WaitForCostingDlgText" Value="Шаардлагатай дискний зайг тооцоолж байна..." />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="WelcomeDlgDescription" Value="Энэ туслагч [ProductName]-ийг суулгана. Үргэлжлүүлэхдээ «Дараах» товчийг дарна уу." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] суулгах явцад тавтай морилно уу" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] суулгах" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName]-ийг шинэчлэхдээ «Дараах» товчийг дарна уу." />
+  <String Id="WixUIBack" Value="Буцах" />
+  <String Id="WixUICancel" Value="Цуцлах" />
+  <String Id="WixUIFinish" Value="Дуусгах" />
+  <String Id="WixUIIgnore" Value="Алгасах" />
+  <String Id="WixUINext" Value="Дараах" />
+  <String Id="WixUINo" Value="Үгүй" />
+  <String Id="WixUIOK" Value="Зөвшөөрөх" />
+  <String Id="WixUIPrint" Value="Хэвлэх" />
+  <String Id="WixUIRetry" Value="Дахин оролдох" />
+  <String Id="WixUIYes" Value="Тийм" />
+</WixLocalization>

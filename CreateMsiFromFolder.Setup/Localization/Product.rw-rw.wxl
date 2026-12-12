@@ -1,0 +1,184 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="rw-RW" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Injiza" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Nemeye amabwiriza y’uruhushya" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Amasezerano y’uruhushya" />
+  <String Id="BrowseDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Shakira muri:" />
+  <String Id="BrowseDlgDescription" Value="Hitamo ubundi bubiko" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Kora ububiko bushya" />
+  <String Id="BrowseDlgPathLabel" Value="Izina ry’ububiko:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Hitamo ubundi bubiko" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Zamuka urwego rumwe" />
+  <String Id="CancelDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="CancelDlgText" Value="Urashaka guhagarika iyinjiza?" />
+  <String Id="CustomizeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Shakisha" />
+  <String Id="CustomizeDlgDescription" Value="Hitamo ibice ushaka kwinjizamo." />
+  <String Id="CustomizeDlgDiskCost" Value="Umwanya ukenewe kuri disiki" />
+  <String Id="CustomizeDlgLocationLabel" Value="Ahantu:" />
+  <String Id="CustomizeDlgReset" Value="Subizaho" />
+  <String Id="CustomizeDlgText" Value="Koresha ibimenyetso kugira ngo uhitemo uko buri gice cyinjizwa." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Hindura uko porogaramu yinjizwa" />
+  <String Id="CustomizeDlgTree" Value="Hitamo ibice" />
+  <String Id="DiskCostDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Umwanya ukenewe kuri disiki" />
+  <String Id="DiskCostDlgText" Value="Disiki zagaragajwe nta mwanya uhagije zifite. Tanga umwanya, hitamo ibice bike cyangwa undi disiki." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Umwanya ukenewe kuri disiki" />
+  <String Id="DowngradeError" Value="Verisiyo nshya ya [ProductName] isanzwe yinjijwemo." />
+  <String Id="ErrorDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Hitamo «Rangiza» kugira ngo ufunge umufasha." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Byarangiye" />
+  <String Id="FatalError_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Hitamo «Rangiza» kugira ngo ufunge umufasha." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Igikorwa nticyashobotse" />
+  <String Id="FeaturesDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Hindura" />
+  <String Id="FeaturesDlgDescription" Value="Hitamo ibice ushaka kwinjizamo." />
+  <String Id="FeaturesDlgInstall" Value="Injiza" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Hitamo ibice" />
+  <String Id="FeaturesDlgTree" Value="Hitamo ibice" />
+  <String Id="FilesInUse_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="FilesInUseExit" Value="Funga" />
+  <String Id="InstallDirDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Hindura…" />
+  <String Id="InstallDirDlgDescription" Value="Hitamo «Komeza» gukoresha ubu bubiko cyangwa «Hindura» guhitamo ubundi." />
+  <String Id="InstallDirDlgFolderLabel" Value="Ububiko bwo kwinjizamo" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Ububiko bwo kwinjizamo" />
+  <String Id="InstallScopeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Hindura…" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Ububiko bwo kwinjizamo" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Ku bakoresha bose" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Kuri njye gusa" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Ubwoko bwo kwinjizamo" />
+  <String Id="InvalidDirDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Hitamo ububiko buri kuri disiki y’imbere." />
+  <String Id="LicenseAgreementDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Soma neza amasezerano y’uruhushya." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Nemeye amabwiriza y’uruhushya" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Amasezerano y’uruhushya" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Hindura" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Hindura ibice byinjijwemo." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Hindura ibice byinjijwemo." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Hitamo igikorwa ku byamaze kwinjizwa." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Kuramo" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Kuramo" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Kuraho [ProductName] ku gikoresho." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Sana" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Sana" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Garura dosiye zabuze cyangwa zangiritse." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Kubungabunga" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Kubungabunga" />
+  <String Id="MsiRMFilesInUse_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Disiki zagaragajwe nta mwanya uhagije zifite. Tanga umwanya, hitamo ibice bike cyangwa undi disiki." />
+  <String Id="OutOfDiskDlgText" Value="Disiki zagaragajwe nta mwanya uhagije zifite. Tanga umwanya, hitamo ibice bike cyangwa undi disiki." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Umwanya ukenewe kuri disiki" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Umwanya ukenewe kuri disiki" />
+  <String Id="OutOfRbDiskDlgText" Value="Disiki zagaragajwe nta mwanya uhagije zifite. Tanga umwanya, hitamo ibice bike cyangwa undi disiki." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Umwanya ukenewe kuri disiki" />
+  <String Id="PrepareDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Kwinjizamo birategurwa." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Murakaza neza mu kwinjizamo [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1159. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Aho iyinjiza rigeze" />
+  <String Id="ProgressDlgStatusLabel" Value="Imimerere" />
+  <String Id="ProgressDlgTextInstalling" Value="Aho iyinjiza rigeze" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Aho iyinjiza rigeze" />
+  <String Id="ResumeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Hitamo buto yo kwinjizamo kugira ngo utangire." />
+  <String Id="ResumeDlgInstall" Value="Injiza" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Kwinjiza [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Byuzuye" />
+  <String Id="SetupTypeDlgCustomButton" Value="Byihariye" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Ubwoko bwo kwinjizamo" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Bisanzwe" />
+  <String Id="ShortcutName" Value="Kora MSI ukoresheje ububiko" />
+  <String Id="UITextMenuAbsent" Value="Ntukinjizemo iki gice" />
+  <String Id="UITextMenuAdvertise" Value="Injizamo igice igihe gikenewe" />
+  <String Id="UITextMenuAllCD" Value="Koresha igice kuri CD" />
+  <String Id="UITextMenuAllLocal" Value="Injiza igice n’uduce twacyo kuri disiki y’imbere" />
+  <String Id="UITextMenuAllNetwork" Value="Koresha igice ku rubuga" />
+  <String Id="UITextMenuCD" Value="Koresha igice kuri CD" />
+  <String Id="UITextMenuLocal" Value="Injiza igice kuri disiki y’imbere" />
+  <String Id="UITextMenuNetwork" Value="Koresha igice ku rubuga" />
+  <String Id="UITextNewFolder" Value="Ububiko|Ububiko bushya" />
+  <String Id="UITextSelAbsentAbsent" Value="Ntukinjizemo iki gice" />
+  <String Id="UITextSelAbsentAdvertise" Value="Injizamo igice igihe gikenewe" />
+  <String Id="UITextSelAbsentCD" Value="Koresha igice kuri CD" />
+  <String Id="UITextSelAbsentLocal" Value="Injiza igice kuri disiki y’imbere" />
+  <String Id="UITextSelAbsentNetwork" Value="Koresha igice ku rubuga" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Ntukinjizemo iki gice" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Injizamo igice igihe gikenewe" />
+  <String Id="UITextSelAdvertiseCD" Value="Koresha igice kuri CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Injiza igice kuri disiki y’imbere" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Koresha igice ku rubuga" />
+  <String Id="UITextSelCDAbsent" Value="Ntukinjizemo iki gice" />
+  <String Id="UITextSelCDAdvertise" Value="Injizamo igice igihe gikenewe" />
+  <String Id="UITextSelCDCD" Value="Koresha igice kuri CD" />
+  <String Id="UITextSelCDLocal" Value="Injiza igice kuri disiki y’imbere" />
+  <String Id="UITextSelChildCostNeg" Value="Iki gice kibohora umwanya wa [1]." />
+  <String Id="UITextSelChildCostPos" Value="Iki gice gikeneye umwanya wa [1]." />
+  <String Id="UITextSelLocalAbsent" Value="Ntukinjizemo iki gice" />
+  <String Id="UITextSelLocalAdvertise" Value="Injizamo igice igihe gikenewe" />
+  <String Id="UITextSelLocalCD" Value="Koresha igice kuri CD" />
+  <String Id="UITextSelLocalLocal" Value="Injiza igice kuri disiki y’imbere" />
+  <String Id="UITextSelLocalNetwork" Value="Koresha igice ku rubuga" />
+  <String Id="UITextSelNetworkAbsent" Value="Ntukinjizemo iki gice" />
+  <String Id="UITextSelNetworkAdvertise" Value="Injizamo igice igihe gikenewe" />
+  <String Id="UITextSelNetworkLocal" Value="Injiza igice kuri disiki y’imbere" />
+  <String Id="UITextSelNetworkNetwork" Value="Koresha igice ku rubuga" />
+  <String Id="UITextVolumeCostAvailable" Value="Umwanya uhari" />
+  <String Id="UITextVolumeCostDifference" Value="Itandukaniro" />
+  <String Id="UITextVolumeCostRequired" Value="Umwanya ukenewe" />
+  <String Id="UITextVolumeCostSize" Value="Ubushobozi" />
+  <String Id="UITextVolumeCostVolume" Value="Disiki" />
+  <String Id="UserExit_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="UserExitDescription2" Value="Hitamo «Rangiza» kugira ngo ufunge umufasha." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Hagarika" />
+  <String Id="VerifyReadyDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Hindura" />
+  <String Id="VerifyReadyDlgInstall" Value="Injiza" />
+  <String Id="VerifyReadyDlgInstallText" Value="Hitamo buto yo kwinjizamo kugira ngo utangire." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Kwinjiza [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Kuramo" />
+  <String Id="VerifyReadyDlgRepair" Value="Sana" />
+  <String Id="WaitForCostingDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Subira" />
+  <String Id="WelcomeDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Uyu mufasha azinjizamo [ProductName]. Hitamo «Komeza» kugira ngo ukomeze." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Murakaza neza mu kwinjizamo [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Kwinjiza [ProductName]" />
+  <String Id="WixUIBack" Value="Subira" />
+  <String Id="WixUICancel" Value="Hagarika" />
+  <String Id="WixUIFinish" Value="Rangiza" />
+  <String Id="WixUIIgnore" Value="Irengagize" />
+  <String Id="WixUINext" Value="Komeza" />
+  <String Id="WixUINo" Value="Oya" />
+  <String Id="WixUIOK" Value="Yego" />
+  <String Id="WixUIPrint" Value="Capa" />
+  <String Id="WixUIRetry" Value="Ongera ugerageze" />
+  <String Id="WixUIYes" Value="Yego" />
+  <String Id="WaitForCostingDlgText" Value="Umwanya ukenewe kuri disiki urabarwa…" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] irimo guhindurwa" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] irimo guhindurwa" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] irimo gusanwa" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] irimo gusanwa" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] irimo gukurwaho" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] irimo gukurwaho" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] irimo kuvugururwa" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] irimo kuvugururwa" />
+  <String Id="VerifyReadyDlgChangeText" Value="Hitamo «Hindura» kugira ngo ukoreshe impinduka." />
+  <String Id="VerifyReadyDlgRepairText" Value="Hitamo buto yo gusana kugira ngo ukomeze." />
+  <String Id="VerifyReadyDlgRemoveText" Value="Hitamo buto yo gukuraho kugira ngo ukomeze." />
+  <String Id="FatalErrorDescription1" Value="Kwinjizamo byahagaze kubera ikosa. Ongera ufungure umufasha kugira ngo ugerageze." />
+</WixLocalization>

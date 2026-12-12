@@ -1,0 +1,224 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="mk-MK" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Дополнителни поставки" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="За сите корисници" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Само за мене" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Инсталирај" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ги прифаќам условите на лиценцата" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Договор за лиценца" />
+  <String Id="BrowseDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Барај во:" />
+  <String Id="BrowseDlgDescription" Value="Изберете папка за датотеките." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Создај нова папка" />
+  <String Id="BrowseDlgPathLabel" Value="Име на папката:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Изберете друга папка" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Едно ниво нагоре" />
+  <String Id="CancelDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="CancelDlgText" Value="Дали сакате да ја откажете инсталацијата?" />
+  <String Id="CustomizeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Прегледај" />
+  <String Id="CustomizeDlgDescription" Value="Изберете компоненти и начин на инсталација." />
+  <String Id="CustomizeDlgDiskCost" Value="Простор на дискот" />
+  <String Id="CustomizeDlgLocationLabel" Value="Локација:" />
+  <String Id="CustomizeDlgReset" Value="Ресетирај" />
+  <String Id="CustomizeDlgText" Value="Користете ги иконите за да изберете како да се инсталира секоја компонента." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Прилагодете ја инсталацијата" />
+  <String Id="CustomizeDlgTree" Value="Достапни компоненти" />
+  <String Id="DiskCostDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Простор за избраните компоненти" />
+  <String Id="DiskCostDlgText" Value="На означените дискови нема доволно простор. Ослободете простор, изберете помалку компоненти или друг диск." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Потребен простор на дискот" />
+  <String Id="DowngradeError" Value="Веќе е инсталирана понова верзија на [ProductName]." />
+  <String Id="ErrorDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Инсталација на [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Изберете „Заврши“ за да го затворите волшебникот." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Завршено" />
+  <String Id="FatalError_Title" Value="Инсталација на [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Инсталацијата запре поради грешка. Повторно стартувајте го волшебникот." />
+  <String Id="FatalErrorDescription2" Value="Изберете „Заврши“ за да го затворите волшебникот." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Операцијата не успеа" />
+  <String Id="FeaturesDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Промени" />
+  <String Id="FeaturesDlgDescription" Value="Изберете ги компонентите што сакате да ги инсталирате." />
+  <String Id="FeaturesDlgInstall" Value="Инсталирај" />
+  <String Id="FeaturesDlgItemDescription" Value="Опис на компонентата" />
+  <String Id="FeaturesDlgItemSize" Value="Големина на компонентата" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Изберете компоненти" />
+  <String Id="FeaturesDlgTree" Value="Достапни компоненти" />
+  <String Id="FilesInUse_Title" Value="Инсталација на [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Други програми користат датотеки што треба да се ажурираат." />
+  <String Id="FilesInUseExit" Value="Затвори" />
+  <String Id="FilesInUseText" Value="Затворете ги програмите од списокот и изберете „Обиди се повторно“." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Датотеки во употреба" />
+  <String Id="InstallDirDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Промени..." />
+  <String Id="InstallDirDlgDescription" Value="Изберете „Следно“ за оваа папка или „Промени“ за да изберете друга." />
+  <String Id="InstallDirDlgFolderLabel" Value="Папка за инсталација" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Папка за инсталација" />
+  <String Id="InstallScopeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Промени..." />
+  <String Id="InstallScopeDlgDescription" Value="Изберете кој може да ја користи програмата." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Папка за инсталација" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="За сите корисници" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}За сите корисници" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="За сите корисници" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Само за мене" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Само за мене" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Корисници и папка за инсталација" />
+  <String Id="InvalidDirDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Изберете папка на локален диск." />
+  <String Id="LicenseAgreementDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Внимателно прочитајте го договорот за лиценца." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ги прифаќам условите на лиценцата" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Договор за лиценца" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Промени" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Променете ги инсталираните компоненти." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Нема компоненти што може да се изберат одделно." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Променете ги инсталираните компоненти." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Изберете дејство за тековната инсталација." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Деинсталирај" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Деинсталирај" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Отстранете го [ProductName] од уредот." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Поправи" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Поправи" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Вратете ги датотеките и поставките што недостигаат или се оштетени." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Одржување" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Тука можете да го измените, поправите или отстраните [ProductName]. Изберете „Следно“." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Одржување на [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Инсталација на [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Други програми користат датотеки што треба да се ажурираат." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Остави ги програмите отворени и рестартирај го компјутерот подоцна." />
+  <String Id="MsiRMFilesInUseText" Value="Други програми користат датотеки што треба да се ажурираат." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Датотеки во употреба" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Затвори ги програмите и обиди се повторно да ги отвориш по инсталацијата." />
+  <String Id="OutOfDiskDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Нема доволно простор на дискот" />
+  <String Id="OutOfDiskDlgText" Value="На означените дискови нема доволно простор. Ослободете простор, изберете помалку компоненти или друг диск." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Нема доволно простор на дискот" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Нема доволно простор на дискот" />
+  <String Id="OutOfRbDiskDlgText" Value="На означените дискови нема доволно простор. Ослободете простор, изберете помалку компоненти или друг диск." />
+  <String Id="OutOfRbDiskDlgText2" Value="Можете да го исклучите враќањето. Ако инсталацијата се прекине, претходната состојба нема да се врати. Изберете „Да“ ако го прифаќате ризикот." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Нема доволно простор на дискот" />
+  <String Id="PrepareDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Инсталацијата се подготвува." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Добре дојдовте во инсталацијата на [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="ProductLanguage" Value="1071" />
+  <String Id="ProgressDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Напредок на инсталацијата" />
+  <String Id="ProgressDlgStatusLabel" Value="Статус" />
+  <String Id="ProgressDlgTextChanging" Value="Се менува [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Се инсталира [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Се отстранува [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Се поправа [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Се ажурира [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Се менува [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Се инсталира [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Се отстранува [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Се поправа [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Се ажурира [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Се создаваат кратенки" />
+  <String Id="ProgressTextInstallFiles" Value="Се копираат датотеки" />
+  <String Id="ProgressTextRemoveFiles" Value="Се отстрануваат датотеки" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Се отстрануваат кратенки" />
+  <String Id="ResumeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="За да продолжите, изберете го копчето за инсталација." />
+  <String Id="ResumeDlgInstall" Value="Инсталирај" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Продолжете со инсталацијата на [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Целосна" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Инсталирај ги сите достапни компоненти." />
+  <String Id="SetupTypeDlgCompleteText" Value="Инсталирај ги сите достапни компоненти." />
+  <String Id="SetupTypeDlgCustomButton" Value="Прилагодена" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Изберете ги потребните компоненти." />
+  <String Id="SetupTypeDlgCustomText" Value="Изберете ги потребните компоненти." />
+  <String Id="SetupTypeDlgDescription" Value="Изберете вид на инсталација." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Вид на инсталација" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Вообичаена" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Инсталирај го вообичаениот избор на компоненти." />
+  <String Id="SetupTypeDlgTypicalText" Value="Инсталирај го вообичаениот избор на компоненти." />
+  <String Id="ShortcutName" Value="Создај MSI од папка" />
+  <String Id="UITextMenuAbsent" Value="Не ја инсталирај оваа компонента" />
+  <String Id="UITextMenuAdvertise" Value="Инсталирај при потреба" />
+  <String Id="UITextMenuAllCD" Value="Стартувај ги компонентата и поткомпонентите од CD" />
+  <String Id="UITextMenuAllLocal" Value="Инсталирај ги компонентата и поткомпонентите на локалниот диск" />
+  <String Id="UITextMenuAllNetwork" Value="Стартувај ги компонентата и поткомпонентите од мрежата" />
+  <String Id="UITextMenuCD" Value="Стартувај ја компонентата од CD" />
+  <String Id="UITextMenuLocal" Value="Инсталирај ја компонентата на локалниот диск" />
+  <String Id="UITextMenuNetwork" Value="Стартувај ја компонентата од мрежата" />
+  <String Id="UITextNewFolder" Value="Папка|Нова папка" />
+  <String Id="UITextScriptInProgress" Value="Се собираат информации за инсталацијата..." />
+  <String Id="UITextSelAbsentAbsent" Value="Не ја инсталирај оваа компонента" />
+  <String Id="UITextSelAbsentAdvertise" Value="Инсталирај при потреба" />
+  <String Id="UITextSelAbsentCD" Value="Стартувај ја компонентата од CD" />
+  <String Id="UITextSelAbsentLocal" Value="Инсталирај ја компонентата на локалниот диск" />
+  <String Id="UITextSelAbsentNetwork" Value="Стартувај ја компонентата од мрежата" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Не ја инсталирај оваа компонента" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Инсталирај при потреба" />
+  <String Id="UITextSelAdvertiseCD" Value="Стартувај ја компонентата од CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Инсталирај ја компонентата на локалниот диск" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Стартувај ја компонентата од мрежата" />
+  <String Id="UITextSelCDAbsent" Value="Не ја инсталирај оваа компонента" />
+  <String Id="UITextSelCDAdvertise" Value="Инсталирај при потреба" />
+  <String Id="UITextSelCDCD" Value="Стартувај ја компонентата од CD" />
+  <String Id="UITextSelCDLocal" Value="Инсталирај ја компонентата на локалниот диск" />
+  <String Id="UITextSelChildCostNeg" Value="Компонентата ослободува [1] простор на дискот." />
+  <String Id="UITextSelChildCostPos" Value="На компонентата ѝ се потребни [1] простор на дискот." />
+  <String Id="UITextSelCostPending" Value="Се пресметува просторот за компонентата..." />
+  <String Id="UITextSelLocalAbsent" Value="Не ја инсталирај оваа компонента" />
+  <String Id="UITextSelLocalAdvertise" Value="Инсталирај при потреба" />
+  <String Id="UITextSelLocalCD" Value="Стартувај ја компонентата од CD" />
+  <String Id="UITextSelLocalLocal" Value="Инсталирај ја компонентата на локалниот диск" />
+  <String Id="UITextSelLocalNetwork" Value="Стартувај ја компонентата од мрежата" />
+  <String Id="UITextSelNetworkAbsent" Value="Не ја инсталирај оваа компонента" />
+  <String Id="UITextSelNetworkAdvertise" Value="Инсталирај при потреба" />
+  <String Id="UITextSelNetworkLocal" Value="Инсталирај ја компонентата на локалниот диск" />
+  <String Id="UITextSelNetworkNetwork" Value="Стартувај ја компонентата од мрежата" />
+  <String Id="UITextVolumeCostAvailable" Value="Слободен простор" />
+  <String Id="UITextVolumeCostDifference" Value="Разлика" />
+  <String Id="UITextVolumeCostRequired" Value="Потребен простор" />
+  <String Id="UITextVolumeCostSize" Value="Капацитет" />
+  <String Id="UITextVolumeCostVolume" Value="Диск" />
+  <String Id="UserExit_Title" Value="Инсталација на [ProductName]" />
+  <String Id="UserExitDescription1" Value="Стартувајте го волшебникот повторно кога ќе бидете подготвени да инсталирате [ProductName]." />
+  <String Id="UserExitDescription2" Value="Изберете „Заврши“ за да го затворите волшебникот." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Инсталацијата е откажана" />
+  <String Id="VerifyReadyDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Промени" />
+  <String Id="VerifyReadyDlgChangeText" Value="Изберете „Промени“ за да ги примените поставките." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Подготвено за промена на [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Инсталирај" />
+  <String Id="VerifyReadyDlgInstallText" Value="За да започнете, изберете го копчето за инсталација." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Подготвено за инсталација на [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Деинсталирај" />
+  <String Id="VerifyReadyDlgRemoveText" Value="За да продолжите, изберете го копчето за отстранување." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Подготвено за отстранување на [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Поправи" />
+  <String Id="VerifyReadyDlgRepairText" Value="За да продолжите, изберете го копчето за поправка." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Подготвено за поправка на [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Ажурирај" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Изберете „Ажурирај“ за да ја инсталирате новата верзија." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Подготвено за ажурирање на [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Назад" />
+  <String Id="WaitForCostingDlgText" Value="Се пресметува потребниот простор на дискот..." />
+  <String Id="WelcomeDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Волшебникот ќе инсталира [ProductName]. Изберете „Следно“ за да продолжите." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Добре дојдовте во инсталацијата на [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Инсталација на [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Изберете „Следно“ за да го ажурирате [ProductName]." />
+  <String Id="WixUIBack" Value="Назад" />
+  <String Id="WixUICancel" Value="Откажи" />
+  <String Id="WixUIFinish" Value="Заврши" />
+  <String Id="WixUIIgnore" Value="Игнорирај" />
+  <String Id="WixUINext" Value="Следно" />
+  <String Id="WixUINo" Value="Не" />
+  <String Id="WixUIOK" Value="Во ред" />
+  <String Id="WixUIPrint" Value="Печати" />
+  <String Id="WixUIRetry" Value="Обиди се повторно" />
+  <String Id="WixUIYes" Value="Да" />
+</WixLocalization>

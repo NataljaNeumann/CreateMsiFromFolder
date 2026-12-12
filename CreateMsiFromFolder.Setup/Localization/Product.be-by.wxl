@@ -1,0 +1,224 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="be-BY" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Дадатковыя налады" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Для ўсіх карыстальнікаў" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Толькі для мяне" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Усталяваць" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Я прымаю ўмовы ліцэнзіі" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Ліцэнзійнае пагадненне" />
+  <String Id="BrowseDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Шукаць у:" />
+  <String Id="BrowseDlgDescription" Value="Выберыце папку для файлаў." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Стварыць новую папку" />
+  <String Id="BrowseDlgPathLabel" Value="Назва папкі:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Выберыце іншую папку" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="На ўзровень вышэй" />
+  <String Id="CancelDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="CancelDlgText" Value="Скасаваць усталяванне?" />
+  <String Id="CustomizeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Агляд" />
+  <String Id="CustomizeDlgDescription" Value="Выберыце кампаненты і спосаб іх усталявання." />
+  <String Id="CustomizeDlgDiskCost" Value="Месца на дыску" />
+  <String Id="CustomizeDlgLocationLabel" Value="Размяшчэнне:" />
+  <String Id="CustomizeDlgReset" Value="Скінуць" />
+  <String Id="CustomizeDlgText" Value="Выкарыстоўвайце значкі для выбару спосабу ўсталявання кожнага кампанента." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Наладзіць усталяванне" />
+  <String Id="CustomizeDlgTree" Value="Даступныя кампаненты" />
+  <String Id="DiskCostDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Месца для выбраных кампанентаў" />
+  <String Id="DiskCostDlgText" Value="На пазначаных дысках мала месца. Вызваліце месца, выберыце менш кампанентаў або іншы дыск." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Патрэбнае месца на дыску" />
+  <String Id="DowngradeError" Value="Ужо ўсталявана навейшая версія [ProductName]." />
+  <String Id="ErrorDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Усталяванне [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Націсніце «Завяршыць», каб закрыць майстар." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Завершана" />
+  <String Id="FatalError_Title" Value="Усталяванне [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Усталяванне спынілася праз памылку. Запусціце майстар зноў, каб паўтарыць спробу." />
+  <String Id="FatalErrorDescription2" Value="Націсніце «Завяршыць», каб закрыць майстар." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Аперацыя не ўдалася" />
+  <String Id="FeaturesDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Змяніць" />
+  <String Id="FeaturesDlgDescription" Value="Выберыце кампаненты для ўсталявання." />
+  <String Id="FeaturesDlgInstall" Value="Усталяваць" />
+  <String Id="FeaturesDlgItemDescription" Value="Апісанне кампанента" />
+  <String Id="FeaturesDlgItemSize" Value="Памер кампанента" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Выберыце кампаненты" />
+  <String Id="FeaturesDlgTree" Value="Даступныя кампаненты" />
+  <String Id="FilesInUse_Title" Value="Усталяванне [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Іншыя праграмы выкарыстоўваюць файлы, якія трэба абнавіць." />
+  <String Id="FilesInUseExit" Value="Закрыць" />
+  <String Id="FilesInUseText" Value="Закрыйце праграмы са спіса і націсніце «Паўтарыць»." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Файлы выкарыстоўваюцца" />
+  <String Id="InstallDirDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Змяніць..." />
+  <String Id="InstallDirDlgDescription" Value="Націсніце «Далей», каб выкарыстаць гэтую папку, або «Змяніць», каб выбраць іншую." />
+  <String Id="InstallDirDlgFolderLabel" Value="Папка ўсталявання" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Папка ўсталявання" />
+  <String Id="InstallScopeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Змяніць..." />
+  <String Id="InstallScopeDlgDescription" Value="Выберыце, хто можа карыстацца праграмай." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Папка ўсталявання" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Для ўсіх карыстальнікаў" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Для ўсіх карыстальнікаў" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Для ўсіх карыстальнікаў" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Толькі для мяне" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Толькі для мяне" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Карыстальнікі і папка ўсталявання" />
+  <String Id="InvalidDirDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Выберыце папку на лакальным дыску." />
+  <String Id="LicenseAgreementDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Уважліва прачытайце ліцэнзійнае пагадненне." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Я прымаю ўмовы ліцэнзіі" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Ліцэнзійнае пагадненне" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Змяніць" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Змяніце набор усталяваных кампанентаў." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Няма кампанентаў, якія можна выбраць асобна." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Змяніце набор усталяваных кампанентаў." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Выберыце дзеянне для бягучай усталёўкі." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Выдаліць" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Выдаліць" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Выдаліце [ProductName] з прылады." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Аднавіць" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Аднавіць" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Аднавіце адсутныя або пашкоджаныя файлы і налады." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Абслугоўванне" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Тут можна змяніць, аднавіць або выдаліць [ProductName]. Націсніце «Далей»." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Абслугоўванне [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Усталяванне [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Іншыя праграмы выкарыстоўваюць файлы, якія трэба абнавіць." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Пакінуць праграмы адкрытымі і перазапусціць камп&apos;ютар пазней." />
+  <String Id="MsiRMFilesInUseText" Value="Іншыя праграмы выкарыстоўваюць файлы, якія трэба абнавіць." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Файлы выкарыстоўваюцца" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Закрыць праграмы і паспрабаваць адкрыць іх пасля ўсталявання." />
+  <String Id="OutOfDiskDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Недастаткова месца на дыску" />
+  <String Id="OutOfDiskDlgText" Value="На пазначаных дысках мала месца. Вызваліце месца, выберыце менш кампанентаў або іншы дыск." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Недастаткова месца на дыску" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Недастаткова месца на дыску" />
+  <String Id="OutOfRbDiskDlgText" Value="На пазначаных дысках мала месца. Вызваліце месца, выберыце менш кампанентаў або іншы дыск." />
+  <String Id="OutOfRbDiskDlgText2" Value="Можна адключыць адкат. Калі ўсталяванне перапыніцца, папярэдні стан не адновіцца. Націсніце «Так», калі прымаеце рызыку." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Недастаткова месца на дыску" />
+  <String Id="PrepareDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Ідзе падрыхтоўка да ўсталявання." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Вітаем у майстры ўсталявання [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="ProductLanguage" Value="1059" />
+  <String Id="ProgressDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Ход усталявання" />
+  <String Id="ProgressDlgStatusLabel" Value="Стан" />
+  <String Id="ProgressDlgTextChanging" Value="Змяненне [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Усталяванне [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Выдаленне [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Аднаўленне [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Абнаўленне [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Змяненне [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Усталяванне [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Выдаленне [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Аднаўленне [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Абнаўленне [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Стварэнне цэтлікаў" />
+  <String Id="ProgressTextInstallFiles" Value="Капіяванне файлаў" />
+  <String Id="ProgressTextRemoveFiles" Value="Выдаленне файлаў" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Выдаленне цэтлікаў" />
+  <String Id="ResumeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Націсніце кнопку ўсталявання, каб працягнуць." />
+  <String Id="ResumeDlgInstall" Value="Усталяваць" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Працягнуць усталяванне [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Поўнае" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Усталяваць усе даступныя кампаненты." />
+  <String Id="SetupTypeDlgCompleteText" Value="Усталяваць усе даступныя кампаненты." />
+  <String Id="SetupTypeDlgCustomButton" Value="Выбарачнае" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Выберыце патрэбныя кампаненты." />
+  <String Id="SetupTypeDlgCustomText" Value="Выберыце патрэбныя кампаненты." />
+  <String Id="SetupTypeDlgDescription" Value="Выберыце тып усталявання." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Тып усталявання" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Звычайнае" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Усталяваць звычайны набор кампанентаў." />
+  <String Id="SetupTypeDlgTypicalText" Value="Усталяваць звычайны набор кампанентаў." />
+  <String Id="ShortcutName" Value="Стварыць MSI з папкі" />
+  <String Id="UITextMenuAbsent" Value="Не ўсталёўваць гэты кампанент" />
+  <String Id="UITextMenuAdvertise" Value="Усталяваць пры неабходнасці" />
+  <String Id="UITextMenuAllCD" Value="Запускаць кампанент і яго падкампаненты з CD" />
+  <String Id="UITextMenuAllLocal" Value="Усталяваць кампанент і яго падкампаненты на лакальны дыск" />
+  <String Id="UITextMenuAllNetwork" Value="Запускаць кампанент і яго падкампаненты з сеткі" />
+  <String Id="UITextMenuCD" Value="Запускаць кампанент з CD" />
+  <String Id="UITextMenuLocal" Value="Усталяваць кампанент на лакальны дыск" />
+  <String Id="UITextMenuNetwork" Value="Запускаць кампанент з сеткі" />
+  <String Id="UITextNewFolder" Value="Папка|Новая папка" />
+  <String Id="UITextScriptInProgress" Value="Збіраюцца звесткі для ўсталявання..." />
+  <String Id="UITextSelAbsentAbsent" Value="Не ўсталёўваць гэты кампанент" />
+  <String Id="UITextSelAbsentAdvertise" Value="Усталяваць пры неабходнасці" />
+  <String Id="UITextSelAbsentCD" Value="Запускаць кампанент з CD" />
+  <String Id="UITextSelAbsentLocal" Value="Усталяваць кампанент на лакальны дыск" />
+  <String Id="UITextSelAbsentNetwork" Value="Запускаць кампанент з сеткі" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Не ўсталёўваць гэты кампанент" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Усталяваць пры неабходнасці" />
+  <String Id="UITextSelAdvertiseCD" Value="Запускаць кампанент з CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Усталяваць кампанент на лакальны дыск" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Запускаць кампанент з сеткі" />
+  <String Id="UITextSelCDAbsent" Value="Не ўсталёўваць гэты кампанент" />
+  <String Id="UITextSelCDAdvertise" Value="Усталяваць пры неабходнасці" />
+  <String Id="UITextSelCDCD" Value="Запускаць кампанент з CD" />
+  <String Id="UITextSelCDLocal" Value="Усталяваць кампанент на лакальны дыск" />
+  <String Id="UITextSelChildCostNeg" Value="Кампанент вызваляе [1] месца на дыску." />
+  <String Id="UITextSelChildCostPos" Value="Кампаненту патрэбна [1] месца на дыску." />
+  <String Id="UITextSelCostPending" Value="Вылічаецца месца для кампанента..." />
+  <String Id="UITextSelLocalAbsent" Value="Не ўсталёўваць гэты кампанент" />
+  <String Id="UITextSelLocalAdvertise" Value="Усталяваць пры неабходнасці" />
+  <String Id="UITextSelLocalCD" Value="Запускаць кампанент з CD" />
+  <String Id="UITextSelLocalLocal" Value="Усталяваць кампанент на лакальны дыск" />
+  <String Id="UITextSelLocalNetwork" Value="Запускаць кампанент з сеткі" />
+  <String Id="UITextSelNetworkAbsent" Value="Не ўсталёўваць гэты кампанент" />
+  <String Id="UITextSelNetworkAdvertise" Value="Усталяваць пры неабходнасці" />
+  <String Id="UITextSelNetworkLocal" Value="Усталяваць кампанент на лакальны дыск" />
+  <String Id="UITextSelNetworkNetwork" Value="Запускаць кампанент з сеткі" />
+  <String Id="UITextVolumeCostAvailable" Value="Вольнае месца" />
+  <String Id="UITextVolumeCostDifference" Value="Розніца" />
+  <String Id="UITextVolumeCostRequired" Value="Патрэбнае месца" />
+  <String Id="UITextVolumeCostSize" Value="Ёмістасць" />
+  <String Id="UITextVolumeCostVolume" Value="Дыск" />
+  <String Id="UserExit_Title" Value="Усталяванне [ProductName]" />
+  <String Id="UserExitDescription1" Value="Запусціце майстар зноў, калі будзеце гатовыя ўсталяваць [ProductName]." />
+  <String Id="UserExitDescription2" Value="Націсніце «Завяршыць», каб закрыць майстар." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Усталяванне скасавана" />
+  <String Id="VerifyReadyDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Змяніць" />
+  <String Id="VerifyReadyDlgChangeText" Value="Націсніце «Змяніць», каб ужыць налады." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Усё гатова да змянення [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Усталяваць" />
+  <String Id="VerifyReadyDlgInstallText" Value="Каб пачаць, націсніце кнопку ўсталявання." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Усё гатова да ўсталявання [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Выдаліць" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Націсніце кнопку выдалення, каб працягнуць." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Усё гатова да выдалення [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Аднавіць" />
+  <String Id="VerifyReadyDlgRepairText" Value="Націсніце кнопку аднаўлення, каб працягнуць." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Усё гатова да аднаўлення [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Абнавіць" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Націсніце «Абнавіць», каб усталяваць новую версію." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Усё гатова да абнаўлення [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Назад" />
+  <String Id="WaitForCostingDlgText" Value="Вылічаецца патрэбнае месца на дыску..." />
+  <String Id="WelcomeDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Майстар усталюе [ProductName]. Націсніце «Далей», каб працягнуць." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Вітаем у майстры ўсталявання [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Усталяванне [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Націсніце «Далей», каб абнавіць [ProductName]." />
+  <String Id="WixUIBack" Value="Назад" />
+  <String Id="WixUICancel" Value="Скасаваць" />
+  <String Id="WixUIFinish" Value="Завяршыць" />
+  <String Id="WixUIIgnore" Value="Прапусціць" />
+  <String Id="WixUINext" Value="Далей" />
+  <String Id="WixUINo" Value="Не" />
+  <String Id="WixUIOK" Value="Добра" />
+  <String Id="WixUIPrint" Value="Надрукаваць" />
+  <String Id="WixUIRetry" Value="Паўтарыць" />
+  <String Id="WixUIYes" Value="Так" />
+</WixLocalization>

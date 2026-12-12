@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="wo-SN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Samp [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Samp" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Nangu naa sàrtu sañ-sañ yi" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Déggoo ci sañ-sañ" />
+  <String Id="BrowseDlg_Title" Value="Samp [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Seet" />
+  <String Id="BrowseDlgDescription" Value="Tànnal beneen dencukaay" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Dencukaay bu bees" />
+  <String Id="BrowseDlgPathLabel" Value="Turu dencukaay" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Tànnal beneen dencukaay" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Kaw" />
+  <String Id="CancelDlg_Title" Value="Samp [ProductName]" />
+  <String Id="CancelDlgText" Value="Ndax bëgg nga bayyi samp gi?" />
+  <String Id="CustomizeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Seet" />
+  <String Id="CustomizeDlgDescription" Value="Tànnal cér yi ñuy samp" />
+  <String Id="CustomizeDlgDiskCost" Value="Barabu disk bi" />
+  <String Id="CustomizeDlgLocationLabel" Value="Dencukaayu samp" />
+  <String Id="CustomizeDlgReset" Value="Delloo" />
+  <String Id="CustomizeDlgText" Value="Jëfandikool màndarga bi ci wet cér bu nekk ngir tànn ni ñuy sampe ko." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Tànnal cér yi ñuy samp" />
+  <String Id="CustomizeDlgTree" Value="Tànnal cér yi ñuy samp" />
+  <String Id="DiskCostDlg_Title" Value="Samp [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Barabu disk bi" />
+  <String Id="DiskCostDlgText" Value="Seetal barab bu féex bi ak li samp gi soxla ci disk bu nekk." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Barabu disk bi" />
+  <String Id="DowngradeError" Value="Jëmm bu gën a bees bu [ProductName] sampu na ba noppi." />
+  <String Id="ErrorDlg_Title" Value="Samp [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Samp [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Jeexal" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Jeex na" />
+  <String Id="FatalError_Title" Value="Samp [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Jeexal" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Jëf ji antuwul" />
+  <String Id="FeaturesDlg_Title" Value="Samp [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Soppi" />
+  <String Id="FeaturesDlgDescription" Value="Tànnal cér yi ñuy samp" />
+  <String Id="FeaturesDlgInstall" Value="Samp" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Tànnal cér yi ñuy samp" />
+  <String Id="FeaturesDlgTree" Value="Tànnal cér yi ñuy samp" />
+  <String Id="FilesInUse_Title" Value="Samp [ProductName]" />
+  <String Id="FilesInUseExit" Value="Tëj" />
+  <String Id="InstallDirDlg_Title" Value="Samp [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Soppi…" />
+  <String Id="InstallDirDlgDescription" Value="Tànnal «Topp» ngir dencukaay bii walla «Soppi» ngir beneen." />
+  <String Id="InstallDirDlgFolderLabel" Value="Dencukaayu samp" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Dencukaayu samp" />
+  <String Id="InstallScopeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Soppi" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Dencukaayu samp" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Samp ci ordinatëër bii" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Tànneef yi" />
+  <String Id="InvalidDirDlg_Title" Value="Samp [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Tànnal beneen dencukaay" />
+  <String Id="LicenseAgreementDlg_Title" Value="Samp [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Jàngal bu baax sàrtu sañ-sañ yi." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Nangu naa sàrtu sañ-sañ yi" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Déggoo ci sañ-sañ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Soppi" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Soppi" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Soppi" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Tànneef yi" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Dindi" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Dindi" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Dindi" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Defaraat" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Defaraat" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Defaraat" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Toppatoo" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Toppatoo" />
+  <String Id="MsiRMFilesInUse_Title" Value="Samp [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Samp [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Barab bu féex bi ci disk bi doyul." />
+  <String Id="OutOfDiskDlgText" Value="Barab bu féex bi ci disk bi doyul." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Barabu disk bi" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Samp [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Barab bu féex bi ci disk bi doyul." />
+  <String Id="OutOfRbDiskDlgText" Value="Barab bu féex bi ci disk bi doyul." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Barabu disk bi" />
+  <String Id="PrepareDlg_Title" Value="Samp [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Doxalinu samp" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Dalal ak jàmm ci ndimbalu samp" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1160 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Samp [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Doxalinu samp" />
+  <String Id="ProgressDlgStatusLabel" Value="Nekkin" />
+  <String Id="ProgressDlgTextInstalling" Value="Doxalinu samp" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Doxalinu samp" />
+  <String Id="ResumeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Samp" />
+  <String Id="ResumeDlgInstall" Value="Samp" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Samp [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Lépp" />
+  <String Id="SetupTypeDlgCustomButton" Value="Ci sa tànneef" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Tànneef yi" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Ci ni mu faral di deme" />
+  <String Id="ShortcutName" Value="Sos MSI ci dencukaay" />
+  <String Id="UITextMenuAbsent" Value="Bul samp" />
+  <String Id="UITextMenuAdvertise" Value="Samp bu soxla amee" />
+  <String Id="UITextMenuAllCD" Value="Doxal ci CD" />
+  <String Id="UITextMenuAllLocal" Value="Samp cér bi ak céri biir yi" />
+  <String Id="UITextMenuAllNetwork" Value="Doxal ci reso bi" />
+  <String Id="UITextMenuCD" Value="Doxal ci CD" />
+  <String Id="UITextMenuLocal" Value="Samp ci ordinatëër bii" />
+  <String Id="UITextMenuNetwork" Value="Doxal ci reso bi" />
+  <String Id="UITextNewFolder" Value="Dencukaayu samp|Dencukaay bu bees" />
+  <String Id="UITextSelAbsentAbsent" Value="Bul samp" />
+  <String Id="UITextSelAbsentAdvertise" Value="Samp bu soxla amee" />
+  <String Id="UITextSelAbsentCD" Value="Doxal ci CD" />
+  <String Id="UITextSelAbsentLocal" Value="Samp ci ordinatëër bii" />
+  <String Id="UITextSelAbsentNetwork" Value="Doxal ci reso bi" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Bul samp" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Samp bu soxla amee" />
+  <String Id="UITextSelAdvertiseCD" Value="Doxal ci CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Samp ci ordinatëër bii" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Doxal ci reso bi" />
+  <String Id="UITextSelCDAbsent" Value="Bul samp" />
+  <String Id="UITextSelCDAdvertise" Value="Samp bu soxla amee" />
+  <String Id="UITextSelCDCD" Value="Doxal ci CD" />
+  <String Id="UITextSelCDLocal" Value="Samp ci ordinatëër bii" />
+  <String Id="UITextSelLocalAbsent" Value="Bul samp" />
+  <String Id="UITextSelLocalAdvertise" Value="Samp bu soxla amee" />
+  <String Id="UITextSelLocalCD" Value="Doxal ci CD" />
+  <String Id="UITextSelLocalLocal" Value="Samp ci ordinatëër bii" />
+  <String Id="UITextSelLocalNetwork" Value="Doxal ci reso bi" />
+  <String Id="UITextSelNetworkAbsent" Value="Bul samp" />
+  <String Id="UITextSelNetworkAdvertise" Value="Samp bu soxla amee" />
+  <String Id="UITextSelNetworkLocal" Value="Samp ci ordinatëër bii" />
+  <String Id="UITextSelNetworkNetwork" Value="Doxal ci reso bi" />
+  <String Id="UITextVolumeCostAvailable" Value="Barab bu féex" />
+  <String Id="UITextVolumeCostDifference" Value="Wuute" />
+  <String Id="UITextVolumeCostRequired" Value="Li war" />
+  <String Id="UITextVolumeCostSize" Value="Rëyaay" />
+  <String Id="UITextVolumeCostVolume" Value="Disk" />
+  <String Id="UserExit_Title" Value="Samp [ProductName]" />
+  <String Id="UserExitDescription2" Value="Jeexal" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Neenal" />
+  <String Id="VerifyReadyDlg_Title" Value="Samp [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Soppi" />
+  <String Id="VerifyReadyDlgInstall" Value="Samp" />
+  <String Id="VerifyReadyDlgInstallText" Value="Samp" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Samp [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Dindi" />
+  <String Id="VerifyReadyDlgRepair" Value="Defaraat" />
+  <String Id="WaitForCostingDlg_Title" Value="Samp [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Dellusi" />
+  <String Id="WelcomeDlg_Title" Value="Samp [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Ndimbal li dina samp [ProductName] ci sa jumtukaay." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Dalal ak jàmm ci ndimbalu samp" />
+  <String Id="WelcomeEulaDlg_Title" Value="Samp [ProductName]" />
+  <String Id="WixUIBack" Value="Dellusi" />
+  <String Id="WixUICancel" Value="Neenal" />
+  <String Id="WixUIFinish" Value="Jeexal" />
+  <String Id="WixUIIgnore" Value="Jàll" />
+  <String Id="WixUINext" Value="Topp" />
+  <String Id="WixUINo" Value="Déedéet" />
+  <String Id="WixUIOK" Value="Jëfe" />
+  <String Id="WixUIPrint" Value="Móol" />
+  <String Id="WixUIRetry" Value="Jéemaat" />
+  <String Id="WixUIYes" Value="Waaw" />
+  <String Id="WaitForCostingDlgText" Value="Barabu disk bi" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Soppi" />
+  <String Id="ProgressDlgTextChanging" Value="Soppi" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Defaraat" />
+  <String Id="ProgressDlgTextRepairing" Value="Defaraat" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Dindi" />
+  <String Id="ProgressDlgTextRemoving" Value="Dindi" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Doxalinu samp" />
+  <String Id="ProgressDlgTextUpdating" Value="Doxalinu samp" />
+  <String Id="VerifyReadyDlgChangeText" Value="Soppi" />
+  <String Id="VerifyReadyDlgRepairText" Value="Defaraat" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Dindi" />
+  <String Id="FatalErrorDescription1" Value="Jëf ji antuwul" />
+</WixLocalization>

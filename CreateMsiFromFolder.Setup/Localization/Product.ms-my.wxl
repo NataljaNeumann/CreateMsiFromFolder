@@ -1,0 +1,231 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ms-MY" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Tetapan lanjut" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Untuk semua pengguna" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Untuk saya sahaja" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Pasang" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Saya bersetuju dengan terma lesen" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Perjanjian lesen" />
+  <String Id="BrowseDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Cari dalam:" />
+  <String Id="BrowseDlgDescription" Value="Pilih folder destinasi." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Cipta folder baharu" />
+  <String Id="BrowseDlgPathLabel" Value="Nama folder:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Pilih folder lain" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Naik satu aras" />
+  <String Id="CancelDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="CancelDlgText" Value="Batalkan persediaan?" />
+  <String Id="CustomizeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Semak imbas" />
+  <String Id="CustomizeDlgDescription" Value="Pilih komponen dan cara memasangnya." />
+  <String Id="CustomizeDlgDiskCost" Value="Penggunaan cakera" />
+  <String Id="CustomizeDlgLocationLabel" Value="Lokasi:" />
+  <String Id="CustomizeDlgReset" Value="Tetapkan semula" />
+  <String Id="CustomizeDlgText" Value="Gunakan ikon dalam senarai untuk memilih cara setiap komponen dipasang." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Suaikan pemasangan" />
+  <String Id="CustomizeDlgTree" Value="Komponen yang tersedia" />
+  <String Id="DiskCostDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Ruang cakera untuk komponen yang dipilih" />
+  <String Id="DiskCostDlgText" Value="Pemacu yang ditandakan tidak mempunyai ruang yang mencukupi. Kosongkan ruang, pilih lebih sedikit komponen atau gunakan pemacu lain." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Ruang cakera diperlukan" />
+  <String Id="DowngradeError" Value="Versi [ProductName] yang lebih baharu telah dipasang." />
+  <String Id="ErrorDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Pemasangan [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Pilih Selesai untuk menutup bestari." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Selesai" />
+  <String Id="FatalError_Title" Value="Pemasangan [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Pemasangan terhenti kerana ralat. Jalankan bestari semula untuk mencuba lagi." />
+  <String Id="FatalErrorDescription2" Value="Pilih Selesai untuk menutup bestari." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Operasi gagal" />
+  <String Id="FeaturesDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Tukar" />
+  <String Id="FeaturesDlgDescription" Value="Pilih komponen yang hendak dipasang." />
+  <String Id="FeaturesDlgInstall" Value="Pasang" />
+  <String Id="FeaturesDlgItemDescription" Value="Perihal komponen" />
+  <String Id="FeaturesDlgItemSize" Value="Saiz komponen" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Pilih komponen" />
+  <String Id="FeaturesDlgTree" Value="Komponen yang tersedia" />
+  <String Id="FilesInUse_Title" Value="Pemasangan [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Aplikasi lain menggunakan fail yang perlu dikemas kini." />
+  <String Id="FilesInUseExit" Value="Tutup" />
+  <String Id="FilesInUseText" Value="Tutup aplikasi dalam senarai dan pilih Cuba lagi." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Fail sedang digunakan" />
+  <String Id="InstallDirDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Tukar..." />
+  <String Id="InstallDirDlgDescription" Value="Pilih Seterusnya untuk menggunakan folder ini atau Tukar untuk memilih folder lain." />
+  <String Id="InstallDirDlgFolderLabel" Value="Pasang [ProductName] dalam:" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Folder pemasangan" />
+  <String Id="InstallScopeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Tukar..." />
+  <String Id="InstallScopeDlgDescription" Value="Pilih siapa yang boleh menggunakan aplikasi ini." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Folder pemasangan" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Untuk semua pengguna" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Untuk semua pengguna" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Untuk semua pengguna" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Untuk saya sahaja" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Untuk saya sahaja" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Pengguna dan folder pemasangan" />
+  <String Id="InvalidDirDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Pilih folder pemasangan pada pemacu setempat." />
+  <String Id="LicenseAgreementDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Baca terma perjanjian lesen dengan teliti." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Saya bersetuju dengan terma lesen" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Perjanjian lesen" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Tukar" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Ubah komponen yang dipasang." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Tiada komponen yang boleh dipilih secara berasingan." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Ubah komponen yang dipasang." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Pilih tindakan untuk pemasangan sedia ada." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Nyahpasang" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Nyahpasang" />
+  <String Id="MaintenanceTypeDlgRemoveDisabledText" Value="Pemasangan ini tidak dapat dinyahpasang." />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Nyahpasang [ProductName] daripada peranti ini." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Baiki" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Baiki" />
+  <String Id="MaintenanceTypeDlgRepairDisabledText" Value="Pemasangan ini tidak dapat dibaiki." />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Pulihkan fail atau tetapan pemasangan yang hilang atau rosak." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Penyelenggaraan" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Anda boleh mengubah, membaiki atau menyahpasang [ProductName]. Pilih Seterusnya untuk meneruskan." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Penyelenggaraan [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Pemasangan [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Aplikasi lain menggunakan fail yang perlu dikemas kini." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Biarkan aplikasi terbuka dan mulakan semula komputer kemudian." />
+  <String Id="MsiRMFilesInUseText" Value="Aplikasi lain menggunakan fail yang perlu dikemas kini." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Fail sedang digunakan" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Tutup aplikasi dan cuba buka semula selepas pemasangan." />
+  <String Id="OutOfDiskDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Ruang cakera tidak mencukupi" />
+  <String Id="OutOfDiskDlgText" Value="Pemacu yang ditandakan tidak mempunyai ruang yang mencukupi. Kosongkan ruang, pilih lebih sedikit komponen atau gunakan pemacu lain." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Ruang cakera tidak mencukupi" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Ruang cakera tidak mencukupi" />
+  <String Id="OutOfRbDiskDlgText" Value="Pemacu yang ditandakan tidak mempunyai ruang yang mencukupi. Kosongkan ruang, pilih lebih sedikit komponen atau gunakan pemacu lain." />
+  <String Id="OutOfRbDiskDlgText2" Value="Anda boleh mematikan pemulihan. Jika pemasangan terhenti, keadaan asal tidak dapat dipulihkan. Pilih Ya untuk menerima risiko ini." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Ruang cakera tidak mencukupi" />
+  <String Id="PrepareDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Bestari sedang menyediakan pemasangan." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Selamat datang ke pemasangan [ProductName]" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="ProductLanguage" Value="1086" />
+  <String Id="ProgressDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Kemajuan pemasangan" />
+  <String Id="ProgressDlgStatusLabel" Value="Status" />
+  <String Id="ProgressDlgTextChanging" Value="Mengubah [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Memasang [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Menyahpasang [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Membaiki [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Mengemas kini [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Mengubah [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Memasang [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Menyahpasang [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Membaiki [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Mengemas kini [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Mencipta pintasan" />
+  <String Id="ProgressTextInstallFiles" Value="Menyalin fail" />
+  <String Id="ProgressTextRemoveEnvironmentStrings" Value="Mengalih keluar pemboleh ubah persekitaran" />
+  <String Id="ProgressTextRemoveFiles" Value="Mengalih keluar fail" />
+  <String Id="ProgressTextRemoveRegistryValues" Value="Mengalih keluar nilai Registry" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Mengalih keluar pintasan" />
+  <String Id="ProgressTextWriteEnvironmentStrings" Value="Mengemas kini pemboleh ubah persekitaran" />
+  <String Id="ProgressTextWriteRegistryValues" Value="Menyimpan nilai Registry" />
+  <String Id="ResumeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Pilih Pasang untuk menyambung pemasangan yang tertangguh." />
+  <String Id="ResumeDlgInstall" Value="Pasang" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Sambung pemasangan [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Lengkap" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Pasang semua komponen yang tersedia." />
+  <String Id="SetupTypeDlgCompleteText" Value="Pasang semua komponen yang tersedia." />
+  <String Id="SetupTypeDlgCustomButton" Value="Suai" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Pilih sendiri komponen yang hendak dipasang." />
+  <String Id="SetupTypeDlgCustomText" Value="Pilih sendiri komponen yang hendak dipasang." />
+  <String Id="SetupTypeDlgDescription" Value="Pilih jenis pemasangan yang dikehendaki." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Jenis pemasangan" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Biasa" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Pasang komponen yang biasa digunakan." />
+  <String Id="SetupTypeDlgTypicalText" Value="Pasang komponen yang biasa digunakan." />
+  <String Id="ShortcutName" Value="Cipta MSI daripada folder" />
+  <String Id="UITextMenuAbsent" Value="Jangan pasang komponen ini" />
+  <String Id="UITextMenuAdvertise" Value="Pasang komponen apabila diperlukan" />
+  <String Id="UITextMenuAllCD" Value="Jalankan komponen dan subkomponen daripada CD" />
+  <String Id="UITextMenuAllLocal" Value="Pasang komponen dan subkomponen pada pemacu setempat" />
+  <String Id="UITextMenuAllNetwork" Value="Jalankan komponen dan subkomponen daripada rangkaian" />
+  <String Id="UITextMenuCD" Value="Jalankan komponen daripada CD" />
+  <String Id="UITextMenuLocal" Value="Pasang komponen pada pemacu setempat" />
+  <String Id="UITextMenuNetwork" Value="Jalankan komponen daripada rangkaian" />
+  <String Id="UITextNewFolder" Value="Folder|Folder baharu" />
+  <String Id="UITextScriptInProgress" Value="Mengumpulkan maklumat pemasangan..." />
+  <String Id="UITextSelAbsentAbsent" Value="Jangan pasang komponen ini" />
+  <String Id="UITextSelAbsentAdvertise" Value="Pasang komponen apabila diperlukan" />
+  <String Id="UITextSelAbsentCD" Value="Jalankan komponen daripada CD" />
+  <String Id="UITextSelAbsentLocal" Value="Pasang komponen pada pemacu setempat" />
+  <String Id="UITextSelAbsentNetwork" Value="Jalankan komponen daripada rangkaian" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Jangan pasang komponen ini" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Pasang komponen apabila diperlukan" />
+  <String Id="UITextSelAdvertiseCD" Value="Jalankan komponen daripada CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Pasang komponen pada pemacu setempat" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Jalankan komponen daripada rangkaian" />
+  <String Id="UITextSelCDAbsent" Value="Jangan pasang komponen ini" />
+  <String Id="UITextSelCDAdvertise" Value="Pasang komponen apabila diperlukan" />
+  <String Id="UITextSelCDCD" Value="Jalankan komponen daripada CD" />
+  <String Id="UITextSelCDLocal" Value="Pasang komponen pada pemacu setempat" />
+  <String Id="UITextSelChildCostNeg" Value="Komponen ini membebaskan [1] ruang cakera." />
+  <String Id="UITextSelChildCostPos" Value="Komponen ini memerlukan [1] ruang cakera." />
+  <String Id="UITextSelCostPending" Value="Mengira ruang yang diperlukan untuk komponen..." />
+  <String Id="UITextSelLocalAbsent" Value="Jangan pasang komponen ini" />
+  <String Id="UITextSelLocalAdvertise" Value="Pasang komponen apabila diperlukan" />
+  <String Id="UITextSelLocalCD" Value="Jalankan komponen daripada CD" />
+  <String Id="UITextSelLocalLocal" Value="Pasang komponen pada pemacu setempat" />
+  <String Id="UITextSelLocalNetwork" Value="Jalankan komponen daripada rangkaian" />
+  <String Id="UITextSelNetworkAbsent" Value="Jangan pasang komponen ini" />
+  <String Id="UITextSelNetworkAdvertise" Value="Pasang komponen apabila diperlukan" />
+  <String Id="UITextSelNetworkLocal" Value="Pasang komponen pada pemacu setempat" />
+  <String Id="UITextSelNetworkNetwork" Value="Jalankan komponen daripada rangkaian" />
+  <String Id="UITextTimeRemaining" Value="Baki masa:{ [1] minit}{ [2] saat}" />
+  <String Id="UITextVolumeCostAvailable" Value="Ruang tersedia" />
+  <String Id="UITextVolumeCostDifference" Value="Perbezaan" />
+  <String Id="UITextVolumeCostRequired" Value="Ruang diperlukan" />
+  <String Id="UITextVolumeCostSize" Value="Kapasiti" />
+  <String Id="UITextVolumeCostVolume" Value="Pemacu" />
+  <String Id="UserExit_Title" Value="Pemasangan [ProductName]" />
+  <String Id="UserExitDescription1" Value="Jalankan bestari semula apabila anda bersedia untuk memasang [ProductName]." />
+  <String Id="UserExitDescription2" Value="Pilih Selesai untuk menutup bestari." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Pemasangan dibatalkan" />
+  <String Id="VerifyReadyDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Tukar" />
+  <String Id="VerifyReadyDlgChangeText" Value="Pilih Tukar untuk menggunakan tetapan baharu." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Sedia untuk mengubah [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Pasang" />
+  <String Id="VerifyReadyDlgInstallText" Value="Pilih Pasang untuk bermula atau Kembali untuk menyemak tetapan." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Sedia untuk memasang [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Nyahpasang" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Pilih Nyahpasang untuk mengalih keluar aplikasi." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Sedia untuk menyahpasang [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Baiki" />
+  <String Id="VerifyReadyDlgRepairText" Value="Pilih Baiki untuk memulihkan pemasangan." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Sedia untuk membaiki [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Kemas kini" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Pilih Kemas kini untuk memasang versi baharu." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Sedia untuk mengemas kini [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Kembali" />
+  <String Id="WaitForCostingDlgText" Value="Ruang cakera yang diperlukan sedang dikira..." />
+  <String Id="WelcomeDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Bestari ini akan memasang [ProductName]. Pilih Seterusnya untuk meneruskan." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Selamat datang ke pemasangan [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Pemasangan [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Pilih Seterusnya untuk mengemas kini [ProductName]." />
+  <String Id="WixUIBack" Value="Kembali" />
+  <String Id="WixUICancel" Value="Batal" />
+  <String Id="WixUIFinish" Value="Selesai" />
+  <String Id="WixUIIgnore" Value="Abaikan" />
+  <String Id="WixUINext" Value="Seterusnya" />
+  <String Id="WixUINo" Value="Tidak" />
+  <String Id="WixUIOK" Value="OK" />
+  <String Id="WixUIPrint" Value="Cetak" />
+  <String Id="WixUIRetry" Value="Cuba lagi" />
+  <String Id="WixUIYes" Value="Ya" />
+</WixLocalization>

@@ -55,11 +55,18 @@ namespace CreateMsiFromFolder
         {
             // Input parameters
             string strWixProjectFile = "";
+            string strBundleProject = null;
+            string strSolutionFile = null;
             string strStartupProject = "";
             string strWxsFile = "";
             string strReleaseDir = Environment.CurrentDirectory;
             string strOutputDir = Directory.GetParent(strReleaseDir).FullName;
             string strLicenseFileName = "license.rtf";
+            string strProductName = null;
+            string strApplicationNameOverride = null;
+            string strCompanyNameOverride = null;
+            string strVersionOverride = null;
+            var oLocalizedLicenses = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             string strApplicationName = "MyApplication";
             string strCompanyName = "GNU";
             string strVersion = "1.0.0.0";
@@ -99,15 +106,29 @@ namespace CreateMsiFromFolder
                             strWixProjectFile = astrArgs[++i];
                         }
                         break;
+                    case "--solution":
+                        if (i + 1 >= astrArgs.Length || astrArgs[i + 1].StartsWith("--", StringComparison.Ordinal))
+                        {
+                            Console.Error.WriteLine("Use --solution <path to an existing .sln>.");
+                            Environment.ExitCode = 1;
+                            return;
+                        }
+                        strSolutionFile = astrArgs[++i];
+                        break;
+                    case "--bundleproject":
+                    case "--bundleproj":
+                        if (i + 1 >= astrArgs.Length || astrArgs[i + 1].StartsWith("--", StringComparison.Ordinal))
+                        {
+                            Console.Error.WriteLine("Use --bundleproject <name or path to a .vcxproj>.");
+                            Environment.ExitCode = 1;
+                            return;
+                        }
+                        strBundleProject = astrArgs[++i];
+                        break;
                     case "--startupproj":
                         if (i+1 < astrArgs.Length)
                         {
                             strStartupProject = astrArgs[++i];
-                            if (strWixProjectFile.Equals(""))
-                            {
-                                strWixProjectFile =
-                                    Path.GetFileNameWithoutExtension(strStartupProject) + ".Setup.wixproj";
-                            }
                         }
                         break;
                     case "--wxsfile":
@@ -119,7 +140,7 @@ namespace CreateMsiFromFolder
                     case "--releasedir":
                         if (i + 1 < astrArgs.Length)
                         {
-                            strReleaseDir = astrArgs[++i];
+                            strReleaseDir = Path.GetFullPath(astrArgs[++i]);
                             // Extract metadata from one of the .NET executables in the release directory
                             var strExeFile2 = Directory.GetFiles(strReleaseDir, "*.exe").FirstOrDefault();
                             if (strExeFile2 == null)
@@ -140,11 +161,6 @@ namespace CreateMsiFromFolder
                                     .Replace("\\net8.0-windows", "");
                                 strStartupProject = strStartupProject.Substring(strStartupProject.LastIndexOf("\\") + 1);
 
-                                if (strWixProjectFile.Equals(""))
-                                {
-                                    strWixProjectFile =
-                                        Path.GetFileNameWithoutExtension(strStartupProject) + ".Setup.wixproj";
-                                }
                             }
                         }
                         break;
@@ -167,16 +183,32 @@ namespace CreateMsiFromFolder
                             strLicenseFileName = astrArgs[++i];
                         }
                         break;
+                    case "--localizedlicense":
+                        if (i + 2 >= astrArgs.Length || astrArgs[i + 1].StartsWith("--") || astrArgs[i + 2].StartsWith("--"))
+                        {
+                            Console.Error.WriteLine("Use --localizedlicense <culture> <RTF path>.");
+                            Environment.ExitCode = 1;
+                            return;
+                        }
+                        string strLicenseCulture = astrArgs[++i];
+                        oLocalizedLicenses[strLicenseCulture] = Path.GetFullPath(astrArgs[++i]);
+                        break;
+                    case "--productname":
+                        if (i + 1 < astrArgs.Length)
+                        {
+                            strProductName = astrArgs[++i];
+                        }
+                        break;
                     case "--applicationname":
                         if (i + 1 < astrArgs.Length)
                         {
-                            strApplicationName = astrArgs[++i];
+                            strApplicationNameOverride = astrArgs[++i];
                         }
                         break;
                     case "--companyname":
                         if (i + 1 < astrArgs.Length)
                         {
-                            strCompanyName = astrArgs[++i];
+                            strCompanyNameOverride = astrArgs[++i];
                         }
                         break;
                     case "--guid":
@@ -188,7 +220,7 @@ namespace CreateMsiFromFolder
                     case "--version":
                         if (i + 1 < astrArgs.Length)
                         {
-                            strVersion = astrArgs[++i];
+                            strVersionOverride = astrArgs[++i];
                         }
                         break;
                     case "--versioning":
@@ -226,106 +258,80 @@ namespace CreateMsiFromFolder
                         System.Console.WriteLine();
                         WriteWrappedText(
                             "CreateMsiFromFolder  --releasedir . --outputdir ..\\..\\..\\CreateMsiFromFolder.Setup --wixproj CreateMsiFromFolder.Setup.wixproj --startupproj CreateMsiFromFolder.csproj  --wxsfile Product.wxs --licencefile license.rtf --applicationname CreateMsiFromFolder --skippdb yes");
+                        WriteWrappedText("Optional: --productname <display name> --companyname <company name>");
+                        WriteWrappedText("Optional: --bundleproject <name or path to a .vcxproj>. By default, the bundle directory and project names are the MSI directory and project names with .Bundle appended.");
+                        WriteWrappedText("Optional: --solution <path to an existing .sln>. The default search starts in the startup project directory, then checks its parent.");
+                        WriteWrappedText("Repeat --localizedlicense <culture> <RTF path> for each translated license. For example: --localizedlicense de-DE license.de.rtf --localizedlicense ja-JP license.ja.rtf");
                         System.Console.ReadKey();
 
                         return;
                 }
             }
 
-            // Validate license file
-            if (!File.Exists(Path.Combine(strReleaseDir, strLicenseFileName)))
+            // Explicit metadata overrides the release executable's metadata in any argument order.
+            strApplicationName = strApplicationNameOverride ?? strApplicationName;
+            strCompanyName = strCompanyNameOverride ?? strCompanyName;
+            strVersion = strVersionOverride ?? strVersion;
+            strProductName = strProductName ?? strApplicationName;
+
+            if (string.IsNullOrEmpty(Path.GetExtension(strStartupProject)))
             {
-                Console.WriteLine("License file not found at: " + Path.Combine(strReleaseDir, strLicenseFileName));
+                strStartupProject = (string.IsNullOrEmpty(strStartupProject) ? strApplicationName : strStartupProject) + ".csproj";
+            }
+            string strStartupName = Path.GetFileNameWithoutExtension(strStartupProject);
+            if (string.IsNullOrEmpty(strWixProjectFile) || strWixProjectFile == ".Setup.wixproj")
+            {
+                strWixProjectFile = strStartupName + ".Setup.wixproj";
+            }
+            if (string.IsNullOrEmpty(strWxsFile))
+            {
+                strWxsFile = strStartupName + ".wxs";
+            }
+            if (string.IsNullOrEmpty(strUpgradeCodeGuid))
+            {
+                strUpgradeCodeGuid = Guid.NewGuid().ToString("D").ToUpperInvariant();
+            }
+
+            string strDefaultLicense = Path.Combine(strReleaseDir, strLicenseFileName);
+            if (!File.Exists(strDefaultLicense) && !oLocalizedLicenses.ContainsKey("en-US")
+                && !File.Exists(Path.Combine(strOutputDir, "Licenses", "en-US.rtf")))
+            {
+                Console.Error.WriteLine("License file not found at: " + strDefaultLicense);
+                Environment.ExitCode = 1;
                 return;
             }
 
-            // Create output directory
-            Directory.CreateDirectory(strOutputDir);
-
-            if (!File.Exists(Path.Combine(strOutputDir, strWixProjectFile)))
+            try
             {
-                WriteWrappedText("Warning: Wix Project file was missing: " + Path.Combine(strOutputDir, strWixProjectFile));
-                WriteWrappedText("Warning: you may need to adapt the solution configurations, so Setup project builds in x86 configuration");
-                System.Console.WriteLine();
-                string strWixProjFileContent = @"<Project Sdk=""WixToolset.Sdk/4.0.5"" ToolsVersion=""4.0"">" + Environment.NewLine +
-                    "  <PropertyGroup>" +                                                                       Environment.NewLine +
-                    "    <OutputType>Package</OutputType>" +                                                    Environment.NewLine +
-                    "    <OutputName>"+Path.GetFileNameWithoutExtension(strWixProjectFile) +"</OutputName>" +   Environment.NewLine +
-                    "    <PlatformTarget>x86</PlatformTarget>" +                                                Environment.NewLine +
-                    "  </PropertyGroup>" +                                                                      Environment.NewLine +
-                    "  <ItemGroup>" +                                                                           Environment.NewLine +
-                    "    <PackageReference Include=\"WixToolset.UI.wixext\" Version=\"4.0.5\" />" +             Environment.NewLine +
-                    "  </ItemGroup>" +                                                                          Environment.NewLine +
-                    "  <ItemGroup>" +                                                                           Environment.NewLine +
-                    "    <ProjectReference Include=\"..\\" +                                                    
-                        strStartupProject.Substring(0,strStartupProject.LastIndexOf('.')) + "\\" +              
-                        strStartupProject + "\" />" +                                                           Environment.NewLine +
-                    "  </ItemGroup>" +                                                                          Environment.NewLine +
-                    "</Project>";
+                string strSetupDirectory = Path.GetFullPath(strOutputDir);
+                string strStartupPath = Path.GetFullPath(Path.Combine(strSetupDirectory,
+                    SetupProjectGenerator.ResolveProjectReference(strSetupDirectory, strStartupProject)));
+                string strSolutionPath = SetupSolutionUpdater.FindSolution(strSolutionFile, Path.GetDirectoryName(strStartupPath));
 
-                File.WriteAllText(Path.Combine(strOutputDir, strWixProjectFile), strWixProjFileContent, System.Text.Encoding.UTF8);
+                // Create missing template files
+                SetupProjectGenerator.CreateMissingFiles(
+                    strSetupDirectory, strWixProjectFile, strWxsFile, strStartupProject,
+                    strProductName, strApplicationName, strCompanyName, strVersion, strUpgradeCodeGuid,
+                    strDefaultLicense, oLocalizedLicenses);
+
+                // Populate the payload only after the setup sources have been initialized.
+                GenerateWxsFileContent(Path.Combine(strOutputDir, strWxsFile), strReleaseDir, strStartupName, bSkipPdb, strVersion);
+
+                // Create also the bundle project (Setup.exe)
+                string strBundlePath = SetupProjectGenerator.CreateBundleProject(
+                    strSetupDirectory, strWixProjectFile, strBundleProject, strProductName);
+                if (strSolutionPath != null)
+                    SetupSolutionUpdater.AddMissingProjects(strSolutionPath,
+                        Path.Combine(strSetupDirectory, strWixProjectFile), strBundlePath);
             }
-
-            if (strWxsFile.Equals(""))
+            catch (Exception oException) when (oException is IOException || oException is UnauthorizedAccessException
+                || oException is ArgumentException || oException is XmlException || oException is InvalidOperationException)
             {
-                strWxsFile = strStartupProject.Substring(0, strStartupProject.LastIndexOf('.')) + ".wxs";
+                Console.Error.WriteLine(oException.Message);
+                Environment.ExitCode = 1;
             }
-
-            if (!File.Exists(Path.Combine(strOutputDir, strWxsFile)))
-            {
-                if (string.IsNullOrEmpty(strUpgradeCodeGuid))
-                {
-                    strUpgradeCodeGuid = Guid.NewGuid().ToString().ToUpper();
-                };
-
-                string strWxsFileContentInitial = "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n" +
-                    "<Wix xmlns=\"http://wixtoolset.org/schemas/v4/wxs\"\r\n"+
-                    "     xmlns:ui=\"http://wixtoolset.org/schemas/v4/wxs/ui\">\r\n" +
-                    "\t<Package Name=\""+strApplicationName+"\"\r\n" +
-                    "\t\t   Language=\"1033\"\r\n" +
-                    "\t\t   Version=\""+ strVersion + "\"\r\n" +
-                    "\t\t   Manufacturer=\""+ strCompanyName + "\"\r\n" +
-                    "\t\t   UpgradeCode=\""+ strUpgradeCodeGuid +"\"\r\n" +
-                    "\t\t   Scope=\"perMachine\">\r\n" +
-                    "\t<MajorUpgrade DowngradeErrorMessage=\"A newer version of "+ SplitCamelCase(strApplicationName) + " has already been installed.\" />\r\n" +
-                    "\t<MediaTemplate EmbedCab=\"yes\" />\r\n\r\n" +
-                    "\t<Directory Id=\"TARGETDIR\" Name=\"SourceDir\">\r\n" +
-                    "\t  <Directory Id=\"ProgramFilesFolder\">\r\n" +
-                    "\t\t<Directory Id=\"PublisherFolder\" Name=\""+ MakeId(strCompanyName) + "\">\r\n" +
-                    "\t\t  <Directory Id=\"INSTALLFOLDER\" Name=\"" + MakeId(strApplicationName) + "\" />\r\n" +
-                    "\t\t</Directory>\r\n" +
-                    "\t  </Directory>\r\n\r\n" +
-                    "\t</Directory>\r\n\r\n" +
-                    "\t<StandardDirectory Id=\"ProgramMenuFolder\">\r\n"+
-                    "\t  <Directory Id=\"WindowsMenuFolder\" Name=\""+ strApplicationName + "\" />\r\n" +
-                    "\t</StandardDirectory>\r\n"+
-                    "\t<StandardDirectory Id=\"DesktopFolder\" />"+
-                    "\t<WixVariable Id=\"WixUILicenseRtf\"\r\n" +
-                    "\t  Value=\"$(var."+ strApplicationName + ".TargetDir)"+strLicenseFileName+"\" />\r\n" +
-                    "\t<ui:WixUI Id=\"WixUI_InstallDir\"\r\n" +
-                    "\t  InstallDirectory=\"INSTALLFOLDER\" />\r\n" +
-                    "\t<!-- Alternative with feature selection: <ui:WixUI Id=\"WixUI_FeatureTree\" /> -->\r\n" +
-                    "\t<DirectoryRef Id=\"INSTALLFOLDER\">\r\n" +
-                    "\t</DirectoryRef>\r\n\r\n" +
-                    "\t<DirectoryRef Id=\"WindowsMenuFolder\">\r\n" +
-                    "\t  <Component Id=\"WindowsMenuShortcuts\" Guid=\"" + Guid.NewGuid().ToString().ToUpper()+"\">\r\n"+
-                    "\t    <RemoveFolder Id=\"RemoveWindowsMenuFolder\" Directory=\"WindowsMenuFolder\" On=\"uninstall\" />\r\n"+
-                    "\t    <RegistryValue Root=\"HKCU\" Key=\"Software\\"+MakeId(strCompanyName)+"\\"+MakeId(strApplicationName)+"\" Name=\"Installed\" Type=\"integer\" Value=\"1\" KeyPath=\"yes\" />\r\n"+
-                    "\t  </Component>\r\n"+
-                    "\t</DirectoryRef>\r\n"+
-                    "\t<Feature Id=\""+MakeId(strApplicationName)+"\" Title=\"" + SplitCamelCase(strApplicationName) + "\" Level=\"1\" AllowAdvertise=\"no\" AllowAbsent=\"no\" ConfigurableDirectory=\"INSTALLFOLDER\">\r\n" +
-                    "\t  <ComponentRef Id=\"WindowsMenuShortcuts\" />\r\n" +
-                    "\t</Feature>\r\n" +
-                    "\t</Package>\r\n" +
-                    "</Wix>";
-
-                File.WriteAllText(Path.Combine(strOutputDir, strWxsFile), strWxsFileContentInitial, System.Text.Encoding.UTF8);
-            }
-
-
-            // Generate .wxs file content
-            GenerateWxsFileContent(Path.Combine(strOutputDir, strWxsFile), strReleaseDir, strApplicationName, strCompanyName, strStartupProject, bSkipPdb, strVersion);
         }
+
 
         //===================================================================================================
         /// <summary>
@@ -595,7 +601,7 @@ namespace CreateMsiFromFolder
                     }
 
                 }
-                catch (BadImageFormatException oEx)
+                catch (BadImageFormatException)
                 {
                     // Native apphosts are not managed assemblies, but may still
                     // contain Windows version-resource metadata.
@@ -657,13 +663,13 @@ namespace CreateMsiFromFolder
         /// <param name="strPath">Path relative to project folder</param>
         /// <returns>Stripped and modified path</returns>
         //===================================================================================================
-        static string MakeId(string strPath)
+        public static string MakeId(string strPath)
         {
             return strPath
-                .Replace("\\", "_")
-                .Replace("/", "_")
+                .Replace('\\', '_')
+                .Replace('/', '_')
                 .Replace(" ", "")
-                .Replace(".","_")
+                .Replace('.','_')
                 .Replace("-","");
         }
 
@@ -673,17 +679,13 @@ namespace CreateMsiFromFolder
         /// </summary>
         /// <param name="strWxsPath">Path of the Wxs file</param>
         /// <param name="strReleaseDir">Release directory</param>
-        /// <param name="strAppName">The name of the app to package</param>
-        /// <param name="strCompanyName">The name of the company</param>
-        /// <param name="strStartupProjectName">The name of the startup project file</param>
+        /// <param name="strStartupProjectName">Startup project name without the file extension</param>
         /// <param name="bSkipPdb">Indication, if PDB files should not be packaged</param>
         /// <param name="strVersion">The version to set in the package</param>
         //===================================================================================================
         static void GenerateWxsFileContent(
             string strWxsPath, 
             string strReleaseDir, 
-            string strAppName, 
-            string strCompanyName, 
             string strStartupProjectName, 
             bool bSkipPdb, 
             string strVersion
@@ -696,6 +698,14 @@ namespace CreateMsiFromFolder
             string strOriginalDocument = oWxs.Root.ToString();
 
             oWxs.XPathSelectElement("/w:Wix/w:Package", oNameSpaces).SetAttributeValue("Version", strVersion);
+            XElement oDirectoryRef = oWxs.XPathSelectElement("/w:Wix/w:Package/w:DirectoryRef[@Id='INSTALLFOLDER']", oNameSpaces);
+
+            if (oDirectoryRef == null)
+            {
+                throw new XmlException("Could not find the WiX INSTALLFOLDER directory reference.");
+            }
+
+            XNamespace oNamespace = oDirectoryRef.Name.Namespace;
 
             foreach (string strFile in CollectFiles(strReleaseDir, null))
             {
@@ -705,8 +715,13 @@ namespace CreateMsiFromFolder
                     continue;
                 };
 
-                string strId = MakeId(strFile).Replace(strAppName+"_resources_dll","resources_dll");
-                XElement oElement = oWxs.XPathSelectElement("/w:Wix/w:Package/w:DirectoryRef[@Id='INSTALLFOLDER']/w:Component/w:File[@Source='$(var."+ strAppName + ".TargetDir)" + strFile + "']", oNameSpaces);
+                string strId = MakeId(strFile).Replace(strStartupProjectName + "_resources_dll", "resources_dll");
+                string strSource = "$(var." + strStartupProjectName + ".TargetDir)" + strFile;
+
+                XElement oElement = oDirectoryRef.Elements(oNamespace + "Component")
+                    .Elements(oNamespace + "File")
+                    .FirstOrDefault(o => (string)o.Attribute("Source") == strSource);
+
                 if (oElement != null)
                 {
                     if (oElement.Attribute("Id") == null)
@@ -720,32 +735,25 @@ namespace CreateMsiFromFolder
                     XElement oComponentElement = oWxs.XPathSelectElement("/w:Wix/w:Package/w:DirectoryRef[@Id='INSTALLFOLDER']/w:Component[@Id='"+strDirId+"']", oNameSpaces);
                     if (oComponentElement == null)
                     {
-                        XElement oDirElement = oWxs.XPathSelectElement("/w:Wix/w:Package/w:DirectoryRef[@Id='INSTALLFOLDER']", oNameSpaces);
-                        if (oDirElement == null)
-                        {
-                            System.Console.WriteLine("'Couldn't find /Wix/Package/DirectoryRef[@Id='INSTALLFOLDER']", oNameSpaces);
-                            return;
-                        }
-
                         if (!string.IsNullOrEmpty(strDir))
                         {
-                            oDirElement.Add(
-                                oComponentElement = new XElement(oDirElement.Name.Namespace + "Component",
+                            oDirectoryRef.Add(
+                                oComponentElement = new XElement(oNamespace + "Component",
                                     new XAttribute("Id", strDirId),
                                     new XAttribute("Guid", Guid.NewGuid().ToString().ToUpper()),    
                                     new XAttribute("Subdirectory", strDir)
                                 ));
                         } else
                         {
-                            oDirElement.Add(
-                                oComponentElement = new XElement(oDirElement.Name.Namespace + "Component",
+                            oDirectoryRef.Add(
+                                oComponentElement = new XElement(oNamespace + "Component",
                                     new XAttribute("Id", strDirId),
                                     new XAttribute("Guid", Guid.NewGuid().ToString().ToUpper())
                                 ));
                         }
 
                         // Add the component also to feature
-                        XElement oFeatureElement = oWxs.XPathSelectElement("/w:Wix/w:Package/w:Feature/w:ComponentRef[Id='"+strDirId+"']",oNameSpaces);
+                        XElement oFeatureElement = oWxs.XPathSelectElement("/w:Wix/w:Package/w:Feature/w:ComponentRef[@Id='"+strDirId+"']",oNameSpaces);
                         if (oFeatureElement == null)
                         {
                             oFeatureElement = oWxs.XPathSelectElement("/w:Wix/w:Package/w:Feature",oNameSpaces);
@@ -760,7 +768,7 @@ namespace CreateMsiFromFolder
                         XElement oFileElement =
                         new XElement(oComponentElement.Name.Namespace + "File",
                             new XAttribute("Id", strId),
-                            new XAttribute("Source", "$(var." + strStartupProjectName.Substring(0, strStartupProjectName.LastIndexOf('.')) + ".TargetDir)" + strFile));
+                            new XAttribute("Source", strSource));
 
 
                         XElement oComponentElement2 = oWxs.XPathSelectElement("/w:Wix/w:Package/w:DirectoryRef[@Id='WindowsMenuFolder']/w:Component[@Id='WindowsMenuShortcuts']", oNameSpaces);
@@ -811,7 +819,7 @@ namespace CreateMsiFromFolder
                         oComponentElement.Add(
                             new XElement(oComponentElement.Name.Namespace + "File",
                                 new XAttribute("Id", strId),
-                                new XAttribute("Source", "$(var." + strStartupProjectName.Substring(0, strStartupProjectName.LastIndexOf('.')) + ".TargetDir)" + strFile)
+                                new XAttribute("Source", strSource)
                             ));
                     }
                 }
@@ -831,7 +839,7 @@ namespace CreateMsiFromFolder
         /// <param name="input"></param>
         /// <returns>Camelcase split to single words</returns>
         //===================================================================================================
-        static string SplitCamelCase(string strCamelCaseInput)
+        public static string SplitCamelCase(string strCamelCaseInput)
         {
             string[] astrParts = strCamelCaseInput.Split('_');
 
@@ -873,7 +881,10 @@ namespace CreateMsiFromFolder
         /// <param name="strApp">App to start</param>
         /// <param name="strParameters">the command line arguments</param>
         //===================================================================================================
-        static void Execute(string strApp, string strParameters)
+        static void Execute(
+            string strApp,
+            string strParameters
+            )
         {
             System.Console.WriteLine(strApp + " " + strParameters);
 

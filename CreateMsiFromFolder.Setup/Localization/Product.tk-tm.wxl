@@ -1,0 +1,184 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="tk-TM" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Gurna" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ygtyýarnamanyň şertlerini kabul edýärin" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Ygtyýarnama şertnamasy" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="BrowseDlgComboLabel" Value="Şu ýerde gözle:" />
+  <String Id="BrowseDlgDescription" Value="Başga bukjany saýlaň" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Täze bukja dörediň" />
+  <String Id="BrowseDlgPathLabel" Value="Bukjanyň ady:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Başga bukjany saýlaň" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Bir dereje ýokary geçiň" />
+  <String Id="CancelDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="CancelDlgText" Value="Gurnamany ýatyrmak isleýärsiňizmi?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="CustomizeDlgBrowse" Value="Gözle" />
+  <String Id="CustomizeDlgDescription" Value="Gurnaljak bölekleri saýlaň." />
+  <String Id="CustomizeDlgDiskCost" Value="Zerur disk ýeri" />
+  <String Id="CustomizeDlgLocationLabel" Value="Ýerleşýän ýeri:" />
+  <String Id="CustomizeDlgReset" Value="Täzeden sazla" />
+  <String Id="CustomizeDlgText" Value="Her bölegiň gurnalyş usulyny saýlamak üçin nyşanlary ulanyň." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Gurnamany sazlaň" />
+  <String Id="CustomizeDlgTree" Value="Bölekleri saýlaň" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="DiskCostDlgDescription" Value="Zerur disk ýeri" />
+  <String Id="DiskCostDlgText" Value="Bellenen disklerde ýer ýeterlik däl. Ýer boşadyň, azrak bölek ýa-da başga disk saýlaň." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Zerur disk ýeri" />
+  <String Id="DowngradeError" Value="[ProductName] programmasynyň has täze wersiýasy eýýäm gurnalan." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="ExitDialog_Title" Value="[ProductName] gurnamak" />
+  <String Id="ExitDialogDescription" Value="Kömekçini ýapmak üçin «Tamamla» saýlaň." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Tamamlandy" />
+  <String Id="FatalError_Title" Value="[ProductName] gurnamak" />
+  <String Id="FatalErrorDescription2" Value="Kömekçini ýapmak üçin «Tamamla» saýlaň." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Amal başa barmady" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="FeaturesDlgChange" Value="Üýtget" />
+  <String Id="FeaturesDlgDescription" Value="Gurnaljak bölekleri saýlaň." />
+  <String Id="FeaturesDlgInstall" Value="Gurna" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Bölekleri saýlaň" />
+  <String Id="FeaturesDlgTree" Value="Bölekleri saýlaň" />
+  <String Id="FilesInUse_Title" Value="[ProductName] gurnamak" />
+  <String Id="FilesInUseExit" Value="Ýap" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="InstallDirDlgChange" Value="Üýtget…" />
+  <String Id="InstallDirDlgDescription" Value="Şu bukja üçin «Indiki», başga bukja saýlamak üçin «Üýtget» düwmesine basyň." />
+  <String Id="InstallDirDlgFolderLabel" Value="Gurnama bukjasy" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Gurnama bukjasy" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="InstallScopeDlgChange" Value="Üýtget…" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Gurnama bukjasy" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Ähli ulanyjylar üçin" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Diňe meniň üçin" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Gurnama görnüşi" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="InvalidDirDlgText" Value="Ýerli diskdäki bukjany saýlaň." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="LicenseAgreementDlgDescription" Value="Ygtyýarnama şertnamasyny üns bilen okaň." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ygtyýarnamanyň şertlerini kabul edýärin" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Ygtyýarnama şertnamasy" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Üýtget" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Gurnalan bölekleri üýtgediň." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Gurnalan bölekleri üýtgediň." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Häzirki gurnama üçin amaly saýlaň." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Aýyr" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Aýyr" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Enjamdan [ProductName] programmasyny aýryň." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Düzet" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Düzet" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Ýiten ýa-da zaýalanan faýllary dikeldiň." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Tehniki hyzmat" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Tehniki hyzmat" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] gurnamak" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="OutOfDiskDlgDescription" Value="Bellenen disklerde ýer ýeterlik däl. Ýer boşadyň, azrak bölek ýa-da başga disk saýlaň." />
+  <String Id="OutOfDiskDlgText" Value="Bellenen disklerde ýer ýeterlik däl. Ýer boşadyň, azrak bölek ýa-da başga disk saýlaň." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Zerur disk ýeri" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Zerur disk ýeri" />
+  <String Id="OutOfRbDiskDlgText" Value="Bellenen disklerde ýer ýeterlik däl. Ýer boşadyň, azrak bölek ýa-da başga disk saýlaň." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Zerur disk ýeri" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="PrepareDlgDescription" Value="Gurnama taýýarlanýar." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] gurnamasyna hoş geldiňiz" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1090. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="ProgressDlgProgressBar" Value="Gurnamanyň gidişi" />
+  <String Id="ProgressDlgStatusLabel" Value="Ýagdaýy" />
+  <String Id="ProgressDlgTextInstalling" Value="Gurnamanyň gidişi" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Gurnamanyň gidişi" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="ResumeDlgDescription" Value="Başlamak üçin gurnama düwmesini saýlaň." />
+  <String Id="ResumeDlgInstall" Value="Gurna" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] gurnamak" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Doly" />
+  <String Id="SetupTypeDlgCustomButton" Value="Ýörite" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Gurnama görnüşi" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Adaty" />
+  <String Id="ShortcutName" Value="Bukjadan MSI dörediň" />
+  <String Id="UITextMenuAbsent" Value="Bu bölegi gurnama" />
+  <String Id="UITextMenuAdvertise" Value="Bölegi gerek bolanda gurna" />
+  <String Id="UITextMenuAllCD" Value="Bölegi CD-den işlet" />
+  <String Id="UITextMenuAllLocal" Value="Bölegi we kiçi böleklerini ýerli diske gurna" />
+  <String Id="UITextMenuAllNetwork" Value="Bölegi ulgamdan işlet" />
+  <String Id="UITextMenuCD" Value="Bölegi CD-den işlet" />
+  <String Id="UITextMenuLocal" Value="Bölegi ýerli diske gurna" />
+  <String Id="UITextMenuNetwork" Value="Bölegi ulgamdan işlet" />
+  <String Id="UITextNewFolder" Value="Bukja|Täze bukja" />
+  <String Id="UITextSelAbsentAbsent" Value="Bu bölegi gurnama" />
+  <String Id="UITextSelAbsentAdvertise" Value="Bölegi gerek bolanda gurna" />
+  <String Id="UITextSelAbsentCD" Value="Bölegi CD-den işlet" />
+  <String Id="UITextSelAbsentLocal" Value="Bölegi ýerli diske gurna" />
+  <String Id="UITextSelAbsentNetwork" Value="Bölegi ulgamdan işlet" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Bu bölegi gurnama" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Bölegi gerek bolanda gurna" />
+  <String Id="UITextSelAdvertiseCD" Value="Bölegi CD-den işlet" />
+  <String Id="UITextSelAdvertiseLocal" Value="Bölegi ýerli diske gurna" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Bölegi ulgamdan işlet" />
+  <String Id="UITextSelCDAbsent" Value="Bu bölegi gurnama" />
+  <String Id="UITextSelCDAdvertise" Value="Bölegi gerek bolanda gurna" />
+  <String Id="UITextSelCDCD" Value="Bölegi CD-den işlet" />
+  <String Id="UITextSelCDLocal" Value="Bölegi ýerli diske gurna" />
+  <String Id="UITextSelChildCostNeg" Value="Bu bölek [1] ýer boşadýar." />
+  <String Id="UITextSelChildCostPos" Value="Bu bölege [1] ýer gerek." />
+  <String Id="UITextSelLocalAbsent" Value="Bu bölegi gurnama" />
+  <String Id="UITextSelLocalAdvertise" Value="Bölegi gerek bolanda gurna" />
+  <String Id="UITextSelLocalCD" Value="Bölegi CD-den işlet" />
+  <String Id="UITextSelLocalLocal" Value="Bölegi ýerli diske gurna" />
+  <String Id="UITextSelLocalNetwork" Value="Bölegi ulgamdan işlet" />
+  <String Id="UITextSelNetworkAbsent" Value="Bu bölegi gurnama" />
+  <String Id="UITextSelNetworkAdvertise" Value="Bölegi gerek bolanda gurna" />
+  <String Id="UITextSelNetworkLocal" Value="Bölegi ýerli diske gurna" />
+  <String Id="UITextSelNetworkNetwork" Value="Bölegi ulgamdan işlet" />
+  <String Id="UITextVolumeCostAvailable" Value="Boş ýer" />
+  <String Id="UITextVolumeCostDifference" Value="Tapawut" />
+  <String Id="UITextVolumeCostRequired" Value="Zerur ýer" />
+  <String Id="UITextVolumeCostSize" Value="Göwrüm" />
+  <String Id="UITextVolumeCostVolume" Value="Disk" />
+  <String Id="UserExit_Title" Value="[ProductName] gurnamak" />
+  <String Id="UserExitDescription2" Value="Kömekçini ýapmak üçin «Tamamla» saýlaň." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Ýatyr" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="VerifyReadyDlgChange" Value="Üýtget" />
+  <String Id="VerifyReadyDlgInstall" Value="Gurna" />
+  <String Id="VerifyReadyDlgInstallText" Value="Başlamak üçin gurnama düwmesini saýlaň." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] gurnamak" />
+  <String Id="VerifyReadyDlgRemove" Value="Aýyr" />
+  <String Id="VerifyReadyDlgRepair" Value="Düzet" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="WaitForCostingDlgReturn" Value="Yza" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="WelcomeDlgDescription" Value="Bu kömekçi [ProductName] programmasyny gurar. Dowam etmek üçin «Indiki» saýlaň." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] gurnamasyna hoş geldiňiz" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] gurnamak" />
+  <String Id="WixUIBack" Value="Yza" />
+  <String Id="WixUICancel" Value="Ýatyr" />
+  <String Id="WixUIFinish" Value="Tamamla" />
+  <String Id="WixUIIgnore" Value="Geçir" />
+  <String Id="WixUINext" Value="Indiki" />
+  <String Id="WixUINo" Value="Ýok" />
+  <String Id="WixUIOK" Value="Bolýar" />
+  <String Id="WixUIPrint" Value="Çap et" />
+  <String Id="WixUIRetry" Value="Gaýtadan synanyş" />
+  <String Id="WixUIYes" Value="Hawa" />
+  <String Id="WaitForCostingDlgText" Value="Zerur disk ýeri hasaplanýar…" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] üýtgedilýär" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] üýtgedilýär" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] bejerilýär" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] bejerilýär" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] aýrylýar" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] aýrylýar" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] täzelenýär" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] täzelenýär" />
+  <String Id="VerifyReadyDlgChangeText" Value="Üýtgeşmeleri ulanmak üçin «Üýtget» saýlaň." />
+  <String Id="VerifyReadyDlgRepairText" Value="Dowam etmek üçin bejeriş düwmesini saýlaň." />
+  <String Id="VerifyReadyDlgRemoveText" Value="Dowam etmek üçin aýyrmak düwmesini saýlaň." />
+  <String Id="FatalErrorDescription1" Value="Gurnama säwlik sebäpli saklandy. Gaýtadan synanyşmak üçin kömekçini işe giriziň." />
+</WixLocalization>

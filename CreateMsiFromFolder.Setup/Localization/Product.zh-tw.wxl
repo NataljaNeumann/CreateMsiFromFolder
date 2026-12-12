@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="zh-TW">
+  <String Id="ProductLanguage" Value="1028" />
+  <String Id="ProductCodepage" Value="950" />
+  <String Id="DowngradeError" Value="已安裝較新版本的 [ProductName]。" />
+  <String Id="ShortcutName" Value="從資料夾建立 MSI" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

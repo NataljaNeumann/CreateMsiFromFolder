@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="th-TH">
+  <String Id="ProductLanguage" Value="1054" />
+  <String Id="ProductCodepage" Value="874" />
+  <String Id="DowngradeError" Value="มีการติดตั้ง [ProductName] เวอร์ชันใหม่กว่าไว้แล้ว" />
+  <String Id="ShortcutName" Value="สร้าง MSI จากโฟลเดอร์" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

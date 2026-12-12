@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sk-SK">
+  <String Id="ProductLanguage" Value="1051" />
+  <String Id="ProductCodepage" Value="1250" />
+  <String Id="DowngradeError" Value="Novšia verzia programu [ProductName] je už nainštalovaná." />
+  <String Id="ShortcutName" Value="Vytvoriť MSI z priečinka" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

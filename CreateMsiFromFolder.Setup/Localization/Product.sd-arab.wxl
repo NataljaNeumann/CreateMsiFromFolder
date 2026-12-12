@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sd-Arab" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="واڌو سيٽنگون" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="سڀني استعمال ڪندڙن لاءِ" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="رڳو مون لاءِ" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="تنصيب ڪريو" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="مان لائسنس جا شرط قبول ڪريان ٿو" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}لائسنس جو معاهدو" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="BrowseDlgComboLabel" Value="هتي ڳوليو:" />
+  <String Id="BrowseDlgDescription" Value="فائلن لاءِ فولڊر چونڊيو." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="نئون فولڊر ٺاهيو" />
+  <String Id="BrowseDlgPathLabel" Value="فولڊر جو نالو:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}ٻيو فولڊر چونڊيو" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="هڪ درجو مٿي وڃو" />
+  <String Id="CancelDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="CancelDlgText" Value="ڇا توهان تنصيب رد ڪرڻ چاهيو ٿا؟" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="CustomizeDlgBrowse" Value="ڳوليو" />
+  <String Id="CustomizeDlgDescription" Value="جزا ۽ انهن جي انسٽاليشن جو طريقو چونڊيو." />
+  <String Id="CustomizeDlgDiskCost" Value="ڊسڪ جي جاءِ" />
+  <String Id="CustomizeDlgLocationLabel" Value="جاءِ:" />
+  <String Id="CustomizeDlgReset" Value="ٻيهر ترتيب" />
+  <String Id="CustomizeDlgText" Value="هر جزو جي انسٽاليشن لاءِ فهرست جون نشانيون استعمال ڪريو." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}انسٽاليشن ترتيب ڏيو" />
+  <String Id="CustomizeDlgTree" Value="دستياب جزا" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="DiskCostDlgDescription" Value="چونڊيل جزن لاءِ ڊسڪ جي جاءِ" />
+  <String Id="DiskCostDlgText" Value="نشان لڳل ڊرائيوز ۾ جاءِ گهٽ آهي. جاءِ خالي ڪريو، گهٽ جزا چونڊيو يا ٻي ڊرائيو استعمال ڪريو." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}گهربل ڊسڪ جي جاءِ" />
+  <String Id="DowngradeError" Value="[ProductName] جو وڌيڪ نئون ورزن اڳ ۾ انسٽال ٿيل آهي." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="ExitDialog_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="ExitDialogDescription" Value="مددگار بند ڪرڻ لاءِ «پورو ڪريو» چونڊيو." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}مڪمل ٿيو" />
+  <String Id="FatalError_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="FatalErrorDescription1" Value="خرابي سبب انسٽاليشن رڪجي وئي. ٻيهر ڪوشش لاءِ انسٽالر هلايو." />
+  <String Id="FatalErrorDescription2" Value="مددگار بند ڪرڻ لاءِ «پورو ڪريو» چونڊيو." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}عمل ناڪام ٿيو" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="FeaturesDlgChange" Value="بدلايو" />
+  <String Id="FeaturesDlgDescription" Value="انسٽال ڪرڻ وارا جزا چونڊيو." />
+  <String Id="FeaturesDlgInstall" Value="تنصيب ڪريو" />
+  <String Id="FeaturesDlgItemDescription" Value="جزو جي وضاحت" />
+  <String Id="FeaturesDlgItemSize" Value="جزو جي ماپ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}جزا چونڊيو" />
+  <String Id="FeaturesDlgTree" Value="دستياب جزا" />
+  <String Id="FilesInUse_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="FilesInUseDescription" Value="ٻيون ايپس اهي فائلون استعمال ڪن ٿيون جيڪي اپڊيٽ ٿيڻيون آهن." />
+  <String Id="FilesInUseExit" Value="بند ڪريو" />
+  <String Id="FilesInUseText" Value="فهرست ۾ ڏنل ايپس بند ڪريو ۽ «ٻيهر ڪوشش» چونڊيو." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}استعمال هيٺ فائلون" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="InstallDirDlgChange" Value="بدلايو…" />
+  <String Id="InstallDirDlgDescription" Value="هن فولڊر لاءِ «اڳيون» ۽ ٻئي فولڊر لاءِ «بدلايو» چونڊيو." />
+  <String Id="InstallDirDlgFolderLabel" Value="تنصيب جو فولڊر" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}تنصيب جو فولڊر" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="InstallScopeDlgChange" Value="بدلايو…" />
+  <String Id="InstallScopeDlgDescription" Value="چونڊيو ته ايپ ڪير استعمال ڪري سگهي ٿو." />
+  <String Id="InstallScopeDlgFolderLabel" Value="تنصيب جو فولڊر" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="سڀني استعمال ڪندڙن لاءِ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}سڀني استعمال ڪندڙن لاءِ" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="سڀني استعمال ڪندڙن لاءِ" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}رڳو مون لاءِ" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="رڳو مون لاءِ" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}استعمال ڪندڙ ۽ انسٽاليشن فولڊر" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="InvalidDirDlgText" Value="مقامي ڊرائيو تي فولڊر چونڊيو." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="LicenseAgreementDlgDescription" Value="لائسنس جو معاهدو ڌيان سان پڙهو." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="مان لائسنس جا شرط قبول ڪريان ٿو" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}لائسنس جو معاهدو" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="بدلايو" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="انسٽال ٿيل جزا بدلايو." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="ڪوبه جزو الڳ چونڊي نٿو سگهجي." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="انسٽال ٿيل جزا بدلايو." />
+  <String Id="MaintenanceTypeDlgDescription" Value="موجوده انسٽاليشن لاءِ عمل چونڊيو." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="هٽايو" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="هٽايو" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ڊوائيس مان [ProductName] هٽايو." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="مرمت ڪريو" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="مرمت ڪريو" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="گم ٿيل يا خراب فائلون ۽ سيٽنگون بحال ڪريو." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}سنڀال" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="توهان [ProductName] کي بدلائي، مرمت يا هٽائي سگهو ٿا. «اڳيون» چونڊيو." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] جي سار سنڀال" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="MsiRMFilesInUseDescription" Value="ٻيون ايپس اهي فائلون استعمال ڪن ٿيون جيڪي اپڊيٽ ٿيڻيون آهن." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="ايپس کليل رکو ۽ ڪمپيوٽر پوءِ ٻيهر شروع ڪريو." />
+  <String Id="MsiRMFilesInUseText" Value="ٻيون ايپس اهي فائلون استعمال ڪن ٿيون جيڪي اپڊيٽ ٿيڻيون آهن." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}استعمال هيٺ فائلون" />
+  <String Id="MsiRMFilesInUseUseRM" Value="ايپس بند ڪريو ۽ انسٽاليشن کان پوءِ ٻيهر کولڻ جي ڪوشش ڪريو." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="OutOfDiskDlgDescription" Value="ڊسڪ تي جاءِ ڪافي ناهي" />
+  <String Id="OutOfDiskDlgText" Value="نشان لڳل ڊرائيوز ۾ جاءِ گهٽ آهي. جاءِ خالي ڪريو، گهٽ جزا چونڊيو يا ٻي ڊرائيو استعمال ڪريو." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ڊسڪ تي جاءِ ڪافي ناهي" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ڊسڪ تي جاءِ ڪافي ناهي" />
+  <String Id="OutOfRbDiskDlgText" Value="نشان لڳل ڊرائيوز ۾ جاءِ گهٽ آهي. جاءِ خالي ڪريو، گهٽ جزا چونڊيو يا ٻي ڊرائيو استعمال ڪريو." />
+  <String Id="OutOfRbDiskDlgText2" Value="اڳئين حالت بحال ڪرڻ کي بند ڪري سگهو ٿا. انسٽاليشن رڪجي ته اڳئين حالت بحال نه ٿيندي. خطرو قبول ڪرڻ لاءِ «ها» چونڊيو." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ڊسڪ تي جاءِ ڪافي ناهي" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="PrepareDlgDescription" Value="انسٽاليشن تيار ٿي رهي آهي." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] جي انسٽاليشن ۾ ڀليڪار" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 31833. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="ProgressDlgProgressBar" Value="تنصيب جي اڳڀرائي" />
+  <String Id="ProgressDlgStatusLabel" Value="حالت" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] بدلجي رهيو آهي" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] انسٽال ٿي رهيو آهي" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] هٽايو پيو وڃي" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] جي مرمت ٿي رهي آهي" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] اپڊيٽ ٿي رهيو آهي" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] بدلجي رهيو آهي" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] انسٽال ٿي رهيو آهي" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] هٽايو پيو وڃي" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] جي مرمت ٿي رهي آهي" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] اپڊيٽ ٿي رهيو آهي" />
+  <String Id="ProgressTextInstallFiles" Value="فائلون نقل ٿي رهيون آهن" />
+  <String Id="ProgressTextRemoveFiles" Value="فائلون هٽايون پيون وڃن" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="ResumeDlgDescription" Value="جاري رکڻ لاءِ انسٽال ڪرڻ وارو بٽڻ چونڊيو." />
+  <String Id="ResumeDlgInstall" Value="تنصيب ڪريو" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] جي انسٽاليشن جاري رکو" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="SetupTypeDlgCompleteButton" Value="مڪمل" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="سڀ دستياب جزا انسٽال ڪريو." />
+  <String Id="SetupTypeDlgCompleteText" Value="سڀ دستياب جزا انسٽال ڪريو." />
+  <String Id="SetupTypeDlgCustomButton" Value="گهربل" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="گهربل جزا چونڊيو." />
+  <String Id="SetupTypeDlgCustomText" Value="گهربل جزا چونڊيو." />
+  <String Id="SetupTypeDlgDescription" Value="انسٽاليشن جو قسم چونڊيو." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}انسٽاليشن جو قسم" />
+  <String Id="SetupTypeDlgTypicalButton" Value="عام" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="عام جزا انسٽال ڪريو." />
+  <String Id="SetupTypeDlgTypicalText" Value="عام جزا انسٽال ڪريو." />
+  <String Id="ShortcutName" Value="فولڊر مان MSI ٺاهيو" />
+  <String Id="UITextMenuAbsent" Value="هي جزو انسٽال نه ڪريو" />
+  <String Id="UITextMenuAdvertise" Value="ضرورت وقت جزو انسٽال ڪريو" />
+  <String Id="UITextMenuAllCD" Value="جزو ۽ ذيلي جزا CD مان هلايو" />
+  <String Id="UITextMenuAllLocal" Value="جزو ۽ ذيلي جزا مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextMenuAllNetwork" Value="جزو ۽ ذيلي جزا نيٽ ورڪ تان هلايو" />
+  <String Id="UITextMenuCD" Value="جزو CD مان هلايو" />
+  <String Id="UITextMenuLocal" Value="جزو مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextMenuNetwork" Value="جزو نيٽ ورڪ تان هلايو" />
+  <String Id="UITextNewFolder" Value="فولڊر|نئون فولڊر" />
+  <String Id="UITextScriptInProgress" Value="انسٽاليشن جي ڄاڻ گڏ ٿي رهي آهي…" />
+  <String Id="UITextSelAbsentAbsent" Value="هي جزو انسٽال نه ڪريو" />
+  <String Id="UITextSelAbsentAdvertise" Value="ضرورت وقت جزو انسٽال ڪريو" />
+  <String Id="UITextSelAbsentCD" Value="جزو CD مان هلايو" />
+  <String Id="UITextSelAbsentLocal" Value="جزو مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextSelAbsentNetwork" Value="جزو نيٽ ورڪ تان هلايو" />
+  <String Id="UITextSelAdvertiseAbsent" Value="هي جزو انسٽال نه ڪريو" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="ضرورت وقت جزو انسٽال ڪريو" />
+  <String Id="UITextSelAdvertiseCD" Value="جزو CD مان هلايو" />
+  <String Id="UITextSelAdvertiseLocal" Value="جزو مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextSelAdvertiseNetwork" Value="جزو نيٽ ورڪ تان هلايو" />
+  <String Id="UITextSelCDAbsent" Value="هي جزو انسٽال نه ڪريو" />
+  <String Id="UITextSelCDAdvertise" Value="ضرورت وقت جزو انسٽال ڪريو" />
+  <String Id="UITextSelCDCD" Value="جزو CD مان هلايو" />
+  <String Id="UITextSelCDLocal" Value="جزو مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextSelChildCostNeg" Value="هي جزو [1] جاءِ خالي ڪري ٿو." />
+  <String Id="UITextSelChildCostPos" Value="هن جزو لاءِ [1] جاءِ گهرجي." />
+  <String Id="UITextSelCostPending" Value="جزو لاءِ گهربل جاءِ جو حساب ٿي رهيو آهي…" />
+  <String Id="UITextSelLocalAbsent" Value="هي جزو انسٽال نه ڪريو" />
+  <String Id="UITextSelLocalAdvertise" Value="ضرورت وقت جزو انسٽال ڪريو" />
+  <String Id="UITextSelLocalCD" Value="جزو CD مان هلايو" />
+  <String Id="UITextSelLocalLocal" Value="جزو مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextSelLocalNetwork" Value="جزو نيٽ ورڪ تان هلايو" />
+  <String Id="UITextSelNetworkAbsent" Value="هي جزو انسٽال نه ڪريو" />
+  <String Id="UITextSelNetworkAdvertise" Value="ضرورت وقت جزو انسٽال ڪريو" />
+  <String Id="UITextSelNetworkLocal" Value="جزو مقامي ڊسڪ تي انسٽال ڪريو" />
+  <String Id="UITextSelNetworkNetwork" Value="جزو نيٽ ورڪ تان هلايو" />
+  <String Id="UITextVolumeCostAvailable" Value="خالي جاءِ" />
+  <String Id="UITextVolumeCostDifference" Value="فرق" />
+  <String Id="UITextVolumeCostRequired" Value="گهربل جاءِ" />
+  <String Id="UITextVolumeCostSize" Value="گنجائش" />
+  <String Id="UITextVolumeCostVolume" Value="ڊرائيو" />
+  <String Id="UserExit_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="UserExitDescription1" Value="تيار هجو ته انسٽالر ٻيهر هلايو." />
+  <String Id="UserExitDescription2" Value="مددگار بند ڪرڻ لاءِ «پورو ڪريو» چونڊيو." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}انسٽاليشن رد ٿي وئي" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="VerifyReadyDlgChange" Value="بدلايو" />
+  <String Id="VerifyReadyDlgChangeText" Value="سيٽنگون لاڳو ڪرڻ لاءِ «بدلايو» چونڊيو." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName] بدلائڻ لاءِ تيار" />
+  <String Id="VerifyReadyDlgInstall" Value="تنصيب ڪريو" />
+  <String Id="VerifyReadyDlgInstallText" Value="شروع ڪرڻ لاءِ انسٽال ڪرڻ وارو بٽڻ چونڊيو." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] انسٽال ڪرڻ لاءِ تيار" />
+  <String Id="VerifyReadyDlgRemove" Value="هٽايو" />
+  <String Id="VerifyReadyDlgRemoveText" Value="جاري رکڻ لاءِ هٽائڻ وارو بٽڻ چونڊيو." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName] هٽائڻ لاءِ تيار" />
+  <String Id="VerifyReadyDlgRepair" Value="مرمت ڪريو" />
+  <String Id="VerifyReadyDlgRepairText" Value="جاري رکڻ لاءِ مرمت وارو بٽڻ چونڊيو." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName] مرمت ڪرڻ لاءِ تيار" />
+  <String Id="VerifyReadyDlgUpdate" Value="اپڊيٽ" />
+  <String Id="VerifyReadyDlgUpdateText" Value="نئون ورزن انسٽال ڪرڻ لاءِ اپڊيٽ وارو بٽڻ چونڊيو." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName] اپڊيٽ ڪرڻ لاءِ تيار" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="WaitForCostingDlgReturn" Value="پوئتي" />
+  <String Id="WaitForCostingDlgText" Value="گهربل ڊسڪ جي جاءِ جو حساب ٿي رهيو آهي…" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="WelcomeDlgDescription" Value="هي مددگار [ProductName] انسٽال ڪندو. جاري رکڻ لاءِ «اڳيون» چونڊيو." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] جي انسٽاليشن ۾ ڀليڪار" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] جي انسٽاليشن" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName] اپڊيٽ ڪرڻ لاءِ «اڳيون» چونڊيو." />
+  <String Id="WixUIBack" Value="پوئتي" />
+  <String Id="WixUICancel" Value="رد ڪريو" />
+  <String Id="WixUIFinish" Value="پورو ڪريو" />
+  <String Id="WixUIIgnore" Value="نظرانداز" />
+  <String Id="WixUINext" Value="اڳيون" />
+  <String Id="WixUINo" Value="نه" />
+  <String Id="WixUIOK" Value="ٺيڪ" />
+  <String Id="WixUIPrint" Value="ڇاپيو" />
+  <String Id="WixUIRetry" Value="ٻيهر ڪوشش" />
+  <String Id="WixUIYes" Value="ها" />
+</WixLocalization>

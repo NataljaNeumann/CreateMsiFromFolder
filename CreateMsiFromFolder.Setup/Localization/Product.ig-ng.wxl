@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ig-NG" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Wụnye" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Anabatara m usoro ikikere" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Nkwekọrịta ikikere" />
+  <String Id="BrowseDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Chọgharịa" />
+  <String Id="BrowseDlgDescription" Value="Họrọ folda ọzọ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Folda ọhụrụ" />
+  <String Id="BrowseDlgPathLabel" Value="Aha folda" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Họrọ folda ọzọ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Gaa elu" />
+  <String Id="CancelDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="CancelDlgText" Value="Ị chọrọ ịkagbu nwụnye ahụ?" />
+  <String Id="CustomizeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Chọgharịa" />
+  <String Id="CustomizeDlgDescription" Value="Họrọ akụkụ ndị a ga-etinye" />
+  <String Id="CustomizeDlgDiskCost" Value="Oghere diski" />
+  <String Id="CustomizeDlgLocationLabel" Value="Nchekwa nwụnye" />
+  <String Id="CustomizeDlgReset" Value="Weghachite" />
+  <String Id="CustomizeDlgText" Value="Jiri akara dị n’akụkụ aha akụkụ ọ bụla họrọ otu a ga-esi wụnye ya." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Họrọ akụkụ ndị a ga-etinye" />
+  <String Id="CustomizeDlgTree" Value="Họrọ akụkụ ndị a ga-etinye" />
+  <String Id="DiskCostDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Oghere diski" />
+  <String Id="DiskCostDlgText" Value="Lelee oghere fọdụrụ na diski ọ bụla na oghere nwụnye chọrọ." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Oghere diski" />
+  <String Id="DowngradeError" Value="Awụnyela ụdị [ProductName] ka ọhụrụ." />
+  <String Id="ErrorDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Nwụnye [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Mechaa" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Emechara" />
+  <String Id="FatalError_Title" Value="Nwụnye [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Mechaa" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Ọrụ ahụ agaghị nke ọma" />
+  <String Id="FeaturesDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Gbanwee" />
+  <String Id="FeaturesDlgDescription" Value="Họrọ akụkụ ndị a ga-etinye" />
+  <String Id="FeaturesDlgInstall" Value="Wụnye" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Họrọ akụkụ ndị a ga-etinye" />
+  <String Id="FeaturesDlgTree" Value="Họrọ akụkụ ndị a ga-etinye" />
+  <String Id="FilesInUse_Title" Value="Nwụnye [ProductName]" />
+  <String Id="FilesInUseExit" Value="Mechie" />
+  <String Id="InstallDirDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Gbanwee…" />
+  <String Id="InstallDirDlgDescription" Value="Họrọ “Gaa n’ihu” iji folda a, ma ọ bụ “Gbanwee” ịhọrọ folda ọzọ." />
+  <String Id="InstallDirDlgFolderLabel" Value="Nchekwa nwụnye" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Nchekwa nwụnye" />
+  <String Id="InstallScopeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Gbanwee" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Nchekwa nwụnye" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Wụnye na kọmputa a" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Nhọrọ" />
+  <String Id="InvalidDirDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Họrọ folda ọzọ" />
+  <String Id="LicenseAgreementDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Jiri nlezianya gụọ usoro nkwekọrịta ikikere." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Anabatara m usoro ikikere" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Nkwekọrịta ikikere" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Gbanwee" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Gbanwee" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Gbanwee" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Nhọrọ" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Wepụ" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Wepụ" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Wepụ" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Rụzie" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Rụzie" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Rụzie" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Nlekọta" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Nlekọta" />
+  <String Id="MsiRMFilesInUse_Title" Value="Nwụnye [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Enweghị oghere diski zuru ezu." />
+  <String Id="OutOfDiskDlgText" Value="Enweghị oghere diski zuru ezu." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Oghere diski" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Enweghị oghere diski zuru ezu." />
+  <String Id="OutOfRbDiskDlgText" Value="Enweghị oghere diski zuru ezu." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Oghere diski" />
+  <String Id="PrepareDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Ọganihu nwụnye" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Nnọọ na mmemme nwụnye" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1136 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Ọganihu nwụnye" />
+  <String Id="ProgressDlgStatusLabel" Value="Ọnọdụ" />
+  <String Id="ProgressDlgTextInstalling" Value="Ọganihu nwụnye" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Ọganihu nwụnye" />
+  <String Id="ResumeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Wụnye" />
+  <String Id="ResumeDlgInstall" Value="Wụnye" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Nwụnye [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Zuru ezu" />
+  <String Id="SetupTypeDlgCustomButton" Value="Nke ahaziri" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Nhọrọ" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Nkịtị" />
+  <String Id="ShortcutName" Value="Mepụta MSI site na folda" />
+  <String Id="UITextMenuAbsent" Value="Awụnyela" />
+  <String Id="UITextMenuAdvertise" Value="Wụnye mgbe ọ dị mkpa" />
+  <String Id="UITextMenuAllCD" Value="Gbaa site na CD" />
+  <String Id="UITextMenuAllLocal" Value="Wụnye akụkụ a na akụkụ ndị dị n’ime ya" />
+  <String Id="UITextMenuAllNetwork" Value="Gbaa site na netwọk" />
+  <String Id="UITextMenuCD" Value="Gbaa site na CD" />
+  <String Id="UITextMenuLocal" Value="Wụnye na kọmputa a" />
+  <String Id="UITextMenuNetwork" Value="Gbaa site na netwọk" />
+  <String Id="UITextNewFolder" Value="Nchekwa nwụnye|Folda ọhụrụ" />
+  <String Id="UITextSelAbsentAbsent" Value="Awụnyela" />
+  <String Id="UITextSelAbsentAdvertise" Value="Wụnye mgbe ọ dị mkpa" />
+  <String Id="UITextSelAbsentCD" Value="Gbaa site na CD" />
+  <String Id="UITextSelAbsentLocal" Value="Wụnye na kọmputa a" />
+  <String Id="UITextSelAbsentNetwork" Value="Gbaa site na netwọk" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Awụnyela" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Wụnye mgbe ọ dị mkpa" />
+  <String Id="UITextSelAdvertiseCD" Value="Gbaa site na CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Wụnye na kọmputa a" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Gbaa site na netwọk" />
+  <String Id="UITextSelCDAbsent" Value="Awụnyela" />
+  <String Id="UITextSelCDAdvertise" Value="Wụnye mgbe ọ dị mkpa" />
+  <String Id="UITextSelCDCD" Value="Gbaa site na CD" />
+  <String Id="UITextSelCDLocal" Value="Wụnye na kọmputa a" />
+  <String Id="UITextSelLocalAbsent" Value="Awụnyela" />
+  <String Id="UITextSelLocalAdvertise" Value="Wụnye mgbe ọ dị mkpa" />
+  <String Id="UITextSelLocalCD" Value="Gbaa site na CD" />
+  <String Id="UITextSelLocalLocal" Value="Wụnye na kọmputa a" />
+  <String Id="UITextSelLocalNetwork" Value="Gbaa site na netwọk" />
+  <String Id="UITextSelNetworkAbsent" Value="Awụnyela" />
+  <String Id="UITextSelNetworkAdvertise" Value="Wụnye mgbe ọ dị mkpa" />
+  <String Id="UITextSelNetworkLocal" Value="Wụnye na kọmputa a" />
+  <String Id="UITextSelNetworkNetwork" Value="Gbaa site na netwọk" />
+  <String Id="UITextVolumeCostAvailable" Value="Oghere fọdụrụ" />
+  <String Id="UITextVolumeCostDifference" Value="Ọdịiche" />
+  <String Id="UITextVolumeCostRequired" Value="Achọrọ" />
+  <String Id="UITextVolumeCostSize" Value="Nha" />
+  <String Id="UITextVolumeCostVolume" Value="Diski" />
+  <String Id="UserExit_Title" Value="Nwụnye [ProductName]" />
+  <String Id="UserExitDescription2" Value="Mechaa" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Kagbuo" />
+  <String Id="VerifyReadyDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Gbanwee" />
+  <String Id="VerifyReadyDlgInstall" Value="Wụnye" />
+  <String Id="VerifyReadyDlgInstallText" Value="Wụnye" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Nwụnye [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Wepụ" />
+  <String Id="VerifyReadyDlgRepair" Value="Rụzie" />
+  <String Id="WaitForCostingDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Azụ" />
+  <String Id="WelcomeDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Onye enyemaka a ga-etinye [ProductName] na ngwaọrụ gị." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Nnọọ na mmemme nwụnye" />
+  <String Id="WelcomeEulaDlg_Title" Value="Nwụnye [ProductName]" />
+  <String Id="WixUIBack" Value="Azụ" />
+  <String Id="WixUICancel" Value="Kagbuo" />
+  <String Id="WixUIFinish" Value="Mechaa" />
+  <String Id="WixUIIgnore" Value="Ghaa" />
+  <String Id="WixUINext" Value="Gaa n’ihu" />
+  <String Id="WixUINo" Value="Mba" />
+  <String Id="WixUIOK" Value="Tinye" />
+  <String Id="WixUIPrint" Value="Bipụta" />
+  <String Id="WixUIRetry" Value="Nwaa ọzọ" />
+  <String Id="WixUIYes" Value="Ee" />
+  <String Id="WaitForCostingDlgText" Value="Oghere diski" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Gbanwee" />
+  <String Id="ProgressDlgTextChanging" Value="Gbanwee" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Rụzie" />
+  <String Id="ProgressDlgTextRepairing" Value="Rụzie" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Wepụ" />
+  <String Id="ProgressDlgTextRemoving" Value="Wepụ" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Ọganihu nwụnye" />
+  <String Id="ProgressDlgTextUpdating" Value="Ọganihu nwụnye" />
+  <String Id="VerifyReadyDlgChangeText" Value="Gbanwee" />
+  <String Id="VerifyReadyDlgRepairText" Value="Rụzie" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Wepụ" />
+  <String Id="FatalErrorDescription1" Value="Ọrụ ahụ agaghị nke ọma" />
+</WixLocalization>

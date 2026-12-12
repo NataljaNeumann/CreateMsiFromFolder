@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="et-EE">
+  <String Id="ProductLanguage" Value="1061" />
+  <String Id="ProductCodepage" Value="1257" />
+  <String Id="DowngradeError" Value="[ProductName]i uuem versioon on juba installitud." />
+  <String Id="ShortcutName" Value="Loo kaustast MSI-pakett" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

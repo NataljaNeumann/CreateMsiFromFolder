@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="my-MM" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ထည့်သွင်းမည်" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="လိုင်စင်စည်းကမ်းချက်များကို လက်ခံပါသည်" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}လိုင်စင်သဘောတူညီချက်" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="BrowseDlgComboLabel" Value="ရှာဖွေမည်" />
+  <String Id="BrowseDlgDescription" Value="အခြားဖိုင်တွဲကို ရွေးပါ" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ဖိုင်တွဲအသစ်" />
+  <String Id="BrowseDlgPathLabel" Value="ဖိုင်တွဲအမည်" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}အခြားဖိုင်တွဲကို ရွေးပါ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="အပေါ်သို့" />
+  <String Id="CancelDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="CancelDlgText" Value="ထည့်သွင်းမှုကို ပယ်ဖျက်မလား။" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="CustomizeDlgBrowse" Value="ရှာဖွေမည်" />
+  <String Id="CustomizeDlgDescription" Value="ထည့်သွင်းမည့် အစိတ်အပိုင်းများကို ရွေးပါ" />
+  <String Id="CustomizeDlgDiskCost" Value="ဒစ်ခ်နေရာ" />
+  <String Id="CustomizeDlgLocationLabel" Value="ထည့်သွင်းမည့် ဖိုင်တွဲ" />
+  <String Id="CustomizeDlgReset" Value="မူလအတိုင်းထား" />
+  <String Id="CustomizeDlgText" Value="အစိတ်အပိုင်းတစ်ခုစီကို မည်သို့ ထည့်သွင်းမည်ကို ရွေးရန် ၎င်း၏အမည်ဘေးရှိ သင်္ကေတကို အသုံးပြုပါ။" />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ထည့်သွင်းမည့် အစိတ်အပိုင်းများကို ရွေးပါ" />
+  <String Id="CustomizeDlgTree" Value="ထည့်သွင်းမည့် အစိတ်အပိုင်းများကို ရွေးပါ" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="DiskCostDlgDescription" Value="ဒစ်ခ်နေရာ" />
+  <String Id="DiskCostDlgText" Value="ဒစ်ခ်တစ်ခုစီရှိ လွတ်နေရာနှင့် ထည့်သွင်းရန် လိုအပ်သောနေရာကို ကြည့်ပါ။" />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ဒစ်ခ်နေရာ" />
+  <String Id="DowngradeError" Value="[ProductName] ၏ ပိုသစ်သော ဗားရှင်းကို ထည့်သွင်းပြီးဖြစ်သည်။" />
+  <String Id="ErrorDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="ExitDialog_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="ExitDialogDescription" Value="ပြီးပါပြီ" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}ပြီးဆုံးပါပြီ" />
+  <String Id="FatalError_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="FatalErrorDescription2" Value="ပြီးပါပြီ" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}လုပ်ဆောင်မှု မအောင်မြင်ပါ" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="FeaturesDlgChange" Value="ပြောင်းရန်" />
+  <String Id="FeaturesDlgDescription" Value="ထည့်သွင်းမည့် အစိတ်အပိုင်းများကို ရွေးပါ" />
+  <String Id="FeaturesDlgInstall" Value="ထည့်သွင်းမည်" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ထည့်သွင်းမည့် အစိတ်အပိုင်းများကို ရွေးပါ" />
+  <String Id="FeaturesDlgTree" Value="ထည့်သွင်းမည့် အစိတ်အပိုင်းများကို ရွေးပါ" />
+  <String Id="FilesInUse_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="FilesInUseExit" Value="ပိတ်မည်" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="InstallDirDlgChange" Value="ပြောင်းရန်…" />
+  <String Id="InstallDirDlgDescription" Value="ဤဖိုင်တွဲကို သုံးရန် «ရှေ့သို့» ကို နှိပ်ပါ။ အခြားဖိုင်တွဲကို ရွေးရန် «ပြောင်းရန်» ကို နှိပ်ပါ။" />
+  <String Id="InstallDirDlgFolderLabel" Value="ထည့်သွင်းမည့် ဖိုင်တွဲ" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ထည့်သွင်းမည့် ဖိုင်တွဲ" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="InstallScopeDlgChange" Value="ပြောင်းရန်" />
+  <String Id="InstallScopeDlgFolderLabel" Value="ထည့်သွင်းမည့် ဖိုင်တွဲ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}ရွေးချယ်စရာများ" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="InvalidDirDlgText" Value="အခြားဖိုင်တွဲကို ရွေးပါ" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="LicenseAgreementDlgDescription" Value="လိုင်စင်စည်းကမ်းချက်များကို သေချာဖတ်ပါ။" />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="လိုင်စင်စည်းကမ်းချက်များကို လက်ခံပါသည်" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}လိုင်စင်သဘောတူညီချက်" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ပြောင်းရန်" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ပြောင်းရန်" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ပြောင်းရန်" />
+  <String Id="MaintenanceTypeDlgDescription" Value="ရွေးချယ်စရာများ" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="ဖယ်ရှားမည်" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="ဖယ်ရှားမည်" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ဖယ်ရှားမည်" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ပြုပြင်မည်" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ပြုပြင်မည်" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ပြုပြင်မည်" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ပြုပြင်ထိန်းသိမ်းခြင်း" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ပြုပြင်ထိန်းသိမ်းခြင်း" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="OutOfDiskDlgDescription" Value="ဒစ်ခ်နေရာ မလုံလောက်ပါ။" />
+  <String Id="OutOfDiskDlgText" Value="ဒစ်ခ်နေရာ မလုံလောက်ပါ။" />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ဒစ်ခ်နေရာ" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ဒစ်ခ်နေရာ မလုံလောက်ပါ။" />
+  <String Id="OutOfRbDiskDlgText" Value="ဒစ်ခ်နေရာ မလုံလောက်ပါ။" />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ဒစ်ခ်နေရာ" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="PrepareDlgDescription" Value="ထည့်သွင်းမှု တိုးတက်မှု" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}ထည့်သွင်းရေး လက်ထောက်မှ ကြိုဆိုပါသည်" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1109 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="ProgressDlgProgressBar" Value="ထည့်သွင်းမှု တိုးတက်မှု" />
+  <String Id="ProgressDlgStatusLabel" Value="အခြေအနေ" />
+  <String Id="ProgressDlgTextInstalling" Value="ထည့်သွင်းမှု တိုးတက်မှု" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}ထည့်သွင်းမှု တိုးတက်မှု" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="ResumeDlgDescription" Value="ထည့်သွင်းမည်" />
+  <String Id="ResumeDlgInstall" Value="ထည့်သွင်းမည်" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="SetupTypeDlgCompleteButton" Value="အပြည့်အစုံ" />
+  <String Id="SetupTypeDlgCustomButton" Value="စိတ်ကြိုက်" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}ရွေးချယ်စရာများ" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ပုံမှန်" />
+  <String Id="ShortcutName" Value="ဖိုင်တွဲမှ MSI ဖန်တီးရန်" />
+  <String Id="UITextMenuAbsent" Value="မထည့်သွင်းပါ" />
+  <String Id="UITextMenuAdvertise" Value="လိုအပ်ချိန်တွင် ထည့်သွင်းပါ" />
+  <String Id="UITextMenuAllCD" Value="စီဒီမှ ဖွင့်ပါ" />
+  <String Id="UITextMenuAllLocal" Value="အစိတ်အပိုင်းနှင့် အစိတ်အပိုင်းခွဲများကို ထည့်သွင်းပါ" />
+  <String Id="UITextMenuAllNetwork" Value="ကွန်ရက်မှ ဖွင့်ပါ" />
+  <String Id="UITextMenuCD" Value="စီဒီမှ ဖွင့်ပါ" />
+  <String Id="UITextMenuLocal" Value="ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="UITextMenuNetwork" Value="ကွန်ရက်မှ ဖွင့်ပါ" />
+  <String Id="UITextNewFolder" Value="ထည့်သွင်းမည့် ဖိုင်တွဲ|ဖိုင်တွဲအသစ်" />
+  <String Id="UITextSelAbsentAbsent" Value="မထည့်သွင်းပါ" />
+  <String Id="UITextSelAbsentAdvertise" Value="လိုအပ်ချိန်တွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelAbsentCD" Value="စီဒီမှ ဖွင့်ပါ" />
+  <String Id="UITextSelAbsentLocal" Value="ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelAbsentNetwork" Value="ကွန်ရက်မှ ဖွင့်ပါ" />
+  <String Id="UITextSelAdvertiseAbsent" Value="မထည့်သွင်းပါ" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="လိုအပ်ချိန်တွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelAdvertiseCD" Value="စီဒီမှ ဖွင့်ပါ" />
+  <String Id="UITextSelAdvertiseLocal" Value="ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ကွန်ရက်မှ ဖွင့်ပါ" />
+  <String Id="UITextSelCDAbsent" Value="မထည့်သွင်းပါ" />
+  <String Id="UITextSelCDAdvertise" Value="လိုအပ်ချိန်တွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelCDCD" Value="စီဒီမှ ဖွင့်ပါ" />
+  <String Id="UITextSelCDLocal" Value="ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelLocalAbsent" Value="မထည့်သွင်းပါ" />
+  <String Id="UITextSelLocalAdvertise" Value="လိုအပ်ချိန်တွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelLocalCD" Value="စီဒီမှ ဖွင့်ပါ" />
+  <String Id="UITextSelLocalLocal" Value="ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelLocalNetwork" Value="ကွန်ရက်မှ ဖွင့်ပါ" />
+  <String Id="UITextSelNetworkAbsent" Value="မထည့်သွင်းပါ" />
+  <String Id="UITextSelNetworkAdvertise" Value="လိုအပ်ချိန်တွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelNetworkLocal" Value="ဤကွန်ပျူတာတွင် ထည့်သွင်းပါ" />
+  <String Id="UITextSelNetworkNetwork" Value="ကွန်ရက်မှ ဖွင့်ပါ" />
+  <String Id="UITextVolumeCostAvailable" Value="လွတ်နေရာ" />
+  <String Id="UITextVolumeCostDifference" Value="ကွာခြားချက်" />
+  <String Id="UITextVolumeCostRequired" Value="လိုအပ်သောနေရာ" />
+  <String Id="UITextVolumeCostSize" Value="အရွယ်အစား" />
+  <String Id="UITextVolumeCostVolume" Value="ဒစ်ခ်" />
+  <String Id="UserExit_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="UserExitDescription2" Value="ပြီးပါပြီ" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}ပယ်ဖျက်မည်" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="VerifyReadyDlgChange" Value="ပြောင်းရန်" />
+  <String Id="VerifyReadyDlgInstall" Value="ထည့်သွင်းမည်" />
+  <String Id="VerifyReadyDlgInstallText" Value="ထည့်သွင်းမည်" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="VerifyReadyDlgRemove" Value="ဖယ်ရှားမည်" />
+  <String Id="VerifyReadyDlgRepair" Value="ပြုပြင်မည်" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="WaitForCostingDlgReturn" Value="နောက်သို့" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="WelcomeDlgDescription" Value="ဤလက်ထောက်က သင့်စက်တွင် [ProductName] ကို ထည့်သွင်းပေးပါမည်။" />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}ထည့်သွင်းရေး လက်ထောက်မှ ကြိုဆိုပါသည်" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] ထည့်သွင်းခြင်း" />
+  <String Id="WixUIBack" Value="နောက်သို့" />
+  <String Id="WixUICancel" Value="ပယ်ဖျက်မည်" />
+  <String Id="WixUIFinish" Value="ပြီးပါပြီ" />
+  <String Id="WixUIIgnore" Value="ကျော်ရန်" />
+  <String Id="WixUINext" Value="ရှေ့သို့" />
+  <String Id="WixUINo" Value="မဟုတ်ပါ" />
+  <String Id="WixUIOK" Value="အသုံးပြုရန်" />
+  <String Id="WixUIPrint" Value="ပုံနှိပ်" />
+  <String Id="WixUIRetry" Value="ထပ်ကြိုးစား" />
+  <String Id="WixUIYes" Value="ဟုတ်ကဲ့" />
+  <String Id="WaitForCostingDlgText" Value="ဒစ်ခ်နေရာ" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}ပြောင်းရန်" />
+  <String Id="ProgressDlgTextChanging" Value="ပြောင်းရန်" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}ပြုပြင်မည်" />
+  <String Id="ProgressDlgTextRepairing" Value="ပြုပြင်မည်" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}ဖယ်ရှားမည်" />
+  <String Id="ProgressDlgTextRemoving" Value="ဖယ်ရှားမည်" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}ထည့်သွင်းမှု တိုးတက်မှု" />
+  <String Id="ProgressDlgTextUpdating" Value="ထည့်သွင်းမှု တိုးတက်မှု" />
+  <String Id="VerifyReadyDlgChangeText" Value="ပြောင်းရန်" />
+  <String Id="VerifyReadyDlgRepairText" Value="ပြုပြင်မည်" />
+  <String Id="VerifyReadyDlgRemoveText" Value="ဖယ်ရှားမည်" />
+  <String Id="FatalErrorDescription1" Value="လုပ်ဆောင်မှု မအောင်မြင်ပါ" />
+</WixLocalization>

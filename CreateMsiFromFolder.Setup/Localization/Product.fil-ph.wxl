@@ -1,0 +1,224 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="fil-PH" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Mga advanced na setting" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Para sa lahat ng user" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Para sa akin lang" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="I-install" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Tinatanggap ko ang mga tuntunin ng lisensya" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Kasunduan sa lisensya" />
+  <String Id="BrowseDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Hanapin sa:" />
+  <String Id="BrowseDlgDescription" Value="Piliin ang folder na paglalagyan ng mga file." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Gumawa ng bagong folder" />
+  <String Id="BrowseDlgPathLabel" Value="Pangalan ng folder:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Pumili ng ibang folder" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Umakyat ng isang antas" />
+  <String Id="CancelDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="CancelDlgText" Value="Kanselahin ang pag-install?" />
+  <String Id="CustomizeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Mag-browse" />
+  <String Id="CustomizeDlgDescription" Value="Piliin ang mga bahagi at paraan ng pag-install." />
+  <String Id="CustomizeDlgDiskCost" Value="Espasyo sa disk" />
+  <String Id="CustomizeDlgLocationLabel" Value="Lokasyon:" />
+  <String Id="CustomizeDlgReset" Value="Ibalik sa dati" />
+  <String Id="CustomizeDlgText" Value="Gamitin ang mga icon para piliin kung paano i-install ang bawat bahagi." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Iangkop ang pag-install" />
+  <String Id="CustomizeDlgTree" Value="Mga magagamit na bahagi" />
+  <String Id="DiskCostDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Espasyo para sa mga napiling bahagi" />
+  <String Id="DiskCostDlgText" Value="Walang sapat na espasyo sa mga minarkahang drive. Magbakante ng espasyo, bawasan ang mga bahagi, o gumamit ng ibang drive." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Kinakailangang espasyo sa disk" />
+  <String Id="DowngradeError" Value="Naka-install na ang mas bagong bersyon ng [ProductName]." />
+  <String Id="ErrorDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Piliin ang Tapusin upang isara ang wizard." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Tapos na" />
+  <String Id="FatalError_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Huminto ang pag-install dahil sa error. Patakbuhin muli ang installer upang subukan ulit." />
+  <String Id="FatalErrorDescription2" Value="Piliin ang Tapusin upang isara ang wizard." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Hindi nagtagumpay ang operasyon" />
+  <String Id="FeaturesDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Palitan" />
+  <String Id="FeaturesDlgDescription" Value="Piliin ang mga bahaging ii-install." />
+  <String Id="FeaturesDlgInstall" Value="I-install" />
+  <String Id="FeaturesDlgItemDescription" Value="Paglalarawan ng bahagi" />
+  <String Id="FeaturesDlgItemSize" Value="Laki ng bahagi" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Pumili ng mga bahagi" />
+  <String Id="FeaturesDlgTree" Value="Mga magagamit na bahagi" />
+  <String Id="FilesInUse_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Ginagamit ng ibang app ang mga file na kailangang i-update." />
+  <String Id="FilesInUseExit" Value="Isara" />
+  <String Id="FilesInUseText" Value="Isara ang mga app sa listahan at piliin ang Subukan muli." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Mga file na ginagamit" />
+  <String Id="InstallDirDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Palitan..." />
+  <String Id="InstallDirDlgDescription" Value="Piliin ang Susunod para gamitin ang folder na ito, o Palitan para pumili ng iba." />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Folder ng pag-install" />
+  <String Id="InstallScopeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Palitan..." />
+  <String Id="InstallScopeDlgDescription" Value="Piliin kung sino ang maaaring gumamit ng app." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Folder ng pag-install" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Para sa lahat ng user" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Para sa lahat ng user" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Para sa lahat ng user" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Para sa akin lang" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Para sa akin lang" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Mga user at folder ng pag-install" />
+  <String Id="InvalidDirDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Pumili ng folder sa isang lokal na drive." />
+  <String Id="LicenseAgreementDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Basahing mabuti ang kasunduan sa lisensya." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Tinatanggap ko ang mga tuntunin ng lisensya" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Kasunduan sa lisensya" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Palitan" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Baguhin ang mga bahaging naka-install." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Walang bahaging maaaring piliin nang hiwalay." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Baguhin ang mga bahaging naka-install." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Pumili ng gagawin sa kasalukuyang pag-install." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="I-uninstall" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="I-uninstall" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Alisin ang [ProductName] sa device." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Ayusin" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Ayusin" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Ibalik ang nawawala o sirang file at setting." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Pagpapanatili" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Maaari mong baguhin, ayusin, o alisin ang [ProductName]. Piliin ang Susunod upang magpatuloy." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Pagpapanatili ng [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Ginagamit ng ibang app ang mga file na kailangang i-update." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Hayaang bukas ang mga app at i-restart mamaya." />
+  <String Id="MsiRMFilesInUseText" Value="Ginagamit ng ibang app ang mga file na kailangang i-update." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Mga file na ginagamit" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Isara ang mga app at subukang buksan muli pagkatapos ng pag-install." />
+  <String Id="OutOfDiskDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Hindi sapat ang espasyo sa disk" />
+  <String Id="OutOfDiskDlgText" Value="Walang sapat na espasyo sa mga minarkahang drive. Magbakante ng espasyo, bawasan ang mga bahagi, o gumamit ng ibang drive." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Hindi sapat ang espasyo sa disk" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Hindi sapat ang espasyo sa disk" />
+  <String Id="OutOfRbDiskDlgText" Value="Walang sapat na espasyo sa mga minarkahang drive. Magbakante ng espasyo, bawasan ang mga bahagi, o gumamit ng ibang drive." />
+  <String Id="OutOfRbDiskDlgText2" Value="Maaari mong i-off ang rollback. Kung maputol ang pag-install, hindi maibabalik ang dating estado. Piliin ang Oo kung tinatanggap mo ang panganib." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Hindi sapat ang espasyo sa disk" />
+  <String Id="PrepareDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Inihahanda ang pag-install." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Maligayang pagdating sa pag-install ng [ProductName]" />
+  <String Id="ProductCodepage" Value="1252" />
+  <!-- ICE24 rejects 1124. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Progreso ng pag-install" />
+  <String Id="ProgressDlgStatusLabel" Value="Katayuan" />
+  <String Id="ProgressDlgTextChanging" Value="Binabago ang [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Ini-install ang [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Inaalis ang [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Inaayos ang [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Ina-update ang [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Binabago ang [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Ini-install ang [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Inaalis ang [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Inaayos ang [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Ina-update ang [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Gumagawa ng mga shortcut" />
+  <String Id="ProgressTextInstallFiles" Value="Kinokopya ang mga file" />
+  <String Id="ProgressTextRemoveFiles" Value="Inaalis ang mga file" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Inaalis ang mga shortcut" />
+  <String Id="ResumeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Piliin ang I-install upang ipagpatuloy ang naputol na pag-install." />
+  <String Id="ResumeDlgInstall" Value="I-install" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Ipagpatuloy ang pag-install ng [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Kumpleto" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="I-install ang lahat ng magagamit na bahagi." />
+  <String Id="SetupTypeDlgCompleteText" Value="I-install ang lahat ng magagamit na bahagi." />
+  <String Id="SetupTypeDlgCustomButton" Value="Iniangkop" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Piliin ang mga bahaging kailangan mo." />
+  <String Id="SetupTypeDlgCustomText" Value="Piliin ang mga bahaging kailangan mo." />
+  <String Id="SetupTypeDlgDescription" Value="Piliin ang uri ng pag-install." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Uri ng pag-install" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Karaniwan" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="I-install ang mga karaniwang bahagi." />
+  <String Id="SetupTypeDlgTypicalText" Value="I-install ang mga karaniwang bahagi." />
+  <String Id="ShortcutName" Value="Gumawa ng MSI mula sa folder" />
+  <String Id="UITextMenuAbsent" Value="Huwag i-install ang bahaging ito" />
+  <String Id="UITextMenuAdvertise" Value="I-install ang bahagi kapag kailangan" />
+  <String Id="UITextMenuAllCD" Value="Patakbuhin ang bahagi at mga subpart mula sa CD" />
+  <String Id="UITextMenuAllLocal" Value="I-install nang lokal ang bahagi at mga subpart" />
+  <String Id="UITextMenuAllNetwork" Value="Patakbuhin ang bahagi at mga subpart mula sa network" />
+  <String Id="UITextMenuCD" Value="Patakbuhin ang bahagi mula sa CD" />
+  <String Id="UITextMenuLocal" Value="I-install ang bahagi sa lokal na drive" />
+  <String Id="UITextMenuNetwork" Value="Patakbuhin ang bahagi mula sa network" />
+  <String Id="UITextNewFolder" Value="Folder|Bagong folder" />
+  <String Id="UITextScriptInProgress" Value="Kinokolekta ang impormasyon sa pag-install..." />
+  <String Id="UITextSelAbsentAbsent" Value="Huwag i-install ang bahaging ito" />
+  <String Id="UITextSelAbsentAdvertise" Value="I-install ang bahagi kapag kailangan" />
+  <String Id="UITextSelAbsentCD" Value="Patakbuhin ang bahagi mula sa CD" />
+  <String Id="UITextSelAbsentLocal" Value="I-install ang bahagi sa lokal na drive" />
+  <String Id="UITextSelAbsentNetwork" Value="Patakbuhin ang bahagi mula sa network" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Huwag i-install ang bahaging ito" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="I-install ang bahagi kapag kailangan" />
+  <String Id="UITextSelAdvertiseCD" Value="Patakbuhin ang bahagi mula sa CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="I-install ang bahagi sa lokal na drive" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Patakbuhin ang bahagi mula sa network" />
+  <String Id="UITextSelCDAbsent" Value="Huwag i-install ang bahaging ito" />
+  <String Id="UITextSelCDAdvertise" Value="I-install ang bahagi kapag kailangan" />
+  <String Id="UITextSelCDCD" Value="Patakbuhin ang bahagi mula sa CD" />
+  <String Id="UITextSelCDLocal" Value="I-install ang bahagi sa lokal na drive" />
+  <String Id="UITextSelChildCostNeg" Value="Magbabakante ang bahaging ito ng [1] na espasyo." />
+  <String Id="UITextSelChildCostPos" Value="Kailangan ng bahaging ito ng [1] na espasyo." />
+  <String Id="UITextSelCostPending" Value="Kinakalkula ang espasyo para sa bahagi..." />
+  <String Id="UITextSelLocalAbsent" Value="Huwag i-install ang bahaging ito" />
+  <String Id="UITextSelLocalAdvertise" Value="I-install ang bahagi kapag kailangan" />
+  <String Id="UITextSelLocalCD" Value="Patakbuhin ang bahagi mula sa CD" />
+  <String Id="UITextSelLocalLocal" Value="I-install ang bahagi sa lokal na drive" />
+  <String Id="UITextSelLocalNetwork" Value="Patakbuhin ang bahagi mula sa network" />
+  <String Id="UITextSelNetworkAbsent" Value="Huwag i-install ang bahaging ito" />
+  <String Id="UITextSelNetworkAdvertise" Value="I-install ang bahagi kapag kailangan" />
+  <String Id="UITextSelNetworkLocal" Value="I-install ang bahagi sa lokal na drive" />
+  <String Id="UITextSelNetworkNetwork" Value="Patakbuhin ang bahagi mula sa network" />
+  <String Id="UITextVolumeCostAvailable" Value="Bakanteng espasyo" />
+  <String Id="UITextVolumeCostDifference" Value="Pagkakaiba" />
+  <String Id="UITextVolumeCostRequired" Value="Kinakailangang espasyo" />
+  <String Id="UITextVolumeCostSize" Value="Kapasidad" />
+  <String Id="UITextVolumeCostVolume" Value="Drive" />
+  <String Id="UserExit_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="UserExitDescription1" Value="Patakbuhin muli ang installer kapag handa ka na." />
+  <String Id="UserExitDescription2" Value="Piliin ang Tapusin upang isara ang wizard." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Kinansela ang pag-install" />
+  <String Id="VerifyReadyDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Palitan" />
+  <String Id="VerifyReadyDlgChangeText" Value="Piliin ang Palitan upang ilapat ang mga setting." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Handa nang baguhin ang [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="I-install" />
+  <String Id="VerifyReadyDlgInstallText" Value="Piliin ang I-install para magsimula o Bumalik para repasuhin ang mga setting." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Handa nang i-install ang [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="I-uninstall" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Piliin ang I-uninstall para alisin ang app." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Handa nang alisin ang [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Ayusin" />
+  <String Id="VerifyReadyDlgRepairText" Value="Piliin ang Ayusin upang ibalik ang pag-install." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Handa nang ayusin ang [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="I-update" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Piliin ang I-update upang i-install ang bagong bersyon." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Handa nang i-update ang [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Bumalik" />
+  <String Id="WaitForCostingDlgText" Value="Kinakalkula ang kinakailangang espasyo sa disk..." />
+  <String Id="WelcomeDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="I-i-install ng wizard ang [ProductName]. Piliin ang Susunod upang magpatuloy." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Maligayang pagdating sa pag-install ng [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Pag-install ng [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Piliin ang Susunod upang i-update ang [ProductName]." />
+  <String Id="WixUIBack" Value="Bumalik" />
+  <String Id="WixUICancel" Value="Kanselahin" />
+  <String Id="WixUIFinish" Value="Tapusin" />
+  <String Id="WixUIIgnore" Value="Laktawan" />
+  <String Id="WixUINext" Value="Susunod" />
+  <String Id="WixUINo" Value="Hindi" />
+  <String Id="WixUIOK" Value="Sige" />
+  <String Id="WixUIPrint" Value="I-print" />
+  <String Id="WixUIRetry" Value="Subukan muli" />
+  <String Id="WixUIYes" Value="Oo" />
+</WixLocalization>

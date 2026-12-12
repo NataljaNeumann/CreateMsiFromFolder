@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ta-IN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="மேம்பட்ட அமைப்புகள்" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="எல்லாப் பயனர்களுக்கும்" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="எனக்கு மட்டும்" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="நிறுவு" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="உரிம விதிமுறைகளை ஏற்கிறேன்" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}உரிம ஒப்பந்தம்" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="BrowseDlgComboLabel" Value="இங்கே தேடுக:" />
+  <String Id="BrowseDlgDescription" Value="கோப்புகளுக்கான கோப்புறையைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="புதிய கோப்புறையை உருவாக்கு" />
+  <String Id="BrowseDlgPathLabel" Value="கோப்புறை பெயர்:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}வேறொரு கோப்புறையைத் தேர்ந்தெடு" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ஒரு நிலை மேலே செல்" />
+  <String Id="CancelDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="CancelDlgText" Value="நிறுவலை ரத்துசெய்ய விரும்புகிறீர்களா?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="CustomizeDlgBrowse" Value="உலாவு" />
+  <String Id="CustomizeDlgDescription" Value="கூறுகளையும் அவற்றை நிறுவும் முறையையும் தேர்ந்தெடுக்கவும்." />
+  <String Id="CustomizeDlgDiskCost" Value="வட்டு இடம்" />
+  <String Id="CustomizeDlgLocationLabel" Value="இடம்:" />
+  <String Id="CustomizeDlgReset" Value="மீட்டமை" />
+  <String Id="CustomizeDlgText" Value="ஒவ்வொரு கூறையும் நிறுவும் முறையைத் தேர்ந்தெடுக்க பட்டியலிலுள்ள சின்னங்களைப் பயன்படுத்தவும்." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}நிறுவலைத் தனிப்பயனாக்கு" />
+  <String Id="CustomizeDlgTree" Value="கிடைக்கும் கூறுகள்" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="DiskCostDlgDescription" Value="தேர்ந்தெடுத்த கூறுகளுக்கான வட்டு இடம்" />
+  <String Id="DiskCostDlgText" Value="குறியிட்ட வட்டுகளில் இடம் போதவில்லை. இடத்தை விடுவிக்கவும், குறைவான கூறுகளைத் தேர்ந்தெடுக்கவும் அல்லது வேறொரு வட்டைப் பயன்படுத்தவும்." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}தேவையான வட்டு இடம்" />
+  <String Id="DowngradeError" Value="[ProductName] இன் புதிய பதிப்பு ஏற்கனவே நிறுவப்பட்டுள்ளது." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="ExitDialog_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="ExitDialogDescription" Value="உதவியாளரை மூட «முடி» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}முடிந்தது" />
+  <String Id="FatalError_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="FatalErrorDescription1" Value="பிழையால் நிறுவல் நின்றது. மீண்டும் முயல உதவியாளரை இயக்கவும்." />
+  <String Id="FatalErrorDescription2" Value="உதவியாளரை மூட «முடி» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}செயல்பாடு தோல்வியடைந்தது" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="FeaturesDlgChange" Value="மாற்று" />
+  <String Id="FeaturesDlgDescription" Value="நிறுவ வேண்டிய கூறுகளைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="FeaturesDlgInstall" Value="நிறுவு" />
+  <String Id="FeaturesDlgItemDescription" Value="கூறு விளக்கம்" />
+  <String Id="FeaturesDlgItemSize" Value="கூறின் அளவு" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}கூறுகளைத் தேர்ந்தெடு" />
+  <String Id="FeaturesDlgTree" Value="கிடைக்கும் கூறுகள்" />
+  <String Id="FilesInUse_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="FilesInUseDescription" Value="புதுப்பிக்க வேண்டிய கோப்புகளை வேறு பயன்பாடுகள் பயன்படுத்துகின்றன." />
+  <String Id="FilesInUseExit" Value="மூடு" />
+  <String Id="FilesInUseText" Value="பட்டியலிலுள்ள பயன்பாடுகளை மூடி «மீண்டும் முயல்» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}பயன்பாட்டிலுள்ள கோப்புகள்" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="InstallDirDlgChange" Value="மாற்று…" />
+  <String Id="InstallDirDlgDescription" Value="இந்தக் கோப்புறைக்கு «அடுத்து» அல்லது வேறொரு கோப்புறைக்கு «மாற்று» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="InstallDirDlgFolderLabel" Value="நிறுவல் கோப்புறை" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}நிறுவல் கோப்புறை" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="InstallScopeDlgChange" Value="மாற்று…" />
+  <String Id="InstallScopeDlgDescription" Value="பயன்பாட்டை யார் பயன்படுத்தலாம் என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="InstallScopeDlgFolderLabel" Value="நிறுவல் கோப்புறை" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="எல்லாப் பயனர்களுக்கும்" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}எல்லாப் பயனர்களுக்கும்" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="எல்லாப் பயனர்களுக்கும்" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}எனக்கு மட்டும்" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="எனக்கு மட்டும்" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}பயனர்களும் நிறுவல் கோப்புறையும்" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="InvalidDirDlgText" Value="உள்ளமை வட்டில் ஒரு கோப்புறையைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="LicenseAgreementDlgDescription" Value="உரிம ஒப்பந்தத்தைக் கவனமாகப் படிக்கவும்." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="உரிம விதிமுறைகளை ஏற்கிறேன்" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}உரிம ஒப்பந்தம்" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="மாற்று" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="நிறுவிய கூறுகளை மாற்றவும்." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="தனியாகத் தேர்ந்தெடுக்கக்கூடிய கூறுகள் இல்லை." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="நிறுவிய கூறுகளை மாற்றவும்." />
+  <String Id="MaintenanceTypeDlgDescription" Value="தற்போதைய நிறுவலுக்கான செயலைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="நிறுவலை நீக்கு" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="நிறுவலை நீக்கு" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="சாதனத்திலிருந்து [ProductName] மென்பொருளை அகற்றவும்." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="பழுதுபார்" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="பழுதுபார்" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="காணாமல் போன அல்லது சேதமான கோப்புகளையும் அமைப்புகளையும் மீட்டமைக்கவும்." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}பராமரிப்பு" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="[ProductName] மென்பொருளை மாற்றலாம், சரிசெய்யலாம் அல்லது அகற்றலாம். «அடுத்து» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] பராமரிப்பு" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="MsiRMFilesInUseDescription" Value="புதுப்பிக்க வேண்டிய கோப்புகளை வேறு பயன்பாடுகள் பயன்படுத்துகின்றன." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="பயன்பாடுகளைத் திறந்தே வைத்து, கணினியைப் பிறகு மறுதொடக்கம் செய்யவும்." />
+  <String Id="MsiRMFilesInUseText" Value="புதுப்பிக்க வேண்டிய கோப்புகளை வேறு பயன்பாடுகள் பயன்படுத்துகின்றன." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}பயன்பாட்டிலுள்ள கோப்புகள்" />
+  <String Id="MsiRMFilesInUseUseRM" Value="பயன்பாடுகளை மூடி, நிறுவிய பின் மீண்டும் திறக்க முயலவும்." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="OutOfDiskDlgDescription" Value="போதிய வட்டு இடம் இல்லை" />
+  <String Id="OutOfDiskDlgText" Value="குறியிட்ட வட்டுகளில் இடம் போதவில்லை. இடத்தை விடுவிக்கவும், குறைவான கூறுகளைத் தேர்ந்தெடுக்கவும் அல்லது வேறொரு வட்டைப் பயன்படுத்தவும்." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}போதிய வட்டு இடம் இல்லை" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="OutOfRbDiskDlgDescription" Value="போதிய வட்டு இடம் இல்லை" />
+  <String Id="OutOfRbDiskDlgText" Value="குறியிட்ட வட்டுகளில் இடம் போதவில்லை. இடத்தை விடுவிக்கவும், குறைவான கூறுகளைத் தேர்ந்தெடுக்கவும் அல்லது வேறொரு வட்டைப் பயன்படுத்தவும்." />
+  <String Id="OutOfRbDiskDlgText2" Value="முந்தைய நிலைக்குத் திரும்புவதை முடக்கலாம். நிறுவல் தடைப்பட்டால் முந்தைய நிலையை மீட்க இயலாது. ஆபத்தை ஏற்க «ஆம்» தேர்ந்தெடுக்கவும்." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}போதிய வட்டு இடம் இல்லை" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="PrepareDlgDescription" Value="நிறுவல் தயாராகிறது." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] நிறுவலுக்கு வரவேற்கிறோம்" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1097. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="ProgressDlgProgressBar" Value="நிறுவல் முன்னேற்றம்" />
+  <String Id="ProgressDlgStatusLabel" Value="நிலை" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] மாற்றப்படுகிறது" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] நிறுவப்படுகிறது" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] அகற்றப்படுகிறது" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] சரிசெய்யப்படுகிறது" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] புதுப்பிக்கப்படுகிறது" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] மாற்றப்படுகிறது" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] நிறுவப்படுகிறது" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] அகற்றப்படுகிறது" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] சரிசெய்யப்படுகிறது" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] புதுப்பிக்கப்படுகிறது" />
+  <String Id="ProgressTextInstallFiles" Value="கோப்புகள் நகலெடுக்கப்படுகின்றன" />
+  <String Id="ProgressTextRemoveFiles" Value="கோப்புகள் அகற்றப்படுகின்றன" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="ResumeDlgDescription" Value="தொடர நிறுவல் பொத்தானைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="ResumeDlgInstall" Value="நிறுவு" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] நிறுவலைத் தொடர்க" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="SetupTypeDlgCompleteButton" Value="முழுமையான" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="கிடைக்கும் அனைத்துக் கூறுகளையும் நிறுவவும்." />
+  <String Id="SetupTypeDlgCompleteText" Value="கிடைக்கும் அனைத்துக் கூறுகளையும் நிறுவவும்." />
+  <String Id="SetupTypeDlgCustomButton" Value="தனிப்பயன்" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="தேவையான கூறுகளைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="SetupTypeDlgCustomText" Value="தேவையான கூறுகளைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="SetupTypeDlgDescription" Value="நிறுவல் வகையைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}நிறுவல் வகை" />
+  <String Id="SetupTypeDlgTypicalButton" Value="வழக்கமான" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="வழக்கமான கூறுகளை நிறுவவும்." />
+  <String Id="SetupTypeDlgTypicalText" Value="வழக்கமான கூறுகளை நிறுவவும்." />
+  <String Id="ShortcutName" Value="கோப்புறையிலிருந்து MSI உருவாக்கு" />
+  <String Id="UITextMenuAbsent" Value="இந்தக் கூறை நிறுவ வேண்டாம்" />
+  <String Id="UITextMenuAdvertise" Value="தேவைப்படும்போது கூறை நிறுவு" />
+  <String Id="UITextMenuAllCD" Value="கூறையும் அதன் துணைக் கூறுகளையும் CD இலிருந்து இயக்கு" />
+  <String Id="UITextMenuAllLocal" Value="கூறையும் அதன் துணைக் கூறுகளையும் உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextMenuAllNetwork" Value="கூறையும் அதன் துணைக் கூறுகளையும் பிணையத்திலிருந்து இயக்கு" />
+  <String Id="UITextMenuCD" Value="கூறை CD இலிருந்து இயக்கு" />
+  <String Id="UITextMenuLocal" Value="கூறை உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextMenuNetwork" Value="கூறை பிணையத்திலிருந்து இயக்கு" />
+  <String Id="UITextNewFolder" Value="கோப்புறை|புதிய கோப்புறை" />
+  <String Id="UITextScriptInProgress" Value="நிறுவல் தகவல்கள் சேகரிக்கப்படுகின்றன…" />
+  <String Id="UITextSelAbsentAbsent" Value="இந்தக் கூறை நிறுவ வேண்டாம்" />
+  <String Id="UITextSelAbsentAdvertise" Value="தேவைப்படும்போது கூறை நிறுவு" />
+  <String Id="UITextSelAbsentCD" Value="கூறை CD இலிருந்து இயக்கு" />
+  <String Id="UITextSelAbsentLocal" Value="கூறை உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextSelAbsentNetwork" Value="கூறை பிணையத்திலிருந்து இயக்கு" />
+  <String Id="UITextSelAdvertiseAbsent" Value="இந்தக் கூறை நிறுவ வேண்டாம்" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="தேவைப்படும்போது கூறை நிறுவு" />
+  <String Id="UITextSelAdvertiseCD" Value="கூறை CD இலிருந்து இயக்கு" />
+  <String Id="UITextSelAdvertiseLocal" Value="கூறை உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextSelAdvertiseNetwork" Value="கூறை பிணையத்திலிருந்து இயக்கு" />
+  <String Id="UITextSelCDAbsent" Value="இந்தக் கூறை நிறுவ வேண்டாம்" />
+  <String Id="UITextSelCDAdvertise" Value="தேவைப்படும்போது கூறை நிறுவு" />
+  <String Id="UITextSelCDCD" Value="கூறை CD இலிருந்து இயக்கு" />
+  <String Id="UITextSelCDLocal" Value="கூறை உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextSelChildCostNeg" Value="இந்தக் கூறு [1] இடத்தை விடுவிக்கும்." />
+  <String Id="UITextSelChildCostPos" Value="இந்தக் கூறுக்கு [1] இடம் தேவை." />
+  <String Id="UITextSelCostPending" Value="கூறுக்குத் தேவையான இடம் கணக்கிடப்படுகிறது…" />
+  <String Id="UITextSelLocalAbsent" Value="இந்தக் கூறை நிறுவ வேண்டாம்" />
+  <String Id="UITextSelLocalAdvertise" Value="தேவைப்படும்போது கூறை நிறுவு" />
+  <String Id="UITextSelLocalCD" Value="கூறை CD இலிருந்து இயக்கு" />
+  <String Id="UITextSelLocalLocal" Value="கூறை உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextSelLocalNetwork" Value="கூறை பிணையத்திலிருந்து இயக்கு" />
+  <String Id="UITextSelNetworkAbsent" Value="இந்தக் கூறை நிறுவ வேண்டாம்" />
+  <String Id="UITextSelNetworkAdvertise" Value="தேவைப்படும்போது கூறை நிறுவு" />
+  <String Id="UITextSelNetworkLocal" Value="கூறை உள்ளமை வட்டில் நிறுவு" />
+  <String Id="UITextSelNetworkNetwork" Value="கூறை பிணையத்திலிருந்து இயக்கு" />
+  <String Id="UITextVolumeCostAvailable" Value="கிடைக்கும் இடம்" />
+  <String Id="UITextVolumeCostDifference" Value="வேறுபாடு" />
+  <String Id="UITextVolumeCostRequired" Value="தேவையான இடம்" />
+  <String Id="UITextVolumeCostSize" Value="கொள்ளளவு" />
+  <String Id="UITextVolumeCostVolume" Value="வட்டு" />
+  <String Id="UserExit_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="UserExitDescription1" Value="தயாரானதும் நிறுவியை மீண்டும் இயக்கவும்." />
+  <String Id="UserExitDescription2" Value="உதவியாளரை மூட «முடி» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}நிறுவல் ரத்தானது" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="VerifyReadyDlgChange" Value="மாற்று" />
+  <String Id="VerifyReadyDlgChangeText" Value="அமைப்புகளைப் பயன்படுத்த «மாற்று» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName] மாற்றத் தயார்" />
+  <String Id="VerifyReadyDlgInstall" Value="நிறுவு" />
+  <String Id="VerifyReadyDlgInstallText" Value="தொடங்க நிறுவல் பொத்தானைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] நிறுவத் தயார்" />
+  <String Id="VerifyReadyDlgRemove" Value="நிறுவலை நீக்கு" />
+  <String Id="VerifyReadyDlgRemoveText" Value="தொடர அகற்றும் பொத்தானைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName] அகற்றத் தயார்" />
+  <String Id="VerifyReadyDlgRepair" Value="பழுதுபார்" />
+  <String Id="VerifyReadyDlgRepairText" Value="தொடர சரிசெய்யும் பொத்தானைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName] சரிசெய்யத் தயார்" />
+  <String Id="VerifyReadyDlgUpdate" Value="புதுப்பி" />
+  <String Id="VerifyReadyDlgUpdateText" Value="புதிய பதிப்பை நிறுவ புதுப்பிக்கும் பொத்தானைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName] புதுப்பிக்கத் தயார்" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="WaitForCostingDlgReturn" Value="பின்னால்" />
+  <String Id="WaitForCostingDlgText" Value="தேவையான வட்டு இடம் கணக்கிடப்படுகிறது…" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="WelcomeDlgDescription" Value="இந்த உதவியாளர் [ProductName] மென்பொருளை நிறுவும். தொடர «அடுத்து» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] நிறுவலுக்கு வரவேற்கிறோம்" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] நிறுவல்" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName] புதுப்பிக்க «அடுத்து» என்பதைத் தேர்ந்தெடுக்கவும்." />
+  <String Id="WixUIBack" Value="பின்னால்" />
+  <String Id="WixUICancel" Value="ரத்துசெய்" />
+  <String Id="WixUIFinish" Value="முடி" />
+  <String Id="WixUIIgnore" Value="தவிர்" />
+  <String Id="WixUINext" Value="அடுத்து" />
+  <String Id="WixUINo" Value="இல்லை" />
+  <String Id="WixUIOK" Value="சரி" />
+  <String Id="WixUIPrint" Value="அச்சிடு" />
+  <String Id="WixUIRetry" Value="மீண்டும் முயல்" />
+  <String Id="WixUIYes" Value="ஆம்" />
+</WixLocalization>

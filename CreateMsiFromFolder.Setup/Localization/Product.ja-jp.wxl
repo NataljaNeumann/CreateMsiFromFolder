@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ja-JP">
+  <String Id="ProductLanguage" Value="1041" />
+  <String Id="ProductCodepage" Value="932" />
+  <String Id="DowngradeError" Value="[ProductName] の新しいバージョンが既にインストールされています。" />
+  <String Id="ShortcutName" Value="フォルダーから MSI を作成" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

@@ -1,0 +1,245 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="is-IS">
+  <String Id="ProductLanguage" Value="1039" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="BrowseDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Leita í:" />
+  <String Id="BrowseDlgDescription" Value="Veldu hvar skrárnar eiga að vera." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Búa til nýja möppu" />
+  <String Id="BrowseDlgPathLabel" Value="Heiti möppu:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Velja aðra möppu" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Fara upp um eina möppu" />
+  <String Id="CancelDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="CancelDlgIconTooltip" Value="Staðfesta að hætt sé við" />
+  <String Id="CancelDlgText" Value="Viltu hætta við uppsetninguna?" />
+  <String Id="CustomizeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Velja möppu..." />
+  <String Id="CustomizeDlgDescription" Value="Veldu íhluti og uppsetningarstillingar þeirra." />
+  <String Id="CustomizeDlgDiskCost" Value="Disknotkun" />
+  <String Id="CustomizeDlgLocationLabel" Value="Staðsetning:" />
+  <String Id="CustomizeDlgReset" Value="Endurstilla" />
+  <String Id="CustomizeDlgText" Value="Notaðu táknin á listanum til að velja hvernig hver íhlutur er settur upp." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Sérsníða uppsetningu" />
+  <String Id="CustomizeDlgTree" Value="Tiltækir íhlutir" />
+  <String Id="DiskCostDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Diskpláss fyrir valda íhluti" />
+  <String Id="DiskCostDlgText" Value="Ekki er nóg pláss á merktu drifunum. Losaðu um pláss, veldu færri íhluti eða notaðu annað drif." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Nauðsynlegt diskpláss" />
+  <String Id="DowngradeError" Value="Nýrri útgáfa af [ProductName] er þegar uppsett." />
+  <String Id="ErrorDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="ErrorDlgErrorIconTooltip" Value="Villa" />
+  <String Id="ExitDialog_Title" Value="Uppsetning [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Veldu Ljúka til að loka uppsetningarforritinu." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Uppsetningu [ProductName] er lokið" />
+  <String Id="FatalError_Title" Value="Uppsetning [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Uppsetningin stöðvaðist vegna villu. Keyrðu uppsetningarforritið aftur til að reyna síðar." />
+  <String Id="FatalErrorDescription2" Value="Veldu Ljúka til að loka glugganum." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Ekki tókst að setja upp [ProductName]" />
+  <String Id="FeaturesDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Breyta" />
+  <String Id="FeaturesDlgDescription" Value="Veldu hvaða íhluti á að setja upp." />
+  <String Id="FeaturesDlgInstall" Value="Setja upp" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Velja íhluti" />
+  <String Id="FeaturesDlgTree" Value="Tiltækir íhlutir" />
+  <String Id="FilesInUse_Title" Value="Uppsetning [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Forrit nota skrár sem þarf að uppfæra." />
+  <String Id="FilesInUseExit" Value="Hætta" />
+  <String Id="FilesInUseText" Value="Lokaðu forritunum á listanum og veldu Reyna aftur. Veldu Hætta til að stöðva uppsetninguna." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Skrár í notkun" />
+  <String Id="InstallDirDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Breyta..." />
+  <String Id="InstallDirDlgDescription" Value="Veldu Áfram til að nota þessa möppu eða Breyta til að velja aðra." />
+  <String Id="InstallDirDlgFolderLabel" Value="Mappa fyrir [ProductName]:" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Uppsetningarmappa" />
+  <String Id="InvalidDirDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="InvalidDirDlgIconTooltip" Value="Upplýsingar" />
+  <String Id="InvalidDirDlgText" Value="Veldu uppsetningarmöppu á staðbundnu drifi." />
+  <String Id="LicenseAgreementDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Lestu leyfissamninginn vandlega." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ég samþykki skilmála leyfissamningsins." />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Leyfissamningur" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Breyta" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Breyta uppsettum íhlutum" />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Enga íhluti [ProductName] er hægt að velja sérstaklega." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Breyttu vali á uppsettum íhlutum." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Veldu aðgerð fyrir núverandi uppsetningu." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Fjarlægja" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Fjarlægja uppsetningu" />
+  <String Id="MaintenanceTypeDlgRemoveDisabledText" Value="Ekki er hægt að fjarlægja [ProductName]." />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Fjarlægðu [ProductName] af tölvunni." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Lagfæra" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Lagfæra uppsetningu" />
+  <String Id="MaintenanceTypeDlgRepairDisabledText" Value="Ekki er hægt að lagfæra [ProductName]." />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Endurheimtu uppsetningarskrár og stillingar sem vantar eða eru skemmdar." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Stjórna uppsetningu" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Hér geturðu breytt, lagfært eða fjarlægt [ProductName]. Veldu Áfram til að halda áfram." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Viðhald á [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Uppsetning [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Forrit nota skrár sem þarf að uppfæra." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Hafa forritin opin og endurræsa síðar." />
+  <String Id="MsiRMFilesInUseText" Value="Forritin á listanum nota skrár sem þarf að uppfæra. Veldu hvernig á að bregðast við." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Skrár í notkun" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Loka forritunum og reyna að opna þau aftur." />
+  <String Id="OutOfDiskDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Ekki er nægt pláss fyrir núverandi val." />
+  <String Id="OutOfDiskDlgText" Value="Ekki er nóg pláss á merktu drifunum. Losaðu um pláss, veldu færri íhluti eða notaðu annað drif." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Ónógt diskpláss" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Ekki er nægt pláss fyrir núverandi val." />
+  <String Id="OutOfRbDiskDlgText" Value="Ekki er nóg pláss á merktu drifunum. Losaðu um pláss, veldu færri íhluti eða notaðu annað drif." />
+  <String Id="OutOfRbDiskDlgText2" Value="Þú getur slökkt á afturköllun. Þá er ekki hægt að endurheimta fyrra ástand ef uppsetning rofnar. Veldu Já til að samþykkja áhættuna." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Ónógt diskpláss" />
+  <String Id="PrepareDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Uppsetningarforritið er að undirbúa uppsetningu." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Velkomin í uppsetningu [ProductName]" />
+  <String Id="ProgressDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Framvinda" />
+  <String Id="ProgressDlgStatusLabel" Value="Staða:" />
+  <String Id="ProgressDlgTextChanging" Value="Uppsetningu [ProductName] er breytt." />
+  <String Id="ProgressDlgTextInstalling" Value="Verið er að setja upp [ProductName]. Bíddu augnablik." />
+  <String Id="ProgressDlgTextRemoving" Value="Verið er að fjarlægja [ProductName]." />
+  <String Id="ProgressDlgTextRepairing" Value="Uppsetning [ProductName] er lagfærð." />
+  <String Id="ProgressDlgTextUpdating" Value="Verið er að uppfæra [ProductName]." />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Breyti [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Set upp [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Fjarlægi [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Lagfæri [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Uppfæri [ProductName]" />
+  <String Id="ProgressTextCreateFolders" Value="Bý til möppur" />
+  <String Id="ProgressTextCreateShortcuts" Value="Bý til flýtileiðir" />
+  <String Id="ProgressTextInstallFiles" Value="Afrita skrár" />
+  <String Id="ProgressTextInstallValidate" Value="Athuga uppsetninguna" />
+  <String Id="ProgressTextProcessComponents" Value="Vinn úr íhlutum" />
+  <String Id="ProgressTextPublishFeatures" Value="Birti upplýsingar um íhluti" />
+  <String Id="ProgressTextPublishProduct" Value="Birti uppsetningarupplýsingar" />
+  <String Id="ProgressTextRegisterProduct" Value="Skrái [ProductName]" />
+  <String Id="ProgressTextRemoveEnvironmentStrings" Value="Fjarlægi umhverfisbreytur" />
+  <String Id="ProgressTextRemoveFiles" Value="Fjarlægi skrár" />
+  <String Id="ProgressTextRemoveFolders" Value="Fjarlægi möppur" />
+  <String Id="ProgressTextRemoveRegistryValues" Value="Fjarlægi skrásetningargildi" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Fjarlægi flýtileiðir" />
+  <String Id="ProgressTextUnpublishFeatures" Value="Fjarlægi upplýsingar um íhluti" />
+  <String Id="ProgressTextWriteEnvironmentStrings" Value="Uppfæri umhverfisbreytur" />
+  <String Id="ProgressTextWriteRegistryValues" Value="Vista skrásetningargildi" />
+  <String Id="ResumeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Veldu Setja upp til að ljúka uppsetningunni sem var rofin." />
+  <String Id="ResumeDlgInstall" Value="Setja upp" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Halda áfram að setja upp [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Full uppsetning" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Setja upp alla tiltæka íhluti" />
+  <String Id="SetupTypeDlgCompleteText" Value="Settu upp alla tiltæka íhluti." />
+  <String Id="SetupTypeDlgCustomButton" Value="Sérsniðin" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Velja íhluti og staðsetningu" />
+  <String Id="SetupTypeDlgCustomText" Value="Veldu sjálf hvaða íhluti á að setja upp." />
+  <String Id="SetupTypeDlgDescription" Value="Veldu forstillingu eða veldu íhlutina sjálf." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Velja gerð uppsetningar" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Venjuleg" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Setja upp venjulega íhluti" />
+  <String Id="SetupTypeDlgTypicalText" Value="Nota venjulegt íhlutaval." />
+  <String Id="ShortcutName" Value="Búa til MSI úr möppu" />
+  <String Id="UITextMenuAbsent" Value="Ekki setja upp þennan íhlut" />
+  <String Id="UITextMenuAdvertise" Value="Setja upp íhlutinn þegar þörf krefur" />
+  <String Id="UITextMenuAllCD" Value="Keyra íhlut og undiríhluti af geisladiski" />
+  <String Id="UITextMenuAllLocal" Value="Setja íhlut og undiríhluti upp á staðbundnu drifi" />
+  <String Id="UITextMenuAllNetwork" Value="Keyra íhlut og undiríhluti af netinu" />
+  <String Id="UITextMenuCD" Value="Keyra íhlut af geisladiski" />
+  <String Id="UITextMenuLocal" Value="Setja íhlut upp á staðbundnu drifi" />
+  <String Id="UITextMenuNetwork" Value="Keyra íhlut af netinu" />
+  <String Id="UITextScriptInProgress" Value="Safna upplýsingum fyrir uppsetningu..." />
+  <String Id="UITextSelAbsentAbsent" Value="Íhluturinn verður áfram óuppsettur." />
+  <String Id="UITextSelAbsentAdvertise" Value="Setja upp íhlutinn þegar þörf krefur" />
+  <String Id="UITextSelAbsentCD" Value="Keyra íhlut af geisladiski" />
+  <String Id="UITextSelAbsentLocal" Value="Setja íhlut upp á staðbundnu drifi" />
+  <String Id="UITextSelAbsentNetwork" Value="Keyra íhlut af netinu" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Ekki setja upp þennan íhlut" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Setja upp íhlutinn þegar þörf krefur" />
+  <String Id="UITextSelAdvertiseCD" Value="Keyra íhlut af geisladiski" />
+  <String Id="UITextSelAdvertiseLocal" Value="Setja íhlut upp á staðbundnu drifi" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Keyra íhlut af netinu" />
+  <String Id="UITextSelCDAbsent" Value="Ekki setja upp þennan íhlut" />
+  <String Id="UITextSelCDAdvertise" Value="Setja upp íhlutinn þegar þörf krefur" />
+  <String Id="UITextSelCDCD" Value="Keyra íhlut af geisladiski" />
+  <String Id="UITextSelCDLocal" Value="Setja íhlut upp á staðbundnu drifi" />
+  <String Id="UITextSelChildCostNeg" Value="Þessi íhlutur losar [1] af diskplássi." />
+  <String Id="UITextSelChildCostPos" Value="Þessi íhlutur þarf [1] af diskplássi." />
+  <String Id="UITextSelCostPending" Value="Reikna disknotkun íhlutar..." />
+  <String Id="UITextSelLocalAbsent" Value="Íhluturinn verður fjarlægður." />
+  <String Id="UITextSelLocalAdvertise" Value="Setja upp íhlutinn þegar þörf krefur" />
+  <String Id="UITextSelLocalCD" Value="Keyra íhlut af geisladiski" />
+  <String Id="UITextSelLocalLocal" Value="Íhluturinn verður áfram uppsettur á staðbundnu drifi." />
+  <String Id="UITextSelLocalNetwork" Value="Keyra íhlut af netinu" />
+  <String Id="UITextSelNetworkAbsent" Value="Ekki setja upp þennan íhlut" />
+  <String Id="UITextSelNetworkAdvertise" Value="Setja upp íhlutinn þegar þörf krefur" />
+  <String Id="UITextSelNetworkLocal" Value="Setja íhlut upp á staðbundnu drifi" />
+  <String Id="UITextSelNetworkNetwork" Value="Keyra íhlut af netinu" />
+  <String Id="UITextSelParentCostNegNeg" Value="Íhluturinn losar [1]. [2] af [3] undiríhlutum eru valdir og losa [4]." />
+  <String Id="UITextSelParentCostNegPos" Value="Íhluturinn losar [1]. [2] af [3] undiríhlutum eru valdir og þurfa [4]." />
+  <String Id="UITextSelParentCostPosNeg" Value="Íhluturinn þarf [1]. [2] af [3] undiríhlutum eru valdir og losa [4]." />
+  <String Id="UITextSelParentCostPosPos" Value="Íhluturinn þarf [1]. [2] af [3] undiríhlutum eru valdir og þurfa [4]." />
+  <String Id="UITextTimeRemaining" Value="Tími eftir:{ [1] mín}{ [2] sek}" />
+  <String Id="UITextVolumeCostAvailable" Value="Tiltækt" />
+  <String Id="UITextVolumeCostDifference" Value="Mismunur" />
+  <String Id="UITextVolumeCostRequired" Value="Nauðsynlegt" />
+  <String Id="UITextVolumeCostSize" Value="Stærð disks" />
+  <String Id="UITextVolumeCostVolume" Value="Drif" />
+  <String Id="UserExit_Title" Value="Uppsetning [ProductName]" />
+  <String Id="UserExitDescription1" Value="Keyrðu uppsetningarforritið aftur þegar þú vilt setja upp [ProductName]." />
+  <String Id="UserExitDescription2" Value="Veldu Ljúka til að loka glugganum." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Uppsetning rofin" />
+  <String Id="VerifyReadyDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Breyta" />
+  <String Id="VerifyReadyDlgChangeText" Value="Veldu Breyta til að nota stillingarnar." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Tilbúið að breyta [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Setja upp" />
+  <String Id="VerifyReadyDlgInstallText" Value="Veldu Setja upp til að byrja eða Til baka til að yfirfara stillingar." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Tilbúið að setja upp [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Fjarlægja" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Veldu Fjarlægja til að fjarlægja [ProductName]." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Tilbúið að fjarlægja [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Lagfæra" />
+  <String Id="VerifyReadyDlgRepairText" Value="Veldu Lagfæra til að gera við uppsetninguna." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Tilbúið að lagfæra [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Uppfæra" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Veldu Uppfæra til að setja upp nýju útgáfuna." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Tilbúið að uppfæra [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="WaitForCostingDlgIconTooltip" Value="Athugið" />
+  <String Id="WaitForCostingDlgReturn" Value="Fara til baka" />
+  <String Id="WaitForCostingDlgText" Value="Verið er að reikna hversu mikið diskpláss þarf." />
+  <String Id="WelcomeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Þetta uppsetningarforrit setur upp [ProductName]. Veldu Áfram til að byrja." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Velkomin í uppsetningu [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Veldu Áfram til að uppfæra [ProductName]." />
+  <String Id="WixUIBack" Value="Til baka" />
+  <String Id="WixUICancel" Value="Hætta við" />
+  <String Id="WixUIFinish" Value="Ljúka" />
+  <String Id="WixUIIgnore" Value="Hunsa" />
+  <String Id="WixUINext" Value="Áfram" />
+  <String Id="WixUINo" Value="Nei" />
+  <String Id="WixUIOK" Value="Í lagi" />
+  <String Id="WixUIPrint" Value="Prenta" />
+  <String Id="WixUIRetry" Value="Reyna aftur" />
+  <String Id="WixUIYes" Value="Já" />
+  <String Id="UITextNewFolder" Value="Mappa|Ný mappa" />
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Leyfissamningur fyrir [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ég samþykki skilmála leyfissamningsins." />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Uppsetningin verður tiltæk öllum notendum tölvunnar." />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Uppsetningin verður aðeins tiltæk fyrir þinn reikning." />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Setja upp" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Fleiri stillingar" />
+  <String Id="InstallScopeDlg_Title" Value="Uppsetning [ProductName]" />
+  <String Id="InstallScopeDlgDescription" Value="Veldu hverjir mega nota forritið." />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Notendur og uppsetningarmappa" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Aðeins fyrir mig" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Settu [ProductName] upp fyrir þinn reikning." />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Settu [ProductName] upp fyrir alla notendur tölvunnar." />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Fyrir alla notendur tölvunnar" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Allir notendur tölvunnar geta notað [ProductName]." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Uppsetningarmappa:" />
+  <String Id="InstallScopeDlgChange" Value="Breyta..." />
+</WixLocalization>

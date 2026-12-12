@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ka-GE" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="დაყენება" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ვეთანხმები ლიცენზიის პირობებს" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}სალიცენზიო შეთანხმება" />
+  <String Id="BrowseDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="BrowseDlgComboLabel" Value="არჩევა" />
+  <String Id="BrowseDlgDescription" Value="აირჩიეთ სხვა საქაღალდე" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ახალი საქაღალდე" />
+  <String Id="BrowseDlgPathLabel" Value="საქაღალდის სახელი" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}აირჩიეთ სხვა საქაღალდე" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ზემოთ" />
+  <String Id="CancelDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="CancelDlgText" Value="გსურთ დაყენების გაუქმება?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="CustomizeDlgBrowse" Value="არჩევა" />
+  <String Id="CustomizeDlgDescription" Value="აირჩიეთ დასაყენებელი კომპონენტები" />
+  <String Id="CustomizeDlgDiskCost" Value="დისკის სივრცე" />
+  <String Id="CustomizeDlgLocationLabel" Value="დაყენების საქაღალდე" />
+  <String Id="CustomizeDlgReset" Value="აღდგენა" />
+  <String Id="CustomizeDlgText" Value="თითოეული კომპონენტის დაყენების წესის ასარჩევად გამოიყენეთ მის გვერდით მდებარე ხატულა." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}აირჩიეთ დასაყენებელი კომპონენტები" />
+  <String Id="CustomizeDlgTree" Value="აირჩიეთ დასაყენებელი კომპონენტები" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="DiskCostDlgDescription" Value="დისკის სივრცე" />
+  <String Id="DiskCostDlgText" Value="ნახეთ თითოეულ დისკზე თავისუფალი სივრცე და დაყენებისთვის საჭირო სივრცე." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}დისკის სივრცე" />
+  <String Id="DowngradeError" Value="[ProductName]-ის უფრო ახალი ვერსია უკვე დაყენებულია." />
+  <String Id="ErrorDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="ExitDialog_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="ExitDialogDescription" Value="დასრულება" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}დასრულებულია" />
+  <String Id="FatalError_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="FatalErrorDescription2" Value="დასრულება" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}ოპერაცია ვერ შესრულდა" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="FeaturesDlgChange" Value="შეცვლა" />
+  <String Id="FeaturesDlgDescription" Value="აირჩიეთ დასაყენებელი კომპონენტები" />
+  <String Id="FeaturesDlgInstall" Value="დაყენება" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}აირჩიეთ დასაყენებელი კომპონენტები" />
+  <String Id="FeaturesDlgTree" Value="აირჩიეთ დასაყენებელი კომპონენტები" />
+  <String Id="FilesInUse_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="FilesInUseExit" Value="დახურვა" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="InstallDirDlgChange" Value="შეცვლა…" />
+  <String Id="InstallDirDlgDescription" Value="ამ საქაღალდის გამოსაყენებლად აირჩიეთ „შემდეგი“, ხოლო სხვა საქაღალდის ასარჩევად — „შეცვლა“." />
+  <String Id="InstallDirDlgFolderLabel" Value="დაყენების საქაღალდე" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}დაყენების საქაღალდე" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="InstallScopeDlgChange" Value="შეცვლა" />
+  <String Id="InstallScopeDlgFolderLabel" Value="დაყენების საქაღალდე" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ამ კომპიუტერზე დაყენება" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}პარამეტრები" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="InvalidDirDlgText" Value="აირჩიეთ სხვა საქაღალდე" />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="LicenseAgreementDlgDescription" Value="ყურადღებით წაიკითხეთ ლიცენზიის პირობები." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ვეთანხმები ლიცენზიის პირობებს" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}სალიცენზიო შეთანხმება" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="შეცვლა" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="შეცვლა" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="შეცვლა" />
+  <String Id="MaintenanceTypeDlgDescription" Value="პარამეტრები" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="წაშლა" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="წაშლა" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="წაშლა" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="შეკეთება" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="შეკეთება" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="შეკეთება" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}მომსახურება" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}მომსახურება" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="OutOfDiskDlgDescription" Value="დისკზე საკმარისი თავისუფალი ადგილი არ არის." />
+  <String Id="OutOfDiskDlgText" Value="დისკზე საკმარისი თავისუფალი ადგილი არ არის." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}დისკის სივრცე" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="OutOfRbDiskDlgDescription" Value="დისკზე საკმარისი თავისუფალი ადგილი არ არის." />
+  <String Id="OutOfRbDiskDlgText" Value="დისკზე საკმარისი თავისუფალი ადგილი არ არის." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}დისკის სივრცე" />
+  <String Id="PrepareDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="PrepareDlgDescription" Value="დაყენების მიმდინარეობა" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}კეთილი იყოს თქვენი მობრძანება დაყენების ოსტატში" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1079 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="ProgressDlgProgressBar" Value="დაყენების მიმდინარეობა" />
+  <String Id="ProgressDlgStatusLabel" Value="სტატუსი" />
+  <String Id="ProgressDlgTextInstalling" Value="დაყენების მიმდინარეობა" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}დაყენების მიმდინარეობა" />
+  <String Id="ResumeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="ResumeDlgDescription" Value="დაყენება" />
+  <String Id="ResumeDlgInstall" Value="დაყენება" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName]-ის დაყენება" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="SetupTypeDlgCompleteButton" Value="სრული" />
+  <String Id="SetupTypeDlgCustomButton" Value="არჩევითი" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}პარამეტრები" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ჩვეულებრივი" />
+  <String Id="ShortcutName" Value="MSI-ის შექმნა საქაღალდიდან" />
+  <String Id="UITextMenuAbsent" Value="არ დაყენდეს" />
+  <String Id="UITextMenuAdvertise" Value="საჭიროებისას დაყენება" />
+  <String Id="UITextMenuAllCD" Value="CD-დან გაშვება" />
+  <String Id="UITextMenuAllLocal" Value="კომპონენტისა და ქვეკომპონენტების დაყენება" />
+  <String Id="UITextMenuAllNetwork" Value="ქსელიდან გაშვება" />
+  <String Id="UITextMenuCD" Value="CD-დან გაშვება" />
+  <String Id="UITextMenuLocal" Value="ამ კომპიუტერზე დაყენება" />
+  <String Id="UITextMenuNetwork" Value="ქსელიდან გაშვება" />
+  <String Id="UITextNewFolder" Value="დაყენების საქაღალდე|ახალი საქაღალდე" />
+  <String Id="UITextSelAbsentAbsent" Value="არ დაყენდეს" />
+  <String Id="UITextSelAbsentAdvertise" Value="საჭიროებისას დაყენება" />
+  <String Id="UITextSelAbsentCD" Value="CD-დან გაშვება" />
+  <String Id="UITextSelAbsentLocal" Value="ამ კომპიუტერზე დაყენება" />
+  <String Id="UITextSelAbsentNetwork" Value="ქსელიდან გაშვება" />
+  <String Id="UITextSelAdvertiseAbsent" Value="არ დაყენდეს" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="საჭიროებისას დაყენება" />
+  <String Id="UITextSelAdvertiseCD" Value="CD-დან გაშვება" />
+  <String Id="UITextSelAdvertiseLocal" Value="ამ კომპიუტერზე დაყენება" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ქსელიდან გაშვება" />
+  <String Id="UITextSelCDAbsent" Value="არ დაყენდეს" />
+  <String Id="UITextSelCDAdvertise" Value="საჭიროებისას დაყენება" />
+  <String Id="UITextSelCDCD" Value="CD-დან გაშვება" />
+  <String Id="UITextSelCDLocal" Value="ამ კომპიუტერზე დაყენება" />
+  <String Id="UITextSelLocalAbsent" Value="არ დაყენდეს" />
+  <String Id="UITextSelLocalAdvertise" Value="საჭიროებისას დაყენება" />
+  <String Id="UITextSelLocalCD" Value="CD-დან გაშვება" />
+  <String Id="UITextSelLocalLocal" Value="ამ კომპიუტერზე დაყენება" />
+  <String Id="UITextSelLocalNetwork" Value="ქსელიდან გაშვება" />
+  <String Id="UITextSelNetworkAbsent" Value="არ დაყენდეს" />
+  <String Id="UITextSelNetworkAdvertise" Value="საჭიროებისას დაყენება" />
+  <String Id="UITextSelNetworkLocal" Value="ამ კომპიუტერზე დაყენება" />
+  <String Id="UITextSelNetworkNetwork" Value="ქსელიდან გაშვება" />
+  <String Id="UITextVolumeCostAvailable" Value="თავისუფალი" />
+  <String Id="UITextVolumeCostDifference" Value="სხვაობა" />
+  <String Id="UITextVolumeCostRequired" Value="საჭირო" />
+  <String Id="UITextVolumeCostSize" Value="ზომა" />
+  <String Id="UITextVolumeCostVolume" Value="დისკი" />
+  <String Id="UserExit_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="UserExitDescription2" Value="დასრულება" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}გაუქმება" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="VerifyReadyDlgChange" Value="შეცვლა" />
+  <String Id="VerifyReadyDlgInstall" Value="დაყენება" />
+  <String Id="VerifyReadyDlgInstallText" Value="დაყენება" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName]-ის დაყენება" />
+  <String Id="VerifyReadyDlgRemove" Value="წაშლა" />
+  <String Id="VerifyReadyDlgRepair" Value="შეკეთება" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="WaitForCostingDlgReturn" Value="უკან" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="WelcomeDlgDescription" Value="ეს ოსტატი თქვენს მოწყობილობაზე დააყენებს [ProductName]-ს." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}კეთილი იყოს თქვენი მობრძანება დაყენების ოსტატში" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName]-ის დაყენება" />
+  <String Id="WixUIBack" Value="უკან" />
+  <String Id="WixUICancel" Value="გაუქმება" />
+  <String Id="WixUIFinish" Value="დასრულება" />
+  <String Id="WixUIIgnore" Value="გამოტოვება" />
+  <String Id="WixUINext" Value="შემდეგი" />
+  <String Id="WixUINo" Value="არა" />
+  <String Id="WixUIOK" Value="გამოყენება" />
+  <String Id="WixUIPrint" Value="ბეჭდვა" />
+  <String Id="WixUIRetry" Value="გამეორება" />
+  <String Id="WixUIYes" Value="დიახ" />
+  <String Id="WaitForCostingDlgText" Value="დისკის სივრცე" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}შეცვლა" />
+  <String Id="ProgressDlgTextChanging" Value="შეცვლა" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}შეკეთება" />
+  <String Id="ProgressDlgTextRepairing" Value="შეკეთება" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}წაშლა" />
+  <String Id="ProgressDlgTextRemoving" Value="წაშლა" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}დაყენების მიმდინარეობა" />
+  <String Id="ProgressDlgTextUpdating" Value="დაყენების მიმდინარეობა" />
+  <String Id="VerifyReadyDlgChangeText" Value="შეცვლა" />
+  <String Id="VerifyReadyDlgRepairText" Value="შეკეთება" />
+  <String Id="VerifyReadyDlgRemoveText" Value="წაშლა" />
+  <String Id="FatalErrorDescription1" Value="ოპერაცია ვერ შესრულდა" />
+</WixLocalization>

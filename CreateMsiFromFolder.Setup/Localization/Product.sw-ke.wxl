@@ -1,0 +1,224 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sw-KE" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Mipangilio ya kina" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Kwa watumiaji wote" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Kwa ajili yangu tu" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Sakinisha" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ninakubali masharti ya leseni" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Makubaliano ya leseni" />
+  <String Id="BrowseDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Tafuta katika:" />
+  <String Id="BrowseDlgDescription" Value="Chagua folda ya kuweka faili." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Unda folda mpya" />
+  <String Id="BrowseDlgPathLabel" Value="Jina la folda:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Chagua folda nyingine" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Nenda juu ng ngazi moja" />
+  <String Id="CancelDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="CancelDlgText" Value="Je, unataka kughairi usakinishaji?" />
+  <String Id="CustomizeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Vinjari" />
+  <String Id="CustomizeDlgDescription" Value="Chagua vipengele na jinsi ya kuvisakinisha." />
+  <String Id="CustomizeDlgDiskCost" Value="Nafasi ya diski" />
+  <String Id="CustomizeDlgLocationLabel" Value="Mahali:" />
+  <String Id="CustomizeDlgReset" Value="Rejesha mipangilio" />
+  <String Id="CustomizeDlgText" Value="Tumia aikoni kuchagua jinsi ya kusakinisha kila kipengele." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Badilisha usakinishaji" />
+  <String Id="CustomizeDlgTree" Value="Vipengele vinavyopatikana" />
+  <String Id="DiskCostDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Nafasi ya vipengele vilivyochaguliwa" />
+  <String Id="DiskCostDlgText" Value="Diski zilizoonyeshwa hazina nafasi ya kutosha. Ongeza nafasi, punguza vipengele au tumia diski nyingine." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Nafasi inayohitajika kwenye diski" />
+  <String Id="DowngradeError" Value="Toleo jipya zaidi la [ProductName] tayari limesakinishwa." />
+  <String Id="ErrorDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Chagua Maliza ili kufunga msaidizi." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Imekamilika" />
+  <String Id="FatalError_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Usakinishaji umesimama kwa sababu ya hitilafu. Anzisha kisakinishi tena." />
+  <String Id="FatalErrorDescription2" Value="Chagua Maliza ili kufunga msaidizi." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Operesheni imeshindwa" />
+  <String Id="FeaturesDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Badilisha" />
+  <String Id="FeaturesDlgDescription" Value="Chagua vipengele vya kusakinisha." />
+  <String Id="FeaturesDlgInstall" Value="Sakinisha" />
+  <String Id="FeaturesDlgItemDescription" Value="Maelezo ya kipengele" />
+  <String Id="FeaturesDlgItemSize" Value="Ukubwa wa kipengele" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Chagua vipengele" />
+  <String Id="FeaturesDlgTree" Value="Vipengele vinavyopatikana" />
+  <String Id="FilesInUse_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Programu nyingine zinatumia faili zinazohitaji kusasishwa." />
+  <String Id="FilesInUseExit" Value="Funga" />
+  <String Id="FilesInUseText" Value="Funga programu kwenye orodha kisha chagua Jaribu tena." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Faili zinazotumika" />
+  <String Id="InstallDirDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Badilisha..." />
+  <String Id="InstallDirDlgDescription" Value="Chagua Ifuatayo ili kutumia folda hii, au Badilisha ili kuchagua nyingine." />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Folda ya usakinishaji" />
+  <String Id="InstallScopeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Badilisha..." />
+  <String Id="InstallScopeDlgDescription" Value="Chagua watumiaji wanaoweza kutumia programu." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Folda ya usakinishaji" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Kwa watumiaji wote" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Kwa watumiaji wote" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Kwa watumiaji wote" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Kwa ajili yangu tu" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Kwa ajili yangu tu" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Watumiaji na folda ya usakinishaji" />
+  <String Id="InvalidDirDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Chagua folda kwenye diski ya ndani." />
+  <String Id="LicenseAgreementDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Soma kwa makini makubaliano ya leseni." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ninakubali masharti ya leseni" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Makubaliano ya leseni" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Badilisha" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Badilisha vipengele vilivyosakinishwa." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Hakuna kipengele kinachoweza kuchaguliwa peke yake." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Badilisha vipengele vilivyosakinishwa." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Chagua hatua kwa usakinishaji uliopo." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Ondoa programu" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Ondoa programu" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Ondoa [ProductName] kwenye kifaa." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Rekebisha" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Rekebisha" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Rejesha faili au mipangilio iliyopotea au kuharibika." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Matengenezo" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Unaweza kubadilisha, kurekebisha au kuondoa [ProductName]. Chagua Ifuatayo ili kuendelea." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Matengenezo ya [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Programu nyingine zinatumia faili zinazohitaji kusasishwa." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Acha programu wazi na uwashe kompyuta upya baadaye." />
+  <String Id="MsiRMFilesInUseText" Value="Programu nyingine zinatumia faili zinazohitaji kusasishwa." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Faili zinazotumika" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Funga programu na ujaribu kuzifungua baada ya usakinishaji." />
+  <String Id="OutOfDiskDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Nafasi kwenye diski haitoshi" />
+  <String Id="OutOfDiskDlgText" Value="Diski zilizoonyeshwa hazina nafasi ya kutosha. Ongeza nafasi, punguza vipengele au tumia diski nyingine." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Nafasi kwenye diski haitoshi" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Nafasi kwenye diski haitoshi" />
+  <String Id="OutOfRbDiskDlgText" Value="Diski zilizoonyeshwa hazina nafasi ya kutosha. Ongeza nafasi, punguza vipengele au tumia diski nyingine." />
+  <String Id="OutOfRbDiskDlgText2" Value="Unaweza kuzima urejeshaji. Usakinishaji ukikatika, hali ya awali haitarejeshwa. Chagua Ndiyo kukubali hatari hiyo." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Nafasi kwenye diski haitoshi" />
+  <String Id="PrepareDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Usakinishaji unaandaliwa." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Karibu kwenye usakinishaji wa [ProductName]" />
+  <String Id="ProductCodepage" Value="1252" />
+  <!-- ICE24 rejects 1089. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Maendeleo ya usakinishaji" />
+  <String Id="ProgressDlgStatusLabel" Value="Hali" />
+  <String Id="ProgressDlgTextChanging" Value="Inabadilisha [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Inasakinisha [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Inaondoa [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Inarekebisha [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Inasasisha [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Inabadilisha [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Inasakinisha [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Inaondoa [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Inarekebisha [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Inasasisha [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Inaunda njia za mkato" />
+  <String Id="ProgressTextInstallFiles" Value="Inanakili faili" />
+  <String Id="ProgressTextRemoveFiles" Value="Inaondoa faili" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Inaondoa njia za mkato" />
+  <String Id="ResumeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Chagua Sakinisha ili kuendelea na usakinishaji uliokatika." />
+  <String Id="ResumeDlgInstall" Value="Sakinisha" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Endelea kusakinisha [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Kamili" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Sakinisha vipengele vyote vinavyopatikana." />
+  <String Id="SetupTypeDlgCompleteText" Value="Sakinisha vipengele vyote vinavyopatikana." />
+  <String Id="SetupTypeDlgCustomButton" Value="Maalumu" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Chagua vipengele unavyohitaji." />
+  <String Id="SetupTypeDlgCustomText" Value="Chagua vipengele unavyohitaji." />
+  <String Id="SetupTypeDlgDescription" Value="Chagua aina ya usakinishaji." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Aina ya usakinishaji" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Kawaida" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Sakinisha vipengele vya kawaida." />
+  <String Id="SetupTypeDlgTypicalText" Value="Sakinisha vipengele vya kawaida." />
+  <String Id="ShortcutName" Value="Unda MSI kutoka kwa folda" />
+  <String Id="UITextMenuAbsent" Value="Usisakinishe kipengele hiki" />
+  <String Id="UITextMenuAdvertise" Value="Sakinisha kipengele kinapohitajika" />
+  <String Id="UITextMenuAllCD" Value="Endesha kipengele na sehemu zake kutoka CD" />
+  <String Id="UITextMenuAllLocal" Value="Sakinisha kipengele na sehemu zake kwenye diski ya ndani" />
+  <String Id="UITextMenuAllNetwork" Value="Endesha kipengele na sehemu zake kutoka mtandaoni" />
+  <String Id="UITextMenuCD" Value="Endesha kipengele kutoka CD" />
+  <String Id="UITextMenuLocal" Value="Sakinisha kipengele kwenye diski ya ndani" />
+  <String Id="UITextMenuNetwork" Value="Endesha kipengele kutoka mtandaoni" />
+  <String Id="UITextNewFolder" Value="Folda|Folda mpya" />
+  <String Id="UITextScriptInProgress" Value="Inakusanya taarifa za usakinishaji..." />
+  <String Id="UITextSelAbsentAbsent" Value="Usisakinishe kipengele hiki" />
+  <String Id="UITextSelAbsentAdvertise" Value="Sakinisha kipengele kinapohitajika" />
+  <String Id="UITextSelAbsentCD" Value="Endesha kipengele kutoka CD" />
+  <String Id="UITextSelAbsentLocal" Value="Sakinisha kipengele kwenye diski ya ndani" />
+  <String Id="UITextSelAbsentNetwork" Value="Endesha kipengele kutoka mtandaoni" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Usisakinishe kipengele hiki" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Sakinisha kipengele kinapohitajika" />
+  <String Id="UITextSelAdvertiseCD" Value="Endesha kipengele kutoka CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Sakinisha kipengele kwenye diski ya ndani" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Endesha kipengele kutoka mtandaoni" />
+  <String Id="UITextSelCDAbsent" Value="Usisakinishe kipengele hiki" />
+  <String Id="UITextSelCDAdvertise" Value="Sakinisha kipengele kinapohitajika" />
+  <String Id="UITextSelCDCD" Value="Endesha kipengele kutoka CD" />
+  <String Id="UITextSelCDLocal" Value="Sakinisha kipengele kwenye diski ya ndani" />
+  <String Id="UITextSelChildCostNeg" Value="Kipengele hiki kitaacha nafasi ya [1]." />
+  <String Id="UITextSelChildCostPos" Value="Kipengele hiki kinahitaji nafasi ya [1]." />
+  <String Id="UITextSelCostPending" Value="Inakokotoa nafasi ya kipengele..." />
+  <String Id="UITextSelLocalAbsent" Value="Usisakinishe kipengele hiki" />
+  <String Id="UITextSelLocalAdvertise" Value="Sakinisha kipengele kinapohitajika" />
+  <String Id="UITextSelLocalCD" Value="Endesha kipengele kutoka CD" />
+  <String Id="UITextSelLocalLocal" Value="Sakinisha kipengele kwenye diski ya ndani" />
+  <String Id="UITextSelLocalNetwork" Value="Endesha kipengele kutoka mtandaoni" />
+  <String Id="UITextSelNetworkAbsent" Value="Usisakinishe kipengele hiki" />
+  <String Id="UITextSelNetworkAdvertise" Value="Sakinisha kipengele kinapohitajika" />
+  <String Id="UITextSelNetworkLocal" Value="Sakinisha kipengele kwenye diski ya ndani" />
+  <String Id="UITextSelNetworkNetwork" Value="Endesha kipengele kutoka mtandaoni" />
+  <String Id="UITextVolumeCostAvailable" Value="Nafasi iliyo wazi" />
+  <String Id="UITextVolumeCostDifference" Value="Tofauti" />
+  <String Id="UITextVolumeCostRequired" Value="Nafasi inayohitajika" />
+  <String Id="UITextVolumeCostSize" Value="Ujazo" />
+  <String Id="UITextVolumeCostVolume" Value="Diski" />
+  <String Id="UserExit_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="UserExitDescription1" Value="Anzisha kisakinishi tena ukiwa tayari." />
+  <String Id="UserExitDescription2" Value="Chagua Maliza ili kufunga msaidizi." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Usakinishaji umeghairiwa" />
+  <String Id="VerifyReadyDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Badilisha" />
+  <String Id="VerifyReadyDlgChangeText" Value="Chagua Badilisha ili kutumia mipangilio." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Tayari kubadilisha [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Sakinisha" />
+  <String Id="VerifyReadyDlgInstallText" Value="Chagua Sakinisha ili kuanza au Rudi ili kukagua mipangilio." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Tayari kusakinisha [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Ondoa programu" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Chagua Ondoa programu ili kuondoa programu." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Tayari kuondoa [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Rekebisha" />
+  <String Id="VerifyReadyDlgRepairText" Value="Chagua Rekebisha ili kurejesha usakinishaji." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Tayari kurekebisha [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Sasisha" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Chagua Sasisha ili kusakinisha toleo jipya." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Tayari kusasisha [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Rudi" />
+  <String Id="WaitForCostingDlgText" Value="Inakokotoa nafasi inayohitajika kwenye diski..." />
+  <String Id="WelcomeDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Msaidizi atasakinisha [ProductName]. Chagua Ifuatayo ili kuendelea." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Karibu kwenye usakinishaji wa [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Usakinishaji wa [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Chagua Ifuatayo ili kusasisha [ProductName]." />
+  <String Id="WixUIBack" Value="Rudi" />
+  <String Id="WixUICancel" Value="Ghairi" />
+  <String Id="WixUIFinish" Value="Maliza" />
+  <String Id="WixUIIgnore" Value="Puuza" />
+  <String Id="WixUINext" Value="Ifuatayo" />
+  <String Id="WixUINo" Value="Hapana" />
+  <String Id="WixUIOK" Value="Sawa" />
+  <String Id="WixUIPrint" Value="Chapisha" />
+  <String Id="WixUIRetry" Value="Jaribu tena" />
+  <String Id="WixUIYes" Value="Ndiyo" />
+</WixLocalization>

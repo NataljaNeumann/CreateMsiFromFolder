@@ -1,0 +1,50 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+	<ItemGroup Label="ProjectConfigurations">
+		<ProjectConfiguration Include="Debug|Win32">
+			<Configuration>Debug</Configuration>
+			<Platform>Win32</Platform>
+		</ProjectConfiguration>
+		<ProjectConfiguration Include="Release|Win32">
+			<Configuration>Release</Configuration>
+			<Platform>Win32</Platform>
+		</ProjectConfiguration>
+	</ItemGroup>
+	<PropertyGroup Label="Globals">
+		<ProjectGuid>{4A610552-DA47-4E9D-9996-939F9239BE14}</ProjectGuid>
+		<Keyword>Win32Proj</Keyword>
+		<WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+	</PropertyGroup>
+	<Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+	<PropertyGroup Label="Configuration">
+		<ConfigurationType>DynamicLibrary</ConfigurationType>
+		<PlatformToolset>$(DefaultPlatformToolset)</PlatformToolset>
+		<UseDebugLibraries>false</UseDebugLibraries>
+		<CharacterSet>Unicode</CharacterSet>
+	</PropertyGroup>
+	<Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+	<PropertyGroup>
+		<OutDir>$(MSBuildProjectDirectory)\bin\Win32\$(Configuration)\</OutDir>
+		<IntDir>$(MSBuildProjectDirectory)\obj\Win32\$(Configuration)\</IntDir>
+	</PropertyGroup>
+	<ItemDefinitionGroup>
+		<ClCompile>
+			<LanguageStandard>stdcpp17</LanguageStandard>
+			<ExceptionHandling>Sync</ExceptionHandling>
+			<WarningLevel>Level4</WarningLevel>
+			<RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+			<Optimization Condition="'$(Configuration)' == 'Debug'">Disabled</Optimization>
+			<Optimization Condition="'$(Configuration)' == 'Release'">MaxSpeed</Optimization>
+		</ClCompile>
+		<Link>
+			<ModuleDefinitionFile>BundleLanguageUi.def</ModuleDefinitionFile>
+			<AdditionalDependencies>comctl32.lib;%(AdditionalDependencies)</AdditionalDependencies>
+		</Link>
+	</ItemDefinitionGroup>
+	<ItemGroup>
+		<ClInclude Include="BundleLanguageDialogText.h" />
+		<ClCompile Include="BundleLanguageUi.cpp" />
+		<ResourceCompile Include="BundleLanguageUi.rc" />
+		<None Include="BundleLanguageUi.def" />
+	</ItemGroup>
+	<Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,231 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="vi-VN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Thiết đặt nâng cao" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Cho tất cả người dùng" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Chỉ cho tôi" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Cài đặt" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Tôi đồng ý với các điều khoản cấp phép" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Thỏa thuận cấp phép" />
+  <String Id="BrowseDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Tìm trong:" />
+  <String Id="BrowseDlgDescription" Value="Chọn thư mục đích." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Tạo thư mục mới" />
+  <String Id="BrowseDlgPathLabel" Value="Tên thư mục:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Chọn thư mục khác" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Lên một cấp" />
+  <String Id="CancelDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="CancelDlgText" Value="Bạn có muốn hủy cài đặt không?" />
+  <String Id="CustomizeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Duyệt" />
+  <String Id="CustomizeDlgDescription" Value="Chọn các thành phần và cách cài đặt." />
+  <String Id="CustomizeDlgDiskCost" Value="Dung lượng đĩa" />
+  <String Id="CustomizeDlgLocationLabel" Value="Vị trí:" />
+  <String Id="CustomizeDlgReset" Value="Đặt lại" />
+  <String Id="CustomizeDlgText" Value="Dùng các biểu tượng trong danh sách để chọn cách cài đặt từng thành phần." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Tùy chỉnh cài đặt" />
+  <String Id="CustomizeDlgTree" Value="Các thành phần có sẵn" />
+  <String Id="DiskCostDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Dung lượng đĩa cho các thành phần đã chọn" />
+  <String Id="DiskCostDlgText" Value="Các ổ đĩa được đánh dấu không đủ chỗ. Hãy giải phóng dung lượng, chọn ít thành phần hơn hoặc dùng ổ đĩa khác." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Dung lượng đĩa cần thiết" />
+  <String Id="DowngradeError" Value="Một phiên bản mới hơn của [ProductName] đã được cài đặt." />
+  <String Id="ErrorDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Cài đặt [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Chọn Hoàn tất để đóng trình hướng dẫn." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}Đã hoàn tất" />
+  <String Id="FatalError_Title" Value="Cài đặt [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Quá trình cài đặt dừng do lỗi. Hãy chạy lại trình hướng dẫn để thử lại." />
+  <String Id="FatalErrorDescription2" Value="Chọn Hoàn tất để đóng trình hướng dẫn." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Thao tác thất bại" />
+  <String Id="FeaturesDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Thay đổi" />
+  <String Id="FeaturesDlgDescription" Value="Chọn những thành phần cần cài đặt." />
+  <String Id="FeaturesDlgInstall" Value="Cài đặt" />
+  <String Id="FeaturesDlgItemDescription" Value="Mô tả thành phần" />
+  <String Id="FeaturesDlgItemSize" Value="Kích thước thành phần" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Chọn thành phần" />
+  <String Id="FeaturesDlgTree" Value="Các thành phần có sẵn" />
+  <String Id="FilesInUse_Title" Value="Cài đặt [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Các ứng dụng khác đang sử dụng những tệp cần cập nhật." />
+  <String Id="FilesInUseExit" Value="Đóng" />
+  <String Id="FilesInUseText" Value="Đóng các ứng dụng trong danh sách rồi chọn Thử lại." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Tệp đang được sử dụng" />
+  <String Id="InstallDirDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Thay đổi..." />
+  <String Id="InstallDirDlgDescription" Value="Chọn Tiếp theo để dùng thư mục này hoặc Thay đổi để chọn thư mục khác." />
+  <String Id="InstallDirDlgFolderLabel" Value="Cài đặt [ProductName] vào:" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Thư mục cài đặt" />
+  <String Id="InstallScopeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Thay đổi..." />
+  <String Id="InstallScopeDlgDescription" Value="Chọn những người có thể sử dụng ứng dụng này." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Thư mục cài đặt" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Cho tất cả người dùng" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Cho tất cả người dùng" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Cho tất cả người dùng" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Chỉ cho tôi" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Chỉ cho tôi" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Người dùng và thư mục cài đặt" />
+  <String Id="InvalidDirDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Chọn thư mục cài đặt trên ổ đĩa cục bộ." />
+  <String Id="LicenseAgreementDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Vui lòng đọc kỹ các điều khoản của thỏa thuận cấp phép." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Tôi đồng ý với các điều khoản cấp phép" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Thỏa thuận cấp phép" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Thay đổi" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Thay đổi các thành phần đã cài đặt." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="Không có thành phần nào có thể chọn riêng." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Thay đổi các thành phần đã cài đặt." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Chọn thao tác cho bản cài đặt hiện tại." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Gỡ cài đặt" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Gỡ cài đặt" />
+  <String Id="MaintenanceTypeDlgRemoveDisabledText" Value="Không thể gỡ bản cài đặt này." />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Gỡ cài đặt [ProductName] khỏi thiết bị này." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Sửa chữa" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Sửa chữa" />
+  <String Id="MaintenanceTypeDlgRepairDisabledText" Value="Không thể sửa chữa bản cài đặt này." />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Khôi phục các tệp hoặc thiết đặt cài đặt bị thiếu hay hỏng." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Bảo trì" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Bạn có thể thay đổi, sửa chữa hoặc gỡ cài đặt [ProductName]. Chọn Tiếp theo để tiếp tục." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Bảo trì [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Cài đặt [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Các ứng dụng khác đang sử dụng những tệp cần cập nhật." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Để các ứng dụng mở và khởi động lại máy tính sau." />
+  <String Id="MsiRMFilesInUseText" Value="Các ứng dụng khác đang sử dụng những tệp cần cập nhật." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Tệp đang được sử dụng" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Đóng các ứng dụng và thử mở lại sau khi cài đặt." />
+  <String Id="OutOfDiskDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Không đủ dung lượng đĩa" />
+  <String Id="OutOfDiskDlgText" Value="Các ổ đĩa được đánh dấu không đủ chỗ. Hãy giải phóng dung lượng, chọn ít thành phần hơn hoặc dùng ổ đĩa khác." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Không đủ dung lượng đĩa" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Không đủ dung lượng đĩa" />
+  <String Id="OutOfRbDiskDlgText" Value="Các ổ đĩa được đánh dấu không đủ chỗ. Hãy giải phóng dung lượng, chọn ít thành phần hơn hoặc dùng ổ đĩa khác." />
+  <String Id="OutOfRbDiskDlgText2" Value="Bạn có thể tắt tính năng hoàn tác. Nếu quá trình cài đặt bị gián đoạn, không thể khôi phục trạng thái ban đầu. Chọn Có để chấp nhận rủi ro này." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Không đủ dung lượng đĩa" />
+  <String Id="PrepareDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Trình hướng dẫn đang chuẩn bị cài đặt." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Chào mừng bạn đến với trình cài đặt [ProductName]" />
+  <String Id="ProductCodepage" Value="65001" />
+  <String Id="ProductLanguage" Value="1066" />
+  <String Id="ProgressDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Tiến trình cài đặt" />
+  <String Id="ProgressDlgStatusLabel" Value="Trạng thái" />
+  <String Id="ProgressDlgTextChanging" Value="Đang thay đổi [ProductName]" />
+  <String Id="ProgressDlgTextInstalling" Value="Đang cài đặt [ProductName]" />
+  <String Id="ProgressDlgTextRemoving" Value="Đang gỡ cài đặt [ProductName]" />
+  <String Id="ProgressDlgTextRepairing" Value="Đang sửa chữa [ProductName]" />
+  <String Id="ProgressDlgTextUpdating" Value="Đang cập nhật [ProductName]" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Đang thay đổi [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Đang cài đặt [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Đang gỡ cài đặt [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Đang sửa chữa [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Đang cập nhật [ProductName]" />
+  <String Id="ProgressTextCreateShortcuts" Value="Đang tạo lối tắt" />
+  <String Id="ProgressTextInstallFiles" Value="Đang sao chép tệp" />
+  <String Id="ProgressTextRemoveEnvironmentStrings" Value="Đang xóa biến môi trường" />
+  <String Id="ProgressTextRemoveFiles" Value="Đang xóa tệp" />
+  <String Id="ProgressTextRemoveRegistryValues" Value="Đang xóa giá trị sổ đăng ký" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Đang xóa lối tắt" />
+  <String Id="ProgressTextWriteEnvironmentStrings" Value="Đang cập nhật biến môi trường" />
+  <String Id="ProgressTextWriteRegistryValues" Value="Đang lưu giá trị sổ đăng ký" />
+  <String Id="ResumeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Chọn Cài đặt để tiếp tục lần cài đặt đã bị gián đoạn." />
+  <String Id="ResumeDlgInstall" Value="Cài đặt" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Tiếp tục cài đặt [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Đầy đủ" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Cài đặt tất cả thành phần có sẵn." />
+  <String Id="SetupTypeDlgCompleteText" Value="Cài đặt tất cả thành phần có sẵn." />
+  <String Id="SetupTypeDlgCustomButton" Value="Tùy chỉnh" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Tự chọn các thành phần cần cài đặt." />
+  <String Id="SetupTypeDlgCustomText" Value="Tự chọn các thành phần cần cài đặt." />
+  <String Id="SetupTypeDlgDescription" Value="Chọn kiểu cài đặt bạn muốn." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Kiểu cài đặt" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Thông thường" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Cài đặt các thành phần thường dùng." />
+  <String Id="SetupTypeDlgTypicalText" Value="Cài đặt các thành phần thường dùng." />
+  <String Id="ShortcutName" Value="Tạo MSI từ thư mục" />
+  <String Id="UITextMenuAbsent" Value="Không cài đặt thành phần này" />
+  <String Id="UITextMenuAdvertise" Value="Cài đặt thành phần khi cần" />
+  <String Id="UITextMenuAllCD" Value="Chạy thành phần và các thành phần phụ từ đĩa CD" />
+  <String Id="UITextMenuAllLocal" Value="Cài đặt thành phần và các thành phần phụ trên ổ đĩa cục bộ" />
+  <String Id="UITextMenuAllNetwork" Value="Chạy thành phần và các thành phần phụ từ mạng" />
+  <String Id="UITextMenuCD" Value="Chạy thành phần từ đĩa CD" />
+  <String Id="UITextMenuLocal" Value="Cài đặt thành phần trên ổ đĩa cục bộ" />
+  <String Id="UITextMenuNetwork" Value="Chạy thành phần từ mạng" />
+  <String Id="UITextNewFolder" Value="Thư mục|Thư mục mới" />
+  <String Id="UITextScriptInProgress" Value="Đang thu thập thông tin cài đặt..." />
+  <String Id="UITextSelAbsentAbsent" Value="Không cài đặt thành phần này" />
+  <String Id="UITextSelAbsentAdvertise" Value="Cài đặt thành phần khi cần" />
+  <String Id="UITextSelAbsentCD" Value="Chạy thành phần từ đĩa CD" />
+  <String Id="UITextSelAbsentLocal" Value="Cài đặt thành phần trên ổ đĩa cục bộ" />
+  <String Id="UITextSelAbsentNetwork" Value="Chạy thành phần từ mạng" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Không cài đặt thành phần này" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Cài đặt thành phần khi cần" />
+  <String Id="UITextSelAdvertiseCD" Value="Chạy thành phần từ đĩa CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Cài đặt thành phần trên ổ đĩa cục bộ" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Chạy thành phần từ mạng" />
+  <String Id="UITextSelCDAbsent" Value="Không cài đặt thành phần này" />
+  <String Id="UITextSelCDAdvertise" Value="Cài đặt thành phần khi cần" />
+  <String Id="UITextSelCDCD" Value="Chạy thành phần từ đĩa CD" />
+  <String Id="UITextSelCDLocal" Value="Cài đặt thành phần trên ổ đĩa cục bộ" />
+  <String Id="UITextSelChildCostNeg" Value="Thành phần này giải phóng [1] dung lượng đĩa." />
+  <String Id="UITextSelChildCostPos" Value="Thành phần này cần [1] dung lượng đĩa." />
+  <String Id="UITextSelCostPending" Value="Đang tính dung lượng cần thiết cho thành phần..." />
+  <String Id="UITextSelLocalAbsent" Value="Không cài đặt thành phần này" />
+  <String Id="UITextSelLocalAdvertise" Value="Cài đặt thành phần khi cần" />
+  <String Id="UITextSelLocalCD" Value="Chạy thành phần từ đĩa CD" />
+  <String Id="UITextSelLocalLocal" Value="Cài đặt thành phần trên ổ đĩa cục bộ" />
+  <String Id="UITextSelLocalNetwork" Value="Chạy thành phần từ mạng" />
+  <String Id="UITextSelNetworkAbsent" Value="Không cài đặt thành phần này" />
+  <String Id="UITextSelNetworkAdvertise" Value="Cài đặt thành phần khi cần" />
+  <String Id="UITextSelNetworkLocal" Value="Cài đặt thành phần trên ổ đĩa cục bộ" />
+  <String Id="UITextSelNetworkNetwork" Value="Chạy thành phần từ mạng" />
+  <String Id="UITextTimeRemaining" Value="Thời gian còn lại:{ [1] phút}{ [2] giây}" />
+  <String Id="UITextVolumeCostAvailable" Value="Dung lượng trống" />
+  <String Id="UITextVolumeCostDifference" Value="Chênh lệch" />
+  <String Id="UITextVolumeCostRequired" Value="Dung lượng cần thiết" />
+  <String Id="UITextVolumeCostSize" Value="Dung lượng" />
+  <String Id="UITextVolumeCostVolume" Value="Ổ đĩa" />
+  <String Id="UserExit_Title" Value="Cài đặt [ProductName]" />
+  <String Id="UserExitDescription1" Value="Chạy lại trình hướng dẫn khi bạn sẵn sàng cài đặt [ProductName]." />
+  <String Id="UserExitDescription2" Value="Chọn Hoàn tất để đóng trình hướng dẫn." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Đã hủy cài đặt" />
+  <String Id="VerifyReadyDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Thay đổi" />
+  <String Id="VerifyReadyDlgChangeText" Value="Chọn Thay đổi để áp dụng thiết đặt mới." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Sẵn sàng thay đổi [ProductName]" />
+  <String Id="VerifyReadyDlgInstall" Value="Cài đặt" />
+  <String Id="VerifyReadyDlgInstallText" Value="Chọn Cài đặt để bắt đầu hoặc Quay lại để xem lại thiết đặt." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Sẵn sàng cài đặt [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Gỡ cài đặt" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Chọn Gỡ cài đặt để xóa ứng dụng." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Sẵn sàng gỡ cài đặt [ProductName]" />
+  <String Id="VerifyReadyDlgRepair" Value="Sửa chữa" />
+  <String Id="VerifyReadyDlgRepairText" Value="Chọn Sửa chữa để khôi phục bản cài đặt." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Sẵn sàng sửa chữa [ProductName]" />
+  <String Id="VerifyReadyDlgUpdate" Value="Cập nhật" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Chọn Cập nhật để cài đặt phiên bản mới." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Sẵn sàng cập nhật [ProductName]" />
+  <String Id="WaitForCostingDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Quay lại" />
+  <String Id="WaitForCostingDlgText" Value="Đang tính dung lượng đĩa cần thiết..." />
+  <String Id="WelcomeDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Trình hướng dẫn này sẽ cài đặt [ProductName]. Chọn Tiếp theo để tiếp tục." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Chào mừng bạn đến với trình cài đặt [ProductName]" />
+  <String Id="WelcomeEulaDlg_Title" Value="Cài đặt [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Chọn Tiếp theo để cập nhật [ProductName]." />
+  <String Id="WixUIBack" Value="Quay lại" />
+  <String Id="WixUICancel" Value="Hủy" />
+  <String Id="WixUIFinish" Value="Hoàn tất" />
+  <String Id="WixUIIgnore" Value="Bỏ qua" />
+  <String Id="WixUINext" Value="Tiếp theo" />
+  <String Id="WixUINo" Value="Không" />
+  <String Id="WixUIOK" Value="Đồng ý" />
+  <String Id="WixUIPrint" Value="In" />
+  <String Id="WixUIRetry" Value="Thử lại" />
+  <String Id="WixUIYes" Value="Có" />
+</WixLocalization>

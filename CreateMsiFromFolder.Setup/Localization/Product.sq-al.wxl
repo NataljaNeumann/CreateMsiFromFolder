@@ -1,0 +1,7 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="sq-AL">
+  <String Id="ProductLanguage" Value="1052" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="DowngradeError" Value="Një version më i ri i [ProductName] është instaluar tashmë." />
+  <String Id="ShortcutName" Value="Krijo MSI nga dosja" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+</WixLocalization>

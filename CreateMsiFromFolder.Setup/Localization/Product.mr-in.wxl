@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="mr-IN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="प्रगत सेटिंग्ज" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="सर्व वापरकर्त्यांसाठी" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="फक्त माझ्यासाठी" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="स्थापित करा" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="मी परवान्याच्या अटी स्वीकारतो" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}परवाना करार" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="BrowseDlgComboLabel" Value="येथे शोधा:" />
+  <String Id="BrowseDlgDescription" Value="फाइलांसाठी फोल्डर निवडा." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="नवीन फोल्डर तयार करा" />
+  <String Id="BrowseDlgPathLabel" Value="फोल्डरचे नाव:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}दुसरा फोल्डर निवडा" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="एक स्तर वर जा" />
+  <String Id="CancelDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="CancelDlgText" Value="स्थापना रद्द करायची आहे का?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="CustomizeDlgBrowse" Value="ब्राउझ करा" />
+  <String Id="CustomizeDlgDescription" Value="घटक आणि ते स्थापित करण्याची पद्धत निवडा." />
+  <String Id="CustomizeDlgDiskCost" Value="डिस्कची जागा" />
+  <String Id="CustomizeDlgLocationLabel" Value="स्थान:" />
+  <String Id="CustomizeDlgReset" Value="मूळ स्थिती" />
+  <String Id="CustomizeDlgText" Value="प्रत्येक घटक कसा स्थापित करायचा ते निवडण्यासाठी यादीतील चिन्हे वापरा." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}स्थापना सानुकूल करा" />
+  <String Id="CustomizeDlgTree" Value="उपलब्ध घटक" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="DiskCostDlgDescription" Value="निवडलेल्या घटकांसाठी लागणारी जागा" />
+  <String Id="DiskCostDlgText" Value="चिन्हांकित ड्राइव्हवर पुरेशी जागा नाही. जागा मोकळी करा, कमी घटक निवडा किंवा दुसरा ड्राइव्ह वापरा." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}डिस्कवर लागणारी जागा" />
+  <String Id="DowngradeError" Value="[ProductName] ची अधिक नवीन आवृत्ती आधीच स्थापित आहे." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="ExitDialog_Title" Value="[ProductName] स्थापना" />
+  <String Id="ExitDialogDescription" Value="सहाय्यक बंद करण्यासाठी «समाप्त» निवडा." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}पूर्ण झाले" />
+  <String Id="FatalError_Title" Value="[ProductName] स्थापना" />
+  <String Id="FatalErrorDescription1" Value="त्रुटीमुळे स्थापना थांबली. पुन्हा प्रयत्न करण्यासाठी सहाय्यक चालवा." />
+  <String Id="FatalErrorDescription2" Value="सहाय्यक बंद करण्यासाठी «समाप्त» निवडा." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}कार्य अयशस्वी झाले" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="FeaturesDlgChange" Value="बदला" />
+  <String Id="FeaturesDlgDescription" Value="स्थापित करायचे घटक निवडा." />
+  <String Id="FeaturesDlgInstall" Value="स्थापित करा" />
+  <String Id="FeaturesDlgItemDescription" Value="घटकाचे वर्णन" />
+  <String Id="FeaturesDlgItemSize" Value="घटकाचा आकार" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}घटक निवडा" />
+  <String Id="FeaturesDlgTree" Value="उपलब्ध घटक" />
+  <String Id="FilesInUse_Title" Value="[ProductName] स्थापना" />
+  <String Id="FilesInUseDescription" Value="अद्ययावत करायच्या फाइल इतर ॲप्स वापरत आहेत." />
+  <String Id="FilesInUseExit" Value="बंद करा" />
+  <String Id="FilesInUseText" Value="यादीतील ॲप्स बंद करून «पुन्हा प्रयत्न» निवडा." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}वापरात असलेल्या फाइल" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="InstallDirDlgChange" Value="बदला…" />
+  <String Id="InstallDirDlgDescription" Value="हा फोल्डर वापरण्यासाठी «पुढे» किंवा दुसरा निवडण्यासाठी «बदला» दाबा." />
+  <String Id="InstallDirDlgFolderLabel" Value="स्थापना फोल्डर" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}स्थापना फोल्डर" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="InstallScopeDlgChange" Value="बदला…" />
+  <String Id="InstallScopeDlgDescription" Value="ॲप कोण वापरू शकते ते निवडा." />
+  <String Id="InstallScopeDlgFolderLabel" Value="स्थापना फोल्डर" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="सर्व वापरकर्त्यांसाठी" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}सर्व वापरकर्त्यांसाठी" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="सर्व वापरकर्त्यांसाठी" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}फक्त माझ्यासाठी" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="फक्त माझ्यासाठी" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}वापरकर्ते आणि स्थापना फोल्डर" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="InvalidDirDlgText" Value="स्थानिक ड्राइव्हवरील फोल्डर निवडा." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="LicenseAgreementDlgDescription" Value="परवाना करार काळजीपूर्वक वाचा." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="मी परवान्याच्या अटी स्वीकारतो" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}परवाना करार" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="बदला" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="स्थापित घटक बदला." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="स्वतंत्रपणे निवडता येणारे घटक नाहीत." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="स्थापित घटक बदला." />
+  <String Id="MaintenanceTypeDlgDescription" Value="सध्याच्या स्थापनेसाठी कृती निवडा." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="काढून टाका" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="काढून टाका" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="उपकरणावरून [ProductName] काढा." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="दुरुस्त करा" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="दुरुस्त करा" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="गहाळ किंवा खराब झालेल्या फाइल व सेटिंग्ज पुनर्संचयित करा." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}देखभाल" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="आपण [ProductName] बदलू, दुरुस्त करू किंवा काढू शकता. «पुढे» निवडा." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] देखभाल" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] स्थापना" />
+  <String Id="MsiRMFilesInUseDescription" Value="अद्ययावत करायच्या फाइल इतर ॲप्स वापरत आहेत." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="ॲप्स उघडी ठेवा आणि नंतर संगणक रीस्टार्ट करा." />
+  <String Id="MsiRMFilesInUseText" Value="अद्ययावत करायच्या फाइल इतर ॲप्स वापरत आहेत." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}वापरात असलेल्या फाइल" />
+  <String Id="MsiRMFilesInUseUseRM" Value="ॲप्स बंद करा आणि स्थापनेनंतर ती पुन्हा उघडण्याचा प्रयत्न करा." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="OutOfDiskDlgDescription" Value="डिस्कवर पुरेशी जागा नाही" />
+  <String Id="OutOfDiskDlgText" Value="चिन्हांकित ड्राइव्हवर पुरेशी जागा नाही. जागा मोकळी करा, कमी घटक निवडा किंवा दुसरा ड्राइव्ह वापरा." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}डिस्कवर पुरेशी जागा नाही" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="OutOfRbDiskDlgDescription" Value="डिस्कवर पुरेशी जागा नाही" />
+  <String Id="OutOfRbDiskDlgText" Value="चिन्हांकित ड्राइव्हवर पुरेशी जागा नाही. जागा मोकळी करा, कमी घटक निवडा किंवा दुसरा ड्राइव्ह वापरा." />
+  <String Id="OutOfRbDiskDlgText2" Value="आपण पूर्वस्थिती पुनर्संचयित करण्याची सुविधा बंद करू शकता. स्थापना खंडित झाल्यास पूर्वस्थिती परत आणता येणार नाही. जोखीम मान्य असल्यास «होय» निवडा." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}डिस्कवर पुरेशी जागा नाही" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="PrepareDlgDescription" Value="स्थापनेची तयारी होत आहे." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] च्या स्थापनेत स्वागत आहे" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1102. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="ProgressDlgProgressBar" Value="स्थापनेची प्रगती" />
+  <String Id="ProgressDlgStatusLabel" Value="स्थिती" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] बदलत आहे" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] स्थापित होत आहे" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] काढले जात आहे" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] दुरुस्त होत आहे" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] अद्ययावत होत आहे" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] बदलत आहे" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] स्थापित होत आहे" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] काढले जात आहे" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] दुरुस्त होत आहे" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] अद्ययावत होत आहे" />
+  <String Id="ProgressTextInstallFiles" Value="फाइल कॉपी होत आहेत" />
+  <String Id="ProgressTextRemoveFiles" Value="फाइल काढल्या जात आहेत" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="ResumeDlgDescription" Value="सुरू ठेवण्यासाठी स्थापना बटण निवडा." />
+  <String Id="ResumeDlgInstall" Value="स्थापित करा" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ची स्थापना पुन्हा सुरू करा" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="SetupTypeDlgCompleteButton" Value="पूर्ण" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="सर्व उपलब्ध घटक स्थापित करा." />
+  <String Id="SetupTypeDlgCompleteText" Value="सर्व उपलब्ध घटक स्थापित करा." />
+  <String Id="SetupTypeDlgCustomButton" Value="सानुकूल" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="आवश्यक घटक निवडा." />
+  <String Id="SetupTypeDlgCustomText" Value="आवश्यक घटक निवडा." />
+  <String Id="SetupTypeDlgDescription" Value="स्थापनेचा प्रकार निवडा." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}स्थापनेचा प्रकार" />
+  <String Id="SetupTypeDlgTypicalButton" Value="नेहमीची" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="नेहमीचे घटक स्थापित करा." />
+  <String Id="SetupTypeDlgTypicalText" Value="नेहमीचे घटक स्थापित करा." />
+  <String Id="ShortcutName" Value="फोल्डरमधून MSI तयार करा" />
+  <String Id="UITextMenuAbsent" Value="हा घटक स्थापित करू नका" />
+  <String Id="UITextMenuAdvertise" Value="गरज असेल तेव्हा घटक स्थापित करा" />
+  <String Id="UITextMenuAllCD" Value="घटक आणि उपघटक CD वरून चालवा" />
+  <String Id="UITextMenuAllLocal" Value="घटक आणि उपघटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextMenuAllNetwork" Value="घटक आणि उपघटक नेटवर्कवरून चालवा" />
+  <String Id="UITextMenuCD" Value="घटक CD वरून चालवा" />
+  <String Id="UITextMenuLocal" Value="घटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextMenuNetwork" Value="घटक नेटवर्कवरून चालवा" />
+  <String Id="UITextNewFolder" Value="फोल्डर|नवीन फोल्डर" />
+  <String Id="UITextScriptInProgress" Value="स्थापनेची माहिती गोळा होत आहे…" />
+  <String Id="UITextSelAbsentAbsent" Value="हा घटक स्थापित करू नका" />
+  <String Id="UITextSelAbsentAdvertise" Value="गरज असेल तेव्हा घटक स्थापित करा" />
+  <String Id="UITextSelAbsentCD" Value="घटक CD वरून चालवा" />
+  <String Id="UITextSelAbsentLocal" Value="घटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextSelAbsentNetwork" Value="घटक नेटवर्कवरून चालवा" />
+  <String Id="UITextSelAdvertiseAbsent" Value="हा घटक स्थापित करू नका" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="गरज असेल तेव्हा घटक स्थापित करा" />
+  <String Id="UITextSelAdvertiseCD" Value="घटक CD वरून चालवा" />
+  <String Id="UITextSelAdvertiseLocal" Value="घटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextSelAdvertiseNetwork" Value="घटक नेटवर्कवरून चालवा" />
+  <String Id="UITextSelCDAbsent" Value="हा घटक स्थापित करू नका" />
+  <String Id="UITextSelCDAdvertise" Value="गरज असेल तेव्हा घटक स्थापित करा" />
+  <String Id="UITextSelCDCD" Value="घटक CD वरून चालवा" />
+  <String Id="UITextSelCDLocal" Value="घटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextSelChildCostNeg" Value="हा घटक [1] जागा मोकळी करतो." />
+  <String Id="UITextSelChildCostPos" Value="या घटकासाठी [1] जागा लागते." />
+  <String Id="UITextSelCostPending" Value="घटकासाठी लागणारी जागा मोजली जात आहे…" />
+  <String Id="UITextSelLocalAbsent" Value="हा घटक स्थापित करू नका" />
+  <String Id="UITextSelLocalAdvertise" Value="गरज असेल तेव्हा घटक स्थापित करा" />
+  <String Id="UITextSelLocalCD" Value="घटक CD वरून चालवा" />
+  <String Id="UITextSelLocalLocal" Value="घटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextSelLocalNetwork" Value="घटक नेटवर्कवरून चालवा" />
+  <String Id="UITextSelNetworkAbsent" Value="हा घटक स्थापित करू नका" />
+  <String Id="UITextSelNetworkAdvertise" Value="गरज असेल तेव्हा घटक स्थापित करा" />
+  <String Id="UITextSelNetworkLocal" Value="घटक स्थानिक ड्राइव्हवर स्थापित करा" />
+  <String Id="UITextSelNetworkNetwork" Value="घटक नेटवर्कवरून चालवा" />
+  <String Id="UITextVolumeCostAvailable" Value="मोकळी जागा" />
+  <String Id="UITextVolumeCostDifference" Value="फरक" />
+  <String Id="UITextVolumeCostRequired" Value="लागणारी जागा" />
+  <String Id="UITextVolumeCostSize" Value="क्षमता" />
+  <String Id="UITextVolumeCostVolume" Value="ड्राइव्ह" />
+  <String Id="UserExit_Title" Value="[ProductName] स्थापना" />
+  <String Id="UserExitDescription1" Value="तयार झाल्यावर स्थापक पुन्हा चालवा." />
+  <String Id="UserExitDescription2" Value="सहाय्यक बंद करण्यासाठी «समाप्त» निवडा." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}स्थापना रद्द झाली" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="VerifyReadyDlgChange" Value="बदला" />
+  <String Id="VerifyReadyDlgChangeText" Value="सेटिंग्ज लागू करण्यासाठी «बदला» निवडा." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName] बदलण्यासाठी तयार" />
+  <String Id="VerifyReadyDlgInstall" Value="स्थापित करा" />
+  <String Id="VerifyReadyDlgInstallText" Value="सुरू करण्यासाठी स्थापना बटण निवडा." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] स्थापनेसाठी तयार" />
+  <String Id="VerifyReadyDlgRemove" Value="काढून टाका" />
+  <String Id="VerifyReadyDlgRemoveText" Value="सुरू ठेवण्यासाठी काढण्याचे बटण निवडा." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName] काढण्यासाठी तयार" />
+  <String Id="VerifyReadyDlgRepair" Value="दुरुस्त करा" />
+  <String Id="VerifyReadyDlgRepairText" Value="सुरू ठेवण्यासाठी दुरुस्ती बटण निवडा." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName] दुरुस्तीसाठी तयार" />
+  <String Id="VerifyReadyDlgUpdate" Value="अद्ययावत करा" />
+  <String Id="VerifyReadyDlgUpdateText" Value="नवीन आवृत्ती स्थापित करण्यासाठी अद्ययावत करण्याचे बटण निवडा." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName] अद्ययावत करण्यासाठी तयार" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="WaitForCostingDlgReturn" Value="मागे" />
+  <String Id="WaitForCostingDlgText" Value="डिस्कवर लागणाऱ्या जागेची गणना होत आहे…" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="WelcomeDlgDescription" Value="हा सहाय्यक [ProductName] स्थापित करेल. सुरू ठेवण्यासाठी «पुढे» निवडा." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] च्या स्थापनेत स्वागत आहे" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] स्थापना" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName] अद्ययावत करण्यासाठी «पुढे» निवडा." />
+  <String Id="WixUIBack" Value="मागे" />
+  <String Id="WixUICancel" Value="रद्द करा" />
+  <String Id="WixUIFinish" Value="समाप्त" />
+  <String Id="WixUIIgnore" Value="दुर्लक्ष" />
+  <String Id="WixUINext" Value="पुढे" />
+  <String Id="WixUINo" Value="नाही" />
+  <String Id="WixUIOK" Value="ठीक आहे" />
+  <String Id="WixUIPrint" Value="छापा" />
+  <String Id="WixUIRetry" Value="पुन्हा प्रयत्न" />
+  <String Id="WixUIYes" Value="होय" />
+</WixLocalization>

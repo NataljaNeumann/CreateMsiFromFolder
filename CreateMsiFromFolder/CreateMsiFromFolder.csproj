@@ -52,6 +52,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Program.cs" />
+    <Compile Include="SetupProjectGenerator.cs" />
+    <Compile Include="SetupSolutionUpdater.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\Resources.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -61,6 +63,23 @@
     <Compile Include="ReflectionExtensions.cs" />
   </ItemGroup>
   <ItemGroup>
+    <EmbeddedResource Include="..\CreateMsiFromFolder.Setup\CreateMsiFromFolder.Setup.wixproj;..\CreateMsiFromFolder.Setup\Product.wxs;..\CreateMsiFromFolder.Setup\InstallMsiLocalized.ps1;..\TestMsiLanguages.cmd">
+      <Link>SetupTemplates\%(Filename)%(Extension)</Link>
+      <LogicalName>SetupTemplate/%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\CreateMsiFromFolder.Setup\Build\*.ps1;..\CreateMsiFromFolder.Setup\Build\InstallerDatabase.cs">
+      <Link>SetupTemplates\Build\%(Filename)%(Extension)</Link>
+      <LogicalName>SetupTemplate/Build/%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\CreateMsiFromFolder.Setup\Localization\*.wxl">
+      <WithCulture>false</WithCulture>
+      <Link>SetupTemplates\Localization\%(Filename)%(Extension)</Link>
+      <LogicalName>SetupTemplate/Localization/%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="..\CreateMsiFromFolder.MsiBundleUncompressed\CreateMsiFromFolder.MsiBundleUncompressed.vcxproj;..\CreateMsiFromFolder.MsiBundleUncompressed\MsiLauncher.inl;..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.cpp;..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.rc;..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageDialogText.h">
+      <Link>SetupTemplates\Bundle\%(Filename)%(Extension)</Link>
+      <LogicalName>SetupTemplate/Bundle/%(Filename)%(Extension)</LogicalName>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -101,10 +120,26 @@ if "$(ConfigurationName)" == "Release" (
 
 	copy /Y "$(SolutionDir)*.sln" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
 	copy /Y "$(SolutionDir)README.md" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
+	copy /Y "$(ProjectDir)..\TestMsiLanguages.cmd" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
 	copy /Y "$(ProjectDir)*.csproj" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
 	copy /Y "$(SolutionDir).gitignore" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\"
 	copy /Y "$(SolutionDir).github\workflows\*.*"  "$(TargetDir)ZZ_SOURCE_CODE_ZZ\.github\workflows\"
 	copy /Y "$(ProjectDir)*.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
+	if not exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Build" mkdir "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Build"
+	if not exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Localization" mkdir "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Localization"
+	copy /Y "$(ProjectDir)..\$(ProjectName).Setup\*.wixproj" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).Setup\Product.wxs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).Setup\InstallMsiLocalized.ps1" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).Setup\Build\*.ps1" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Build\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).Setup\Build\InstallerDatabase.cs" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Build\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).Setup\Localization\*.wxl" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).Setup\Localization\"
+	if not exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).MsiBundleUncompressed" mkdir "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).MsiBundleUncompressed"
+	if not exist "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).BundleLanguageUi" mkdir "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).BundleLanguageUi"
+	copy /Y "$(ProjectDir)..\$(ProjectName).MsiBundleUncompressed\$(ProjectName).MsiBundleUncompressed.vcxproj" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).MsiBundleUncompressed\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).MsiBundleUncompressed\MsiLauncher.inl" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).MsiBundleUncompressed\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).BundleLanguageUi\BundleLanguageUi.cpp" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).BundleLanguageUi\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).BundleLanguageUi\BundleLanguageUi.rc" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).BundleLanguageUi\"
+	copy /Y "$(ProjectDir)..\$(ProjectName).BundleLanguageUi\BundleLanguageDialogText.h" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName).BundleLanguageUi\"
 	copy /Y "$(ProjectDir)*.rtf" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
 	copy /Y "$(ProjectDir)*.config" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"
 	rem copy /Y "$(ProjectDir)*.ico" "$(TargetDir)ZZ_SOURCE_CODE_ZZ\$(ProjectName)\"

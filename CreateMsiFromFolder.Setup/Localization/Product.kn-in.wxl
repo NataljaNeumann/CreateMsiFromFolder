@@ -1,0 +1,223 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="kn-IN" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="ಸುಧಾರಿತ ಸೆಟ್ಟಿಂಗ್‌ಗಳು" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="ಎಲ್ಲ ಬಳಕೆದಾರರಿಗೆ" />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="ನನಗೆ ಮಾತ್ರ" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="ಸ್ಥಾಪಿಸಿ" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="ನಾನು ಪರವಾನಗಿಯ ಷರತ್ತುಗಳನ್ನು ಒಪ್ಪುತ್ತೇನೆ" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}ಪರವಾನಗಿ ಒಪ್ಪಂದ" />
+  <String Id="BrowseDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="BrowseDlgComboLabel" Value="ಇಲ್ಲಿ ಹುಡುಕಿ:" />
+  <String Id="BrowseDlgDescription" Value="ಫೈಲ್‌ಗಳಿಗೆ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="ಹೊಸ ಫೋಲ್ಡರ್ ರಚಿಸಿ" />
+  <String Id="BrowseDlgPathLabel" Value="ಫೋಲ್ಡರ್ ಹೆಸರು:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}ಬೇರೆ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="ಒಂದು ಹಂತ ಮೇಲೆ ಹೋಗಿ" />
+  <String Id="CancelDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="CancelDlgText" Value="ಸ್ಥಾಪನೆಯನ್ನು ರದ್ದುಗೊಳಿಸಬೇಕೇ?" />
+  <String Id="CustomizeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="CustomizeDlgBrowse" Value="ಬ್ರೌಸ್ ಮಾಡಿ" />
+  <String Id="CustomizeDlgDescription" Value="ಘಟಕಗಳು ಮತ್ತು ಅವುಗಳ ಸ್ಥಾಪನಾ ವಿಧಾನವನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="CustomizeDlgDiskCost" Value="ಡಿಸ್ಕ್ ಜಾಗ" />
+  <String Id="CustomizeDlgLocationLabel" Value="ಸ್ಥಳ:" />
+  <String Id="CustomizeDlgReset" Value="ಮರುಹೊಂದಿಸಿ" />
+  <String Id="CustomizeDlgText" Value="ಪ್ರತಿ ಘಟಕದ ಸ್ಥಾಪನಾ ವಿಧಾನವನ್ನು ಆರಿಸಲು ಪಟ್ಟಿಯ ಐಕಾನ್‌ಗಳನ್ನು ಬಳಸಿ." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}ಸ್ಥಾಪನೆಯನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ" />
+  <String Id="CustomizeDlgTree" Value="ಲಭ್ಯ ಘಟಕಗಳು" />
+  <String Id="DiskCostDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="DiskCostDlgDescription" Value="ಆಯ್ದ ಘಟಕಗಳಿಗೆ ಬೇಕಾದ ಡಿಸ್ಕ್ ಜಾಗ" />
+  <String Id="DiskCostDlgText" Value="ಗುರುತಿಸಿದ ಡ್ರೈವ್‌ಗಳಲ್ಲಿ ಜಾಗ ಸಾಲದು. ಜಾಗ ತೆರವುಗೊಳಿಸಿ, ಕಡಿಮೆ ಘಟಕಗಳನ್ನು ಆರಿಸಿ ಅಥವಾ ಬೇರೆ ಡ್ರೈವ್ ಬಳಸಿ." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}ಅಗತ್ಯ ಡಿಸ್ಕ್ ಜಾಗ" />
+  <String Id="DowngradeError" Value="[ProductName] ನ ಹೊಸ ಆವೃತ್ತಿ ಈಗಾಗಲೇ ಸ್ಥಾಪನೆಯಾಗಿದೆ." />
+  <String Id="ErrorDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="ExitDialog_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="ExitDialogDescription" Value="ಸಹಾಯಕವನ್ನು ಮುಚ್ಚಲು «ಮುಗಿಸಿ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}ಪೂರ್ಣಗೊಂಡಿದೆ" />
+  <String Id="FatalError_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="FatalErrorDescription1" Value="ದೋಷದಿಂದ ಸ್ಥಾಪನೆ ನಿಂತಿದೆ. ಮರುಪ್ರಯತ್ನಿಸಲು ಸಹಾಯಕವನ್ನು ಮತ್ತೆ ಚಲಾಯಿಸಿ." />
+  <String Id="FatalErrorDescription2" Value="ಸಹಾಯಕವನ್ನು ಮುಚ್ಚಲು «ಮುಗಿಸಿ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}ಕಾರ್ಯಾಚರಣೆ ವಿಫಲವಾಯಿತು" />
+  <String Id="FeaturesDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="FeaturesDlgChange" Value="ಬದಲಿಸಿ" />
+  <String Id="FeaturesDlgDescription" Value="ಸ್ಥಾಪಿಸಬೇಕಾದ ಘಟಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="FeaturesDlgInstall" Value="ಸ್ಥಾಪಿಸಿ" />
+  <String Id="FeaturesDlgItemDescription" Value="ಘಟಕದ ವಿವರಣೆ" />
+  <String Id="FeaturesDlgItemSize" Value="ಘಟಕದ ಗಾತ್ರ" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}ಘಟಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ" />
+  <String Id="FeaturesDlgTree" Value="ಲಭ್ಯ ಘಟಕಗಳು" />
+  <String Id="FilesInUse_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="FilesInUseDescription" Value="ನವೀಕರಿಸಬೇಕಾದ ಫೈಲ್‌ಗಳನ್ನು ಇತರ ಆ್ಯಪ್‌ಗಳು ಬಳಸುತ್ತಿವೆ." />
+  <String Id="FilesInUseExit" Value="ಮುಚ್ಚಿ" />
+  <String Id="FilesInUseText" Value="ಪಟ್ಟಿಯ ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚಿ «ಮರುಪ್ರಯತ್ನಿಸಿ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}ಬಳಕೆಯಲ್ಲಿರುವ ಫೈಲ್‌ಗಳು" />
+  <String Id="InstallDirDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="InstallDirDlgChange" Value="ಬದಲಿಸಿ…" />
+  <String Id="InstallDirDlgDescription" Value="ಈ ಫೋಲ್ಡರ್ ಬಳಸಲು «ಮುಂದೆ» ಅಥವಾ ಬೇರೊಂದನ್ನು ಆಯ್ಕೆಮಾಡಲು «ಬದಲಿಸಿ» ಒತ್ತಿ." />
+  <String Id="InstallDirDlgFolderLabel" Value="ಸ್ಥಾಪನಾ ಫೋಲ್ಡರ್" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}ಸ್ಥಾಪನಾ ಫೋಲ್ಡರ್" />
+  <String Id="InstallScopeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="InstallScopeDlgChange" Value="ಬದಲಿಸಿ…" />
+  <String Id="InstallScopeDlgDescription" Value="ಆ್ಯಪ್ ಅನ್ನು ಯಾರು ಬಳಸಬಹುದು ಎಂಬುದನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="InstallScopeDlgFolderLabel" Value="ಸ್ಥಾಪನಾ ಫೋಲ್ಡರ್" />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="ಎಲ್ಲ ಬಳಕೆದಾರರಿಗೆ" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}ಎಲ್ಲ ಬಳಕೆದಾರರಿಗೆ" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="ಎಲ್ಲ ಬಳಕೆದಾರರಿಗೆ" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}ನನಗೆ ಮಾತ್ರ" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="ನನಗೆ ಮಾತ್ರ" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}ಬಳಕೆದಾರರು ಮತ್ತು ಸ್ಥಾಪನಾ ಫೋಲ್ಡರ್" />
+  <String Id="InvalidDirDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="InvalidDirDlgText" Value="ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿರುವ ಫೋಲ್ಡರ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="LicenseAgreementDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="LicenseAgreementDlgDescription" Value="ಪರವಾನಗಿ ಒಪ್ಪಂದವನ್ನು ಎಚ್ಚರಿಕೆಯಿಂದ ಓದಿ." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="ನಾನು ಪರವಾನಗಿಯ ಷರತ್ತುಗಳನ್ನು ಒಪ್ಪುತ್ತೇನೆ" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}ಪರವಾನಗಿ ಒಪ್ಪಂದ" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="ಬದಲಿಸಿ" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="ಸ್ಥಾಪಿಸಿದ ಘಟಕಗಳನ್ನು ಬದಲಿಸಿ." />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="ಪ್ರತ್ಯೇಕವಾಗಿ ಆಯ್ಕೆಮಾಡಬಹುದಾದ ಘಟಕಗಳಿಲ್ಲ." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="ಸ್ಥಾಪಿಸಿದ ಘಟಕಗಳನ್ನು ಬದಲಿಸಿ." />
+  <String Id="MaintenanceTypeDlgDescription" Value="ಪ್ರಸ್ತುತ ಸ್ಥಾಪನೆಗಾಗಿ ಕ್ರಿಯೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="ಸ್ಥಾಪನೆ ತೆಗೆದುಹಾಕಿ" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="ಸ್ಥಾಪನೆ ತೆಗೆದುಹಾಕಿ" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="ಸಾಧನದಿಂದ [ProductName] ಅನ್ನು ತೆಗೆದುಹಾಕಿ." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="ದುರಸ್ತಿಗೊಳಿಸಿ" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="ದುರಸ್ತಿಗೊಳಿಸಿ" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="ಕಾಣೆಯಾದ ಅಥವಾ ಹಾಳಾದ ಫೈಲ್‌ಗಳನ್ನು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}ನಿರ್ವಹಣೆ" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="ನೀವು [ProductName] ಅನ್ನು ಬದಲಾಯಿಸಬಹುದು, ದುರಸ್ತಿ ಮಾಡಬಹುದು ಅಥವಾ ತೆಗೆದುಹಾಕಬಹುದು. «ಮುಂದೆ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ನಿರ್ವಹಣೆ" />
+  <String Id="MsiRMFilesInUse_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="MsiRMFilesInUseDescription" Value="ನವೀಕರಿಸಬೇಕಾದ ಫೈಲ್‌ಗಳನ್ನು ಇತರ ಆ್ಯಪ್‌ಗಳು ಬಳಸುತ್ತಿವೆ." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="ಆ್ಯಪ್‌ಗಳನ್ನು ತೆರೆದಿಟ್ಟು ಕಂಪ್ಯೂಟರ್ ಅನ್ನು ನಂತರ ಮರುಪ್ರಾರಂಭಿಸಿ." />
+  <String Id="MsiRMFilesInUseText" Value="ನವೀಕರಿಸಬೇಕಾದ ಫೈಲ್‌ಗಳನ್ನು ಇತರ ಆ್ಯಪ್‌ಗಳು ಬಳಸುತ್ತಿವೆ." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}ಬಳಕೆಯಲ್ಲಿರುವ ಫೈಲ್‌ಗಳು" />
+  <String Id="MsiRMFilesInUseUseRM" Value="ಆ್ಯಪ್‌ಗಳನ್ನು ಮುಚ್ಚಿ, ಸ್ಥಾಪನೆಯ ನಂತರ ಮತ್ತೆ ತೆರೆಯಲು ಪ್ರಯತ್ನಿಸಿ." />
+  <String Id="OutOfDiskDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="OutOfDiskDlgDescription" Value="ಡಿಸ್ಕ್ ಜಾಗ ಸಾಲದು" />
+  <String Id="OutOfDiskDlgText" Value="ಗುರುತಿಸಿದ ಡ್ರೈವ್‌ಗಳಲ್ಲಿ ಜಾಗ ಸಾಲದು. ಜಾಗ ತೆರವುಗೊಳಿಸಿ, ಕಡಿಮೆ ಘಟಕಗಳನ್ನು ಆರಿಸಿ ಅಥವಾ ಬೇರೆ ಡ್ರೈವ್ ಬಳಸಿ." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}ಡಿಸ್ಕ್ ಜಾಗ ಸಾಲದು" />
+  <String Id="OutOfRbDiskDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="OutOfRbDiskDlgDescription" Value="ಡಿಸ್ಕ್ ಜಾಗ ಸಾಲದು" />
+  <String Id="OutOfRbDiskDlgText" Value="ಗುರುತಿಸಿದ ಡ್ರೈವ್‌ಗಳಲ್ಲಿ ಜಾಗ ಸಾಲದು. ಜಾಗ ತೆರವುಗೊಳಿಸಿ, ಕಡಿಮೆ ಘಟಕಗಳನ್ನು ಆರಿಸಿ ಅಥವಾ ಬೇರೆ ಡ್ರೈವ್ ಬಳಸಿ." />
+  <String Id="OutOfRbDiskDlgText2" Value="ಹಿಂದಿನ ಸ್ಥಿತಿಗೆ ಮರಳುವ ಆಯ್ಕೆಯನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಬಹುದು. ಸ್ಥಾಪನೆ ನಿಂತರೆ ಹಿಂದಿನ ಸ್ಥಿತಿಯನ್ನು ಮರುಸ್ಥಾಪಿಸಲಾಗುವುದಿಲ್ಲ. ಅಪಾಯ ಒಪ್ಪಲು «ಹೌದು» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}ಡಿಸ್ಕ್ ಜಾಗ ಸಾಲದು" />
+  <String Id="PrepareDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="PrepareDlgDescription" Value="ಸ್ಥಾಪನೆ ಸಿದ್ಧವಾಗುತ್ತಿದೆ." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ಸ್ಥಾಪನೆಗೆ ಸ್ವಾಗತ" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- ICE24 rejects 1099. EmbedTransforms.ps1 assigns it to the localized transform. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="ProgressDlgProgressBar" Value="ಸ್ಥಾಪನೆಯ ಪ್ರಗತಿ" />
+  <String Id="ProgressDlgStatusLabel" Value="ಸ್ಥಿತಿ" />
+  <String Id="ProgressDlgTextChanging" Value="[ProductName] ಬದಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] ಸ್ಥಾಪನೆಯಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] ತೆಗೆದುಹಾಕಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTextRepairing" Value="[ProductName] ದುರಸ್ತಿಯಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}[ProductName] ಬದಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}[ProductName] ಸ್ಥಾಪನೆಯಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}[ProductName] ತೆಗೆದುಹಾಕಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}[ProductName] ದುರಸ್ತಿಯಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}[ProductName] ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressTextInstallFiles" Value="ಫೈಲ್‌ಗಳನ್ನು ನಕಲಿಸಲಾಗುತ್ತಿದೆ" />
+  <String Id="ProgressTextRemoveFiles" Value="ಫೈಲ್‌ಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತಿದೆ" />
+  <String Id="ResumeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="ResumeDlgDescription" Value="ಮುಂದುವರಿಯಲು ಸ್ಥಾಪನಾ ಬಟನ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="ResumeDlgInstall" Value="ಸ್ಥಾಪಿಸಿ" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ಸ್ಥಾಪನೆಯನ್ನು ಮುಂದುವರಿಸಿ" />
+  <String Id="SetupTypeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="SetupTypeDlgCompleteButton" Value="ಸಂಪೂರ್ಣ" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="ಲಭ್ಯವಿರುವ ಎಲ್ಲ ಘಟಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿ." />
+  <String Id="SetupTypeDlgCompleteText" Value="ಲಭ್ಯವಿರುವ ಎಲ್ಲ ಘಟಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿ." />
+  <String Id="SetupTypeDlgCustomButton" Value="ಕಸ್ಟಮ್" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="ಬೇಕಾದ ಘಟಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="SetupTypeDlgCustomText" Value="ಬೇಕಾದ ಘಟಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="SetupTypeDlgDescription" Value="ಸ್ಥಾಪನಾ ಪ್ರಕಾರವನ್ನು ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}ಸ್ಥಾಪನಾ ಪ್ರಕಾರ" />
+  <String Id="SetupTypeDlgTypicalButton" Value="ಸಾಮಾನ್ಯ" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="ಸಾಮಾನ್ಯ ಘಟಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿ." />
+  <String Id="SetupTypeDlgTypicalText" Value="ಸಾಮಾನ್ಯ ಘಟಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿ." />
+  <String Id="ShortcutName" Value="ಫೋಲ್ಡರ್‌ನಿಂದ MSI ರಚಿಸಿ" />
+  <String Id="UITextMenuAbsent" Value="ಈ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಬೇಡಿ" />
+  <String Id="UITextMenuAdvertise" Value="ಬೇಕಾದಾಗ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextMenuAllCD" Value="ಘಟಕ ಮತ್ತು ಉಪಘಟಕಗಳನ್ನು CD ಯಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextMenuAllLocal" Value="ಘಟಕ ಮತ್ತು ಉಪಘಟಕಗಳನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextMenuAllNetwork" Value="ಘಟಕ ಮತ್ತು ಉಪಘಟಕಗಳನ್ನು ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextMenuCD" Value="ಘಟಕವನ್ನು CD ಯಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextMenuLocal" Value="ಘಟಕವನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextMenuNetwork" Value="ಘಟಕವನ್ನು ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextNewFolder" Value="ಫೋಲ್ಡರ್|ಹೊಸ ಫೋಲ್ಡರ್" />
+  <String Id="UITextScriptInProgress" Value="ಸ್ಥಾಪನಾ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸಲಾಗುತ್ತಿದೆ…" />
+  <String Id="UITextSelAbsentAbsent" Value="ಈ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಬೇಡಿ" />
+  <String Id="UITextSelAbsentAdvertise" Value="ಬೇಕಾದಾಗ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelAbsentCD" Value="ಘಟಕವನ್ನು CD ಯಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelAbsentLocal" Value="ಘಟಕವನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelAbsentNetwork" Value="ಘಟಕವನ್ನು ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelAdvertiseAbsent" Value="ಈ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಬೇಡಿ" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="ಬೇಕಾದಾಗ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelAdvertiseCD" Value="ಘಟಕವನ್ನು CD ಯಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelAdvertiseLocal" Value="ಘಟಕವನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelAdvertiseNetwork" Value="ಘಟಕವನ್ನು ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelCDAbsent" Value="ಈ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಬೇಡಿ" />
+  <String Id="UITextSelCDAdvertise" Value="ಬೇಕಾದಾಗ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelCDCD" Value="ಘಟಕವನ್ನು CD ಯಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelCDLocal" Value="ಘಟಕವನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelChildCostNeg" Value="ಈ ಘಟಕವು [1] ಜಾಗವನ್ನು ತೆರವುಗೊಳಿಸುತ್ತದೆ." />
+  <String Id="UITextSelChildCostPos" Value="ಈ ಘಟಕಕ್ಕೆ [1] ಜಾಗ ಬೇಕು." />
+  <String Id="UITextSelCostPending" Value="ಘಟಕಕ್ಕೆ ಬೇಕಾದ ಜಾಗವನ್ನು ಲೆಕ್ಕಿಸಲಾಗುತ್ತಿದೆ…" />
+  <String Id="UITextSelLocalAbsent" Value="ಈ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಬೇಡಿ" />
+  <String Id="UITextSelLocalAdvertise" Value="ಬೇಕಾದಾಗ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelLocalCD" Value="ಘಟಕವನ್ನು CD ಯಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelLocalLocal" Value="ಘಟಕವನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelLocalNetwork" Value="ಘಟಕವನ್ನು ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextSelNetworkAbsent" Value="ಈ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಬೇಡಿ" />
+  <String Id="UITextSelNetworkAdvertise" Value="ಬೇಕಾದಾಗ ಘಟಕವನ್ನು ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelNetworkLocal" Value="ಘಟಕವನ್ನು ಸ್ಥಳೀಯ ಡ್ರೈವ್‌ನಲ್ಲಿ ಸ್ಥಾಪಿಸಿ" />
+  <String Id="UITextSelNetworkNetwork" Value="ಘಟಕವನ್ನು ನೆಟ್‌ವರ್ಕ್‌ನಿಂದ ಚಲಾಯಿಸಿ" />
+  <String Id="UITextVolumeCostAvailable" Value="ಲಭ್ಯ ಜಾಗ" />
+  <String Id="UITextVolumeCostDifference" Value="ವ್ಯತ್ಯಾಸ" />
+  <String Id="UITextVolumeCostRequired" Value="ಅಗತ್ಯ ಜಾಗ" />
+  <String Id="UITextVolumeCostSize" Value="ಸಾಮರ್ಥ್ಯ" />
+  <String Id="UITextVolumeCostVolume" Value="ಡ್ರೈವ್" />
+  <String Id="UserExit_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="UserExitDescription1" Value="ಸಿದ್ಧರಾದಾಗ ಸ್ಥಾಪಕವನ್ನು ಮತ್ತೆ ಚಲಾಯಿಸಿ." />
+  <String Id="UserExitDescription2" Value="ಸಹಾಯಕವನ್ನು ಮುಚ್ಚಲು «ಮುಗಿಸಿ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}ಸ್ಥಾಪನೆ ರದ್ದಾಯಿತು" />
+  <String Id="VerifyReadyDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="VerifyReadyDlgChange" Value="ಬದಲಿಸಿ" />
+  <String Id="VerifyReadyDlgChangeText" Value="ಸೆಟ್ಟಿಂಗ್‌ಗಳನ್ನು ಅನ್ವಯಿಸಲು «ಬದಲಿಸಿ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}[ProductName] ಬದಲಿಸಲು ಸಿದ್ಧ" />
+  <String Id="VerifyReadyDlgInstall" Value="ಸ್ಥಾಪಿಸಿ" />
+  <String Id="VerifyReadyDlgInstallText" Value="ಆರಂಭಿಸಲು ಸ್ಥಾಪನಾ ಬಟನ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}[ProductName] ಸ್ಥಾಪಿಸಲು ಸಿದ್ಧ" />
+  <String Id="VerifyReadyDlgRemove" Value="ಸ್ಥಾಪನೆ ತೆಗೆದುಹಾಕಿ" />
+  <String Id="VerifyReadyDlgRemoveText" Value="ಮುಂದುವರಿಯಲು ತೆಗೆದುಹಾಕುವ ಬಟನ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}[ProductName] ತೆಗೆದುಹಾಕಲು ಸಿದ್ಧ" />
+  <String Id="VerifyReadyDlgRepair" Value="ದುರಸ್ತಿಗೊಳಿಸಿ" />
+  <String Id="VerifyReadyDlgRepairText" Value="ಮುಂದುವರಿಯಲು ದುರಸ್ತಿ ಬಟನ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}[ProductName] ದುರಸ್ತಿಗೆ ಸಿದ್ಧ" />
+  <String Id="VerifyReadyDlgUpdate" Value="ನವೀಕರಿಸಿ" />
+  <String Id="VerifyReadyDlgUpdateText" Value="ಹೊಸ ಆವೃತ್ತಿ ಸ್ಥಾಪಿಸಲು ನವೀಕರಣ ಬಟನ್ ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}[ProductName] ನವೀಕರಿಸಲು ಸಿದ್ಧ" />
+  <String Id="WaitForCostingDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="WaitForCostingDlgReturn" Value="ಹಿಂದೆ" />
+  <String Id="WaitForCostingDlgText" Value="ಅಗತ್ಯ ಡಿಸ್ಕ್ ಜಾಗವನ್ನು ಲೆಕ್ಕಿಸಲಾಗುತ್ತಿದೆ…" />
+  <String Id="WelcomeDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="WelcomeDlgDescription" Value="ಈ ಸಹಾಯಕವು [ProductName] ಅನ್ನು ಸ್ಥಾಪಿಸುತ್ತದೆ. ಮುಂದುವರಿಯಲು «ಮುಂದೆ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}[ProductName] ಸ್ಥಾಪನೆಗೆ ಸ್ವಾಗತ" />
+  <String Id="WelcomeEulaDlg_Title" Value="[ProductName] ಸ್ಥಾಪನೆ" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="[ProductName] ನವೀಕರಿಸಲು «ಮುಂದೆ» ಆಯ್ಕೆಮಾಡಿ." />
+  <String Id="WixUIBack" Value="ಹಿಂದೆ" />
+  <String Id="WixUICancel" Value="ರದ್ದುಗೊಳಿಸಿ" />
+  <String Id="WixUIFinish" Value="ಮುಗಿಸಿ" />
+  <String Id="WixUIIgnore" Value="ನಿರ್ಲಕ್ಷಿಸಿ" />
+  <String Id="WixUINext" Value="ಮುಂದೆ" />
+  <String Id="WixUINo" Value="ಇಲ್ಲ" />
+  <String Id="WixUIOK" Value="ಸರಿ" />
+  <String Id="WixUIPrint" Value="ಮುದ್ರಿಸಿ" />
+  <String Id="WixUIRetry" Value="ಮರುಪ್ರಯತ್ನಿಸಿ" />
+  <String Id="WixUIYes" Value="ಹೌದು" />
+</WixLocalization>

@@ -1,0 +1,181 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="ha-Latn-NG" SummaryInformationCodepage="1252">
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Girka [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Girka" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Na amince da sharuɗɗan lasisi" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Yarjejeniyar lasisi" />
+  <String Id="BrowseDlg_Title" Value="Girka [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Duba" />
+  <String Id="BrowseDlgDescription" Value="Zaɓi wata jaka" />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Sabuwar jaka" />
+  <String Id="BrowseDlgPathLabel" Value="Sunan jaka" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Zaɓi wata jaka" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Sama" />
+  <String Id="CancelDlg_Title" Value="Girka [ProductName]" />
+  <String Id="CancelDlgText" Value="Kana son soke girkawar?" />
+  <String Id="CustomizeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Duba" />
+  <String Id="CustomizeDlgDescription" Value="Zaɓi sassan da za a girka" />
+  <String Id="CustomizeDlgDiskCost" Value="Sararin faifai" />
+  <String Id="CustomizeDlgLocationLabel" Value="Jakar girkawa" />
+  <String Id="CustomizeDlgReset" Value="Mayar da saituna" />
+  <String Id="CustomizeDlgText" Value="Yi amfani da alamar da ke kusa da kowane sashe don zaɓar yadda za a girka shi." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Zaɓi sassan da za a girka" />
+  <String Id="CustomizeDlgTree" Value="Zaɓi sassan da za a girka" />
+  <String Id="DiskCostDlg_Title" Value="Girka [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Sararin faifai" />
+  <String Id="DiskCostDlgText" Value="Duba sararin da yake akwai da wanda ake buƙata a kowane faifai." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Sararin faifai" />
+  <String Id="DowngradeError" Value="An riga an girka sabon sigar [ProductName]." />
+  <String Id="ErrorDlg_Title" Value="Girka [ProductName]" />
+  <String Id="ExitDialog_Title" Value="Girka [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Gama" />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}An kammala" />
+  <String Id="FatalError_Title" Value="Girka [ProductName]" />
+  <String Id="FatalErrorDescription2" Value="Gama" />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}Aikin ya gaza" />
+  <String Id="FeaturesDlg_Title" Value="Girka [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Canza" />
+  <String Id="FeaturesDlgDescription" Value="Zaɓi sassan da za a girka" />
+  <String Id="FeaturesDlgInstall" Value="Girka" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Zaɓi sassan da za a girka" />
+  <String Id="FeaturesDlgTree" Value="Zaɓi sassan da za a girka" />
+  <String Id="FilesInUse_Title" Value="Girka [ProductName]" />
+  <String Id="FilesInUseExit" Value="Rufe" />
+  <String Id="InstallDirDlg_Title" Value="Girka [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Canza…" />
+  <String Id="InstallDirDlgDescription" Value="Zaɓi «Gaba» don amfani da wannan jaka ko «Canza» don zaɓar wata." />
+  <String Id="InstallDirDlgFolderLabel" Value="Jakar girkawa" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Jakar girkawa" />
+  <String Id="InstallScopeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="InstallScopeDlgChange" Value="Canza" />
+  <String Id="InstallScopeDlgFolderLabel" Value="Jakar girkawa" />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Girka a wannan kwamfuta" />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Zaɓuɓɓuka" />
+  <String Id="InvalidDirDlg_Title" Value="Girka [ProductName]" />
+  <String Id="InvalidDirDlgText" Value="Zaɓi wata jaka" />
+  <String Id="LicenseAgreementDlg_Title" Value="Girka [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Karanta sharuɗɗan lasisin a hankali." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Na amince da sharuɗɗan lasisi" />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Yarjejeniyar lasisi" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Canza" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Canza" />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Canza" />
+  <String Id="MaintenanceTypeDlgDescription" Value="Zaɓuɓɓuka" />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Cire" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Cire" />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Cire" />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Gyara" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Gyara" />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Gyara" />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Kulawa" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Kulawa" />
+  <String Id="MsiRMFilesInUse_Title" Value="Girka [ProductName]" />
+  <String Id="OutOfDiskDlg_Title" Value="Girka [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Babu isasshen sarari a faifai." />
+  <String Id="OutOfDiskDlgText" Value="Babu isasshen sarari a faifai." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Sararin faifai" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Girka [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Babu isasshen sarari a faifai." />
+  <String Id="OutOfRbDiskDlgText" Value="Babu isasshen sarari a faifai." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Sararin faifai" />
+  <String Id="PrepareDlg_Title" Value="Girka [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Ci gaban girkawa" />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Barka da zuwa ga mataimakin girkawa" />
+  <String Id="ProductCodepage" Value="65001" />
+  <!-- EmbedTransforms.ps1 assigns LANGID 1128 after ICE24 validation of the intermediate MSI. -->
+  <String Id="ProductLanguage" Value="1033" />
+  <String Id="ProgressDlg_Title" Value="Girka [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Ci gaban girkawa" />
+  <String Id="ProgressDlgStatusLabel" Value="Matsayi" />
+  <String Id="ProgressDlgTextInstalling" Value="Ci gaban girkawa" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Ci gaban girkawa" />
+  <String Id="ResumeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Girka" />
+  <String Id="ResumeDlgInstall" Value="Girka" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Girka [ProductName]" />
+  <String Id="SetupTypeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Cikakke" />
+  <String Id="SetupTypeDlgCustomButton" Value="Na zaɓi" />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Zaɓuɓɓuka" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Na yau da kullum" />
+  <String Id="ShortcutName" Value="Ƙirƙiri MSI daga jaka" />
+  <String Id="UITextMenuAbsent" Value="Kada a girka" />
+  <String Id="UITextMenuAdvertise" Value="Girka idan an buƙata" />
+  <String Id="UITextMenuAllCD" Value="Gudanar daga CD" />
+  <String Id="UITextMenuAllLocal" Value="Girka sashe da ƙananan sassansa" />
+  <String Id="UITextMenuAllNetwork" Value="Gudanar daga hanyar sadarwa" />
+  <String Id="UITextMenuCD" Value="Gudanar daga CD" />
+  <String Id="UITextMenuLocal" Value="Girka a wannan kwamfuta" />
+  <String Id="UITextMenuNetwork" Value="Gudanar daga hanyar sadarwa" />
+  <String Id="UITextNewFolder" Value="Jakar girkawa|Sabuwar jaka" />
+  <String Id="UITextSelAbsentAbsent" Value="Kada a girka" />
+  <String Id="UITextSelAbsentAdvertise" Value="Girka idan an buƙata" />
+  <String Id="UITextSelAbsentCD" Value="Gudanar daga CD" />
+  <String Id="UITextSelAbsentLocal" Value="Girka a wannan kwamfuta" />
+  <String Id="UITextSelAbsentNetwork" Value="Gudanar daga hanyar sadarwa" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Kada a girka" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Girka idan an buƙata" />
+  <String Id="UITextSelAdvertiseCD" Value="Gudanar daga CD" />
+  <String Id="UITextSelAdvertiseLocal" Value="Girka a wannan kwamfuta" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Gudanar daga hanyar sadarwa" />
+  <String Id="UITextSelCDAbsent" Value="Kada a girka" />
+  <String Id="UITextSelCDAdvertise" Value="Girka idan an buƙata" />
+  <String Id="UITextSelCDCD" Value="Gudanar daga CD" />
+  <String Id="UITextSelCDLocal" Value="Girka a wannan kwamfuta" />
+  <String Id="UITextSelLocalAbsent" Value="Kada a girka" />
+  <String Id="UITextSelLocalAdvertise" Value="Girka idan an buƙata" />
+  <String Id="UITextSelLocalCD" Value="Gudanar daga CD" />
+  <String Id="UITextSelLocalLocal" Value="Girka a wannan kwamfuta" />
+  <String Id="UITextSelLocalNetwork" Value="Gudanar daga hanyar sadarwa" />
+  <String Id="UITextSelNetworkAbsent" Value="Kada a girka" />
+  <String Id="UITextSelNetworkAdvertise" Value="Girka idan an buƙata" />
+  <String Id="UITextSelNetworkLocal" Value="Girka a wannan kwamfuta" />
+  <String Id="UITextSelNetworkNetwork" Value="Gudanar daga hanyar sadarwa" />
+  <String Id="UITextVolumeCostAvailable" Value="Sarari kyauta" />
+  <String Id="UITextVolumeCostDifference" Value="Bambanci" />
+  <String Id="UITextVolumeCostRequired" Value="Da ake buƙata" />
+  <String Id="UITextVolumeCostSize" Value="Girma" />
+  <String Id="UITextVolumeCostVolume" Value="Faifai" />
+  <String Id="UserExit_Title" Value="Girka [ProductName]" />
+  <String Id="UserExitDescription2" Value="Gama" />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Soke" />
+  <String Id="VerifyReadyDlg_Title" Value="Girka [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Canza" />
+  <String Id="VerifyReadyDlgInstall" Value="Girka" />
+  <String Id="VerifyReadyDlgInstallText" Value="Girka" />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Girka [ProductName]" />
+  <String Id="VerifyReadyDlgRemove" Value="Cire" />
+  <String Id="VerifyReadyDlgRepair" Value="Gyara" />
+  <String Id="WaitForCostingDlg_Title" Value="Girka [ProductName]" />
+  <String Id="WaitForCostingDlgReturn" Value="Baya" />
+  <String Id="WelcomeDlg_Title" Value="Girka [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Wannan mataimaki zai girka [ProductName] a na’urarka." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Barka da zuwa ga mataimakin girkawa" />
+  <String Id="WelcomeEulaDlg_Title" Value="Girka [ProductName]" />
+  <String Id="WixUIBack" Value="Baya" />
+  <String Id="WixUICancel" Value="Soke" />
+  <String Id="WixUIFinish" Value="Gama" />
+  <String Id="WixUIIgnore" Value="Tsallake" />
+  <String Id="WixUINext" Value="Gaba" />
+  <String Id="WixUINo" Value="A’a" />
+  <String Id="WixUIOK" Value="Aiwatar" />
+  <String Id="WixUIPrint" Value="Buga" />
+  <String Id="WixUIRetry" Value="Sake gwadawa" />
+  <String Id="WixUIYes" Value="Eh" />
+  <String Id="WaitForCostingDlgText" Value="Sararin faifai" />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Canza" />
+  <String Id="ProgressDlgTextChanging" Value="Canza" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Gyara" />
+  <String Id="ProgressDlgTextRepairing" Value="Gyara" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Cire" />
+  <String Id="ProgressDlgTextRemoving" Value="Cire" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Ci gaban girkawa" />
+  <String Id="ProgressDlgTextUpdating" Value="Ci gaban girkawa" />
+  <String Id="VerifyReadyDlgChangeText" Value="Canza" />
+  <String Id="VerifyReadyDlgRepairText" Value="Gyara" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Cire" />
+  <String Id="FatalErrorDescription1" Value="Aikin ya gaza" />
+</WixLocalization>

@@ -1,0 +1,245 @@
+<WixLocalization xmlns="http://wixtoolset.org/schemas/v4/wxl" Culture="af-ZA">
+  <String Id="ProductLanguage" Value="1078" />
+  <String Id="ProductCodepage" Value="1252" />
+  <String Id="LicenseRtf" Value="license.rtf" />
+  <String Id="BrowseDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="BrowseDlgComboLabel" Value="Soek in:" />
+  <String Id="BrowseDlgDescription" Value="Kies waar die lêers moet kom." />
+  <String Id="BrowseDlgNewFolderTooltip" Value="Skep &apos;n nuwe gids" />
+  <String Id="BrowseDlgPathLabel" Value="Gidsnaam:" />
+  <String Id="BrowseDlgTitle" Value="{\WixUI_Font_Title}Kies &apos;n ander gids" />
+  <String Id="BrowseDlgWixUI_Bmp_UpTooltip" Value="Gaan na die ouergids" />
+  <String Id="CancelDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="CancelDlgIconTooltip" Value="Bevestig kansellasie" />
+  <String Id="CancelDlgText" Value="Wil jy die installasie kanselleer?" />
+  <String Id="CustomizeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="CustomizeDlgBrowse" Value="Blaai..." />
+  <String Id="CustomizeDlgDescription" Value="Kies die komponente en hul installasie-instellings." />
+  <String Id="CustomizeDlgDiskCost" Value="Skyfgebruik" />
+  <String Id="CustomizeDlgLocationLabel" Value="Ligging:" />
+  <String Id="CustomizeDlgReset" Value="Stel terug" />
+  <String Id="CustomizeDlgText" Value="Gebruik die ikone in die lys om te kies hoe elke komponent geïnstalleer word." />
+  <String Id="CustomizeDlgTitle" Value="{\WixUI_Font_Title}Pas die installasie aan" />
+  <String Id="CustomizeDlgTree" Value="Beskikbare komponente" />
+  <String Id="DiskCostDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="DiskCostDlgDescription" Value="Skyfruimte vir die gekose komponente" />
+  <String Id="DiskCostDlgText" Value="Die gemerkte skywe het te min ruimte. Maak ruimte vry, kies minder komponente of gebruik &apos;n ander skyf." />
+  <String Id="DiskCostDlgTitle" Value="{\WixUI_Font_Title}Vereiste skyfruimte" />
+  <String Id="DowngradeError" Value="&apos;n Nuwer weergawe van [ProductName] is reeds geïnstalleer." />
+  <String Id="ErrorDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="ErrorDlgErrorIconTooltip" Value="Fout" />
+  <String Id="ExitDialog_Title" Value="Installeer [ProductName]" />
+  <String Id="ExitDialogDescription" Value="Kies Voltooi om die assistent te sluit." />
+  <String Id="ExitDialogTitle" Value="{\WixUI_Font_Bigger}[ProductName] se installasie is klaar" />
+  <String Id="FatalError_Title" Value="Installeer [ProductName]" />
+  <String Id="FatalErrorDescription1" Value="Die installasie het weens &apos;n fout gestop. Begin die assistent weer om later te probeer." />
+  <String Id="FatalErrorDescription2" Value="Kies Voltooi om die venster te sluit." />
+  <String Id="FatalErrorTitle" Value="{\WixUI_Font_Bigger}[ProductName] kon nie geïnstalleer word nie" />
+  <String Id="FeaturesDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="FeaturesDlgChange" Value="Verander" />
+  <String Id="FeaturesDlgDescription" Value="Kies watter komponente geïnstalleer moet word." />
+  <String Id="FeaturesDlgInstall" Value="Installeer" />
+  <String Id="FeaturesDlgTitle" Value="{\WixUI_Font_Title}Kies komponente" />
+  <String Id="FeaturesDlgTree" Value="Beskikbare komponente" />
+  <String Id="FilesInUse_Title" Value="Installeer [ProductName]" />
+  <String Id="FilesInUseDescription" Value="Programme gebruik lêers wat opgedateer moet word." />
+  <String Id="FilesInUseExit" Value="Sluit" />
+  <String Id="FilesInUseText" Value="Sluit die programme in die lys en kies Probeer weer. Kies Sluit om die installasie te beëindig." />
+  <String Id="FilesInUseTitle" Value="{\WixUI_Font_Title}Lêers in gebruik" />
+  <String Id="InstallDirDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="InstallDirDlgChange" Value="Verander..." />
+  <String Id="InstallDirDlgDescription" Value="Kies Volgende om dié gids te gebruik, of Verander om &apos;n ander gids te kies." />
+  <String Id="InstallDirDlgFolderLabel" Value="Gids vir [ProductName]:" />
+  <String Id="InstallDirDlgTitle" Value="{\WixUI_Font_Title}Installasiegids" />
+  <String Id="InvalidDirDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="InvalidDirDlgIconTooltip" Value="Inligting" />
+  <String Id="InvalidDirDlgText" Value="Kies &apos;n installasiegids op &apos;n plaaslike skyf." />
+  <String Id="LicenseAgreementDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="LicenseAgreementDlgDescription" Value="Lees die lisensieooreenkoms sorgvuldig deur." />
+  <String Id="LicenseAgreementDlgLicenseAcceptedCheckBox" Value="Ek aanvaar die bepalings van die lisensieooreenkoms." />
+  <String Id="LicenseAgreementDlgTitle" Value="{\WixUI_Font_Title}Lisensieooreenkoms" />
+  <String Id="MaintenanceTypeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="MaintenanceTypeDlgChangeButton" Value="Verander" />
+  <String Id="MaintenanceTypeDlgChangeButtonTooltip" Value="Verander geïnstalleerde komponente" />
+  <String Id="MaintenanceTypeDlgChangeDisabledText" Value="[ProductName] het geen afsonderlik kiesbare komponente nie." />
+  <String Id="MaintenanceTypeDlgChangeText" Value="Pas die keuse van geïnstalleerde komponente aan." />
+  <String Id="MaintenanceTypeDlgDescription" Value="Kies wat jy met die huidige installasie wil doen." />
+  <String Id="MaintenanceTypeDlgRemoveButton" Value="Verwyder" />
+  <String Id="MaintenanceTypeDlgRemoveButtonTooltip" Value="Verwyder die installasie" />
+  <String Id="MaintenanceTypeDlgRemoveDisabledText" Value="[ProductName] kan nie verwyder word nie." />
+  <String Id="MaintenanceTypeDlgRemoveText" Value="Verwyder [ProductName] van jou rekenaar." />
+  <String Id="MaintenanceTypeDlgRepairButton" Value="Herstel" />
+  <String Id="MaintenanceTypeDlgRepairButtonTooltip" Value="Herstel die installasie" />
+  <String Id="MaintenanceTypeDlgRepairDisabledText" Value="[ProductName] kan nie herstel word nie." />
+  <String Id="MaintenanceTypeDlgRepairText" Value="Herstel ontbrekende of beskadigde installasielêers en instellings." />
+  <String Id="MaintenanceTypeDlgTitle" Value="{\WixUI_Font_Title}Bestuur die installasie" />
+  <String Id="MaintenanceWelcomeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="MaintenanceWelcomeDlgDescription" Value="Hier kan jy [ProductName] verander, herstel of verwyder. Kies Volgende om voort te gaan." />
+  <String Id="MaintenanceWelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Onderhoud vir [ProductName]" />
+  <String Id="MsiRMFilesInUse_Title" Value="Installeer [ProductName]" />
+  <String Id="MsiRMFilesInUseDescription" Value="Programme gebruik lêers wat opgedateer moet word." />
+  <String Id="MsiRMFilesInUseDontUseRM" Value="Laat die programme oop; herbegin later." />
+  <String Id="MsiRMFilesInUseText" Value="Die programme in die lys gebruik lêers wat opgedateer moet word. Kies hoe die assistent dit moet hanteer." />
+  <String Id="MsiRMFilesInUseTitle" Value="{\WixUI_Font_Title}Lêers in gebruik" />
+  <String Id="MsiRMFilesInUseUseRM" Value="Sluit die programme en probeer hulle weer oopmaak." />
+  <String Id="OutOfDiskDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="OutOfDiskDlgDescription" Value="Daar is te min ruimte vir die huidige keuse." />
+  <String Id="OutOfDiskDlgText" Value="Die gemerkte skywe het te min ruimte. Maak ruimte vry, kies minder komponente of gebruik &apos;n ander skyf." />
+  <String Id="OutOfDiskDlgTitle" Value="{\WixUI_Font_Title}Te min skyfruimte" />
+  <String Id="OutOfRbDiskDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="OutOfRbDiskDlgDescription" Value="Daar is te min ruimte vir die huidige keuse." />
+  <String Id="OutOfRbDiskDlgText" Value="Die gemerkte skywe het te min ruimte. Maak ruimte vry, kies minder komponente of gebruik &apos;n ander skyf." />
+  <String Id="OutOfRbDiskDlgText2" Value="Jy kan terugrol afskakel. As installasie dan onderbreek word, kan die vorige toestand nie herstel word nie. Kies Ja om dit te aanvaar." />
+  <String Id="OutOfRbDiskDlgTitle" Value="{\WixUI_Font_Title}Te min skyfruimte" />
+  <String Id="PrepareDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="PrepareDlgDescription" Value="Die assistent maak die installasie gereed." />
+  <String Id="PrepareDlgTitle" Value="{\WixUI_Font_Bigger}Welkom by [ProductName] se installasie" />
+  <String Id="ProgressDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="ProgressDlgProgressBar" Value="Vordering" />
+  <String Id="ProgressDlgStatusLabel" Value="Status:" />
+  <String Id="ProgressDlgTextChanging" Value="Die installasie van [ProductName] word aangepas." />
+  <String Id="ProgressDlgTextInstalling" Value="[ProductName] word geïnstalleer. Wag asseblief." />
+  <String Id="ProgressDlgTextRemoving" Value="[ProductName] word verwyder." />
+  <String Id="ProgressDlgTextRepairing" Value="Die installasie van [ProductName] word herstel." />
+  <String Id="ProgressDlgTextUpdating" Value="[ProductName] word opgedateer." />
+  <String Id="ProgressDlgTitleChanging" Value="{\WixUI_Font_Title}Verander [ProductName]" />
+  <String Id="ProgressDlgTitleInstalling" Value="{\WixUI_Font_Title}Installeer [ProductName]" />
+  <String Id="ProgressDlgTitleRemoving" Value="{\WixUI_Font_Title}Verwyder [ProductName]" />
+  <String Id="ProgressDlgTitleRepairing" Value="{\WixUI_Font_Title}Herstel [ProductName]" />
+  <String Id="ProgressDlgTitleUpdating" Value="{\WixUI_Font_Title}Dateer [ProductName] op" />
+  <String Id="ProgressTextCreateFolders" Value="Skep gidse" />
+  <String Id="ProgressTextCreateShortcuts" Value="Skep kortpaaie" />
+  <String Id="ProgressTextInstallFiles" Value="Kopieer lêers" />
+  <String Id="ProgressTextInstallValidate" Value="Kontroleer die installasie" />
+  <String Id="ProgressTextProcessComponents" Value="Verwerk komponente" />
+  <String Id="ProgressTextPublishFeatures" Value="Publiseer komponentinligting" />
+  <String Id="ProgressTextPublishProduct" Value="Publiseer installasie-inligting" />
+  <String Id="ProgressTextRegisterProduct" Value="Registreer [ProductName]" />
+  <String Id="ProgressTextRemoveEnvironmentStrings" Value="Verwyder omgewingsveranderlikes" />
+  <String Id="ProgressTextRemoveFiles" Value="Verwyder lêers" />
+  <String Id="ProgressTextRemoveFolders" Value="Verwyder gidse" />
+  <String Id="ProgressTextRemoveRegistryValues" Value="Verwyder registerwaardes" />
+  <String Id="ProgressTextRemoveShortcuts" Value="Verwyder kortpaaie" />
+  <String Id="ProgressTextUnpublishFeatures" Value="Verwyder komponentinligting" />
+  <String Id="ProgressTextWriteEnvironmentStrings" Value="Werk omgewingsveranderlikes by" />
+  <String Id="ProgressTextWriteRegistryValues" Value="Stoor registerwaardes" />
+  <String Id="ResumeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="ResumeDlgDescription" Value="Kies Installeer om die onderbroke installasie te voltooi." />
+  <String Id="ResumeDlgInstall" Value="Installeer" />
+  <String Id="ResumeDlgTitle" Value="{\WixUI_Font_Bigger}Hervat [ProductName] se installasie" />
+  <String Id="SetupTypeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="SetupTypeDlgCompleteButton" Value="Volledig" />
+  <String Id="SetupTypeDlgCompleteButtonTooltip" Value="Installeer alle beskikbare komponente" />
+  <String Id="SetupTypeDlgCompleteText" Value="Installeer alle beskikbare komponente." />
+  <String Id="SetupTypeDlgCustomButton" Value="Pas aan" />
+  <String Id="SetupTypeDlgCustomButtonTooltip" Value="Kies die komponente en ligging" />
+  <String Id="SetupTypeDlgCustomText" Value="Kies self watter komponente geïnstalleer word." />
+  <String Id="SetupTypeDlgDescription" Value="Kies &apos;n voorafbepaalde opsie of stel self die komponente in." />
+  <String Id="SetupTypeDlgTitle" Value="{\WixUI_Font_Title}Kies &apos;n installasietipe" />
+  <String Id="SetupTypeDlgTypicalButton" Value="Standaard" />
+  <String Id="SetupTypeDlgTypicalButtonTooltip" Value="Installeer die gewone komponente" />
+  <String Id="SetupTypeDlgTypicalText" Value="Gebruik die gewone komponentkeuse." />
+  <String Id="ShortcutName" Value="Skep MSI uit &apos;n gids" />
+  <String Id="UITextMenuAbsent" Value="Moenie dié komponent installeer nie" />
+  <String Id="UITextMenuAdvertise" Value="Installeer die komponent wanneer nodig" />
+  <String Id="UITextMenuAllCD" Value="Laat dié komponent en subkomponente vanaf CD loop" />
+  <String Id="UITextMenuAllLocal" Value="Installeer dié komponent en subkomponente plaaslik" />
+  <String Id="UITextMenuAllNetwork" Value="Laat dié komponent en subkomponente vanaf die netwerk loop" />
+  <String Id="UITextMenuCD" Value="Laat die komponent vanaf CD loop" />
+  <String Id="UITextMenuLocal" Value="Installeer die komponent plaaslik" />
+  <String Id="UITextMenuNetwork" Value="Laat die komponent vanaf die netwerk loop" />
+  <String Id="UITextScriptInProgress" Value="Samel installasie-inligting in..." />
+  <String Id="UITextSelAbsentAbsent" Value="Die komponent bly ongeïnstalleer." />
+  <String Id="UITextSelAbsentAdvertise" Value="Installeer die komponent wanneer nodig" />
+  <String Id="UITextSelAbsentCD" Value="Laat die komponent vanaf CD loop" />
+  <String Id="UITextSelAbsentLocal" Value="Installeer die komponent plaaslik" />
+  <String Id="UITextSelAbsentNetwork" Value="Laat die komponent vanaf die netwerk loop" />
+  <String Id="UITextSelAdvertiseAbsent" Value="Moenie dié komponent installeer nie" />
+  <String Id="UITextSelAdvertiseAdvertise" Value="Installeer die komponent wanneer nodig" />
+  <String Id="UITextSelAdvertiseCD" Value="Laat die komponent vanaf CD loop" />
+  <String Id="UITextSelAdvertiseLocal" Value="Installeer die komponent plaaslik" />
+  <String Id="UITextSelAdvertiseNetwork" Value="Laat die komponent vanaf die netwerk loop" />
+  <String Id="UITextSelCDAbsent" Value="Moenie dié komponent installeer nie" />
+  <String Id="UITextSelCDAdvertise" Value="Installeer die komponent wanneer nodig" />
+  <String Id="UITextSelCDCD" Value="Laat die komponent vanaf CD loop" />
+  <String Id="UITextSelCDLocal" Value="Installeer die komponent plaaslik" />
+  <String Id="UITextSelChildCostNeg" Value="Dié komponent maak [1] skyfruimte vry." />
+  <String Id="UITextSelChildCostPos" Value="Dié komponent benodig [1] skyfruimte." />
+  <String Id="UITextSelCostPending" Value="Bereken die komponent se skyfgebruik..." />
+  <String Id="UITextSelLocalAbsent" Value="Die komponent word verwyder." />
+  <String Id="UITextSelLocalAdvertise" Value="Installeer die komponent wanneer nodig" />
+  <String Id="UITextSelLocalCD" Value="Laat die komponent vanaf CD loop" />
+  <String Id="UITextSelLocalLocal" Value="Die komponent bly plaaslik geïnstalleer." />
+  <String Id="UITextSelLocalNetwork" Value="Laat die komponent vanaf die netwerk loop" />
+  <String Id="UITextSelNetworkAbsent" Value="Moenie dié komponent installeer nie" />
+  <String Id="UITextSelNetworkAdvertise" Value="Installeer die komponent wanneer nodig" />
+  <String Id="UITextSelNetworkLocal" Value="Installeer die komponent plaaslik" />
+  <String Id="UITextSelNetworkNetwork" Value="Laat die komponent vanaf die netwerk loop" />
+  <String Id="UITextSelParentCostNegNeg" Value="Die komponent maak [1] vry. [2] van [3] subkomponente is gekies en maak [4] vry." />
+  <String Id="UITextSelParentCostNegPos" Value="Die komponent maak [1] vry. [2] van [3] subkomponente is gekies en benodig [4]." />
+  <String Id="UITextSelParentCostPosNeg" Value="Die komponent benodig [1]. [2] van [3] subkomponente is gekies en maak [4] vry." />
+  <String Id="UITextSelParentCostPosPos" Value="Die komponent benodig [1]. [2] van [3] subkomponente is gekies en benodig [4]." />
+  <String Id="UITextTimeRemaining" Value="Tyd oor:{ [1] min}{ [2] sek}" />
+  <String Id="UITextVolumeCostAvailable" Value="Beskikbaar" />
+  <String Id="UITextVolumeCostDifference" Value="Verskil" />
+  <String Id="UITextVolumeCostRequired" Value="Benodig" />
+  <String Id="UITextVolumeCostSize" Value="Skyfgrootte" />
+  <String Id="UITextVolumeCostVolume" Value="Skyf" />
+  <String Id="UserExit_Title" Value="Installeer [ProductName]" />
+  <String Id="UserExitDescription1" Value="Begin die assistent weer wanneer jy [ProductName] wil installeer." />
+  <String Id="UserExitDescription2" Value="Kies Voltooi om die venster te sluit." />
+  <String Id="UserExitTitle" Value="{\WixUI_Font_Bigger}Installasie is onderbreek" />
+  <String Id="VerifyReadyDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="VerifyReadyDlgChange" Value="Verander" />
+  <String Id="VerifyReadyDlgChangeText" Value="Kies Verander om jou instellings toe te pas." />
+  <String Id="VerifyReadyDlgChangeTitle" Value="{\WixUI_Font_Title}Gereed om [ProductName] te verander" />
+  <String Id="VerifyReadyDlgInstall" Value="Installeer" />
+  <String Id="VerifyReadyDlgInstallText" Value="Kies Installeer om te begin, of Terug om die instellings na te gaan." />
+  <String Id="VerifyReadyDlgInstallTitle" Value="{\WixUI_Font_Title}Gereed om [ProductName] te installeer" />
+  <String Id="VerifyReadyDlgRemove" Value="Verwyder" />
+  <String Id="VerifyReadyDlgRemoveText" Value="Kies Verwyder om [ProductName] te deïnstalleer." />
+  <String Id="VerifyReadyDlgRemoveTitle" Value="{\WixUI_Font_Title}Gereed om [ProductName] te verwyder" />
+  <String Id="VerifyReadyDlgRepair" Value="Herstel" />
+  <String Id="VerifyReadyDlgRepairText" Value="Kies Herstel om die installasie reg te maak." />
+  <String Id="VerifyReadyDlgRepairTitle" Value="{\WixUI_Font_Title}Gereed om [ProductName] te herstel" />
+  <String Id="VerifyReadyDlgUpdate" Value="Dateer op" />
+  <String Id="VerifyReadyDlgUpdateText" Value="Kies Dateer op om die nuwe weergawe te installeer." />
+  <String Id="VerifyReadyDlgUpdateTitle" Value="{\WixUI_Font_Title}Gereed om [ProductName] op te dateer" />
+  <String Id="WaitForCostingDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="WaitForCostingDlgIconTooltip" Value="Let wel" />
+  <String Id="WaitForCostingDlgReturn" Value="Gaan terug" />
+  <String Id="WaitForCostingDlgText" Value="Die assistent bereken hoeveel skyfruimte benodig word." />
+  <String Id="WelcomeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="WelcomeDlgDescription" Value="Die assistent installeer [ProductName]. Kies Volgende om te begin." />
+  <String Id="WelcomeDlgTitle" Value="{\WixUI_Font_Bigger}Welkom by [ProductName] se installasie" />
+  <String Id="WelcomeEulaDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="WelcomeUpdateDlgDescriptionUpdate" Value="Kies Volgende om [ProductName] op te dateer." />
+  <String Id="WixUIBack" Value="Terug" />
+  <String Id="WixUICancel" Value="Kanselleer" />
+  <String Id="WixUIFinish" Value="Voltooi" />
+  <String Id="WixUIIgnore" Value="Ignoreer" />
+  <String Id="WixUINext" Value="Volgende" />
+  <String Id="WixUINo" Value="Nee" />
+  <String Id="WixUIOK" Value="Goed" />
+  <String Id="WixUIPrint" Value="Druk" />
+  <String Id="WixUIRetry" Value="Probeer weer" />
+  <String Id="WixUIYes" Value="Ja" />
+  <String Id="UITextNewFolder" Value="Gids|Nuwe gids" />
+  <String Id="AdvancedWelcomeEulaDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgTitle" Value="{\WixUI_Font_Title}Lisensieooreenkoms vir [ProductName]" />
+  <String Id="AdvancedWelcomeEulaDlgLicenseAcceptedCheckBox" Value="Ek aanvaar die bepalings van die lisensieooreenkoms." />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerMachine" Value="Die installasie is beskikbaar vir almal op dié rekenaar." />
+  <String Id="AdvancedWelcomeEulaDlgDescriptionPerUser" Value="Die installasie is net vir jou rekening beskikbaar." />
+  <String Id="AdvancedWelcomeEulaDlgInstall" Value="Installeer" />
+  <String Id="AdvancedWelcomeEulaDlgAdvanced" Value="Meer instellings" />
+  <String Id="InstallScopeDlg_Title" Value="Installeer [ProductName]" />
+  <String Id="InstallScopeDlgDescription" Value="Kies wie die program kan gebruik." />
+  <String Id="InstallScopeDlgTitle" Value="{\WixUI_Font_Title}Gebruikers en installasiegids" />
+  <String Id="InstallScopeDlgPerUser" Value="{\WixUI_Font_Emphasized}Net vir my" />
+  <String Id="InstallScopeDlgPerUserDescription" Value="Installeer [ProductName] vir jou rekening." />
+  <String Id="InstallScopeDlgNoPerUserDescription" Value="Installeer [ProductName] vir almal op dié rekenaar." />
+  <String Id="InstallScopeDlgPerMachine" Value="{\WixUI_Font_Emphasized}Vir almal op dié rekenaar" />
+  <String Id="InstallScopeDlgPerMachineDescription" Value="Alle gebruikers op dié rekenaar kan [ProductName] gebruik." />
+  <String Id="InstallScopeDlgFolderLabel" Value="Installasiegids:" />
+  <String Id="InstallScopeDlgChange" Value="Verander..." />
+</WixLocalization>
