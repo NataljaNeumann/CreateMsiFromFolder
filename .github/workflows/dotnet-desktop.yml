@@ -39,7 +39,6 @@ permissions:
 
 jobs:
   build:
-    if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref == 'refs/heads/main')
     runs-on: windows-latest
     env:
       IS_DEV_PUSH: ${{ github.event_name == 'push' && github.ref == 'refs/heads/dev' }}
