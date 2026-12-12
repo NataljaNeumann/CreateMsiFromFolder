@@ -448,7 +448,7 @@ jobs:
               $list = git log $range --pretty=format:'%s' --no-merges
             }
             if (-not $list) { return @() }
-            $lines = $list -split "`n" | Where-Object { $_ -notmatch 'Set version to' }
+            $lines = $list -split "`n" | Where-Object { $_ -inotmatch 'Set version to' -and $_ -cnotmatch '^\.' }
             return ,$lines
           }
 
