@@ -288,9 +288,10 @@ jobs:
         run: |
           $setup = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Setup"
           $msi = Join-Path $setup "bin/x86/Release/${{ env.APP_NAME }}.Setup.msi"
-          $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Bundle"
-          $bundleProject = Join-Path $bundleDirectory "${{ env.APP_NAME }}.Bundle.wixproj"
-          $bundle = Join-Path $bundleDirectory "bin/x86/Release/${{ env.APP_NAME }}.Setup.exe"
+          $bundleName = "${{ env.APP_NAME }}.MsiBundleUncompressed"
+          $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE $bundleName
+          $bundleProject = Join-Path $bundleDirectory "$bundleName.vcxproj"
+          $bundle = Join-Path $bundleDirectory "bin/Win32/Release/$bundleName.exe"
           $signed = $env:IS_MAIN_PUSH -eq 'true' -and $env:HAS_SIGNING_SECRETS -eq 'true'
           $env:SETUP_SIGNING_CERTIFICATE = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}/MyCert.pfx"
           try {
@@ -298,8 +299,14 @@ jobs:
               & signtool.exe sign /f $env:SETUP_SIGNING_CERTIFICATE /p $env:SETUP_SIGNING_PASSWORD /tr http://timestamp.digicert.com /td sha256 /fd sha256 $msi
               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
             }
-            & msbuild $bundleProject /restore /p:Configuration=Release /p:Platform=x86 /p:BuildProjectReferences=false "/p:SignOutput=$signed"
+            # Embed the final MSI after signing it. Sign the completed native launcher separately.
+            & msbuild $bundleProject /p:Configuration=Release /p:Platform=Win32 /p:BuildProjectReferences=false "/p:LocalizedMsi=$msi"
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+            if ($signed) {
+              & signtool.exe sign /f $env:SETUP_SIGNING_CERTIFICATE /p $env:SETUP_SIGNING_PASSWORD /tr http://timestamp.digicert.com /td sha256 /fd sha256 $bundle
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            }
 
             $release = Join-Path $setup 'bin/x86/Release'
             $version = '${{ steps.increment.outputs.version }}'
