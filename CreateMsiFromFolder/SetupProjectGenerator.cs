@@ -101,7 +101,7 @@ namespace CreateMsiFromFolder
 
                 if (!File.Exists(oLicense.Value))
                 {
-                    throw new FileNotFoundException("Localized license file not found.", oLicense.Value);
+                    throw new FileNotFoundException("Localized license file not found: " + oLicense.Value);
                 }
             }
 

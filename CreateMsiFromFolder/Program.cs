@@ -191,7 +191,7 @@ namespace CreateMsiFromFolder
                             return;
                         }
                         string strLicenseCulture = astrArgs[++i];
-                        oLocalizedLicenses[strLicenseCulture] = Path.GetFullPath(astrArgs[++i]);
+                        oLocalizedLicenses[strLicenseCulture] = Path.Combine(strReleaseDir, astrArgs[++i]);
                         break;
                     case "--productname":
                         if (i + 1 < astrArgs.Length)
