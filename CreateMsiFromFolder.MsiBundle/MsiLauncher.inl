@@ -18,7 +18,7 @@
  * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
  * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
  * SOFTWARE.
- * 
+ *
  * @file MsiLauncher.inl
  * @brief Starts the embedded MSI with the language selected in the shared picker.
  *
@@ -28,7 +28,7 @@
  * Windows Installer synchronously with its full internal UI. Windows Installer owns the
  * product registration and its system cache. The launcher's directory is temporary.
  */
- 
+
 #include <compressapi.h>
 #include <msi.h>
 #include <msiquery.h>
@@ -156,7 +156,7 @@ namespace
             {
                 // Receive the decoder handle from Windows and transfer it to upDecompressor for cleanup.
                 DECOMPRESSOR_HANDLE hDecompressor = nullptr;
- 
+
                 if (!CreateDecompressor(COMPRESS_ALGORITHM_LZMS, nullptr, &hDecompressor))
                 {
                     throw std::runtime_error("Could not initialize MSI decompression.");
@@ -189,11 +189,11 @@ namespace
             // Finish decoding before creating the file and close the handle before checking the write.
             // hFile is an exclusive write handle for the newly created MSI.
             const HANDLE hFile = CreateFileW(
-                m_pathMsi.c_str(), 
-                GENERIC_WRITE, 
-                0, nullptr, 
+                m_pathMsi.c_str(),
+                GENERIC_WRITE,
+                0, nullptr,
                 CREATE_NEW,
-                FILE_ATTRIBUTE_NORMAL, 
+                FILE_ATTRIBUTE_NORMAL,
                 nullptr);
 
             if (hFile == INVALID_HANDLE_VALUE)
@@ -202,7 +202,7 @@ namespace
             }
 
             // Number of bytes accepted by WriteFile.
-            DWORD cbWritten = 0; 
+            DWORD cbWritten = 0;
 
             // Check both the Win32 success flag and byte count before treating the MSI as complete.
             const BOOL bWritten = WriteFile(hFile, pvData, cbData, &cbWritten, nullptr);
@@ -226,7 +226,7 @@ namespace
     /// @throws std::runtime_error If the database, query, or record enumeration fails.
     std::vector<Language> ReadMsiLanguages(
         const std::filesystem::path& pathMsi
-        )
+    )
     {
         // Declare the database before its view so scope exit closes the view first.
         MsiHandle database; ///< Read-only MSI session for querying embedded storages.
@@ -240,11 +240,11 @@ namespace
         }
 
         // English is the base package. The other entries represent actual embedded transforms.
-        std::vector<Language> rgLanguages{{L"1033", L"en-US", {}}};
+        std::vector<Language> rgLanguages{ { L"1033", L"en-US",{} } };
         for (;;)
         {
             // Owns the current storage row through the end of this iteration
-            MsiHandle record; 
+            MsiHandle record;
 
             // uStatus distinguishes the end of the result set from a failed read.
             const UINT uStatus = MsiViewFetch(view.hValue, &record.hValue);
@@ -283,9 +283,9 @@ namespace
 
                 if (lId > 0xffff ||
                     !LCIDToLocaleName(
-                        static_cast<LCID>(lId), 
-                        wszCulture, 
-                        ARRAYSIZE(wszCulture), 
+                        static_cast<LCID>(lId),
+                        wszCulture,
+                        ARRAYSIZE(wszCulture),
                         LOCALE_ALLOW_NEUTRAL_NAMES))
                 {
                     continue;
@@ -295,7 +295,7 @@ namespace
             {
                 // Culture-tag storage names must be safe to pass as a single MSI property value.
                 if (strSelector.find_first_not_of(L"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-") !=
-                        std::wstring::npos ||
+                    std::wstring::npos ||
                     !IsValidLocaleName(strSelector.c_str()))
                 {
                     continue;
@@ -304,7 +304,7 @@ namespace
                 wcscpy_s(wszCulture, strSelector.c_str());
             }
 
-            rgLanguages.push_back({std::move(strSelector), wszCulture, {}});
+            rgLanguages.push_back({ std::move(strSelector), wszCulture,{} });
         }
 
         // Fall back to the locale tag when Windows cannot supply a native display name.
@@ -312,23 +312,23 @@ namespace
         {
             wchar_t wszName[256]{}; ///< Localized display name returned by Windows.
             rLanguage.strDisplayName = GetLocaleInfoEx(
-                    rLanguage.strCulture.c_str(), 
-                    LOCALE_SNATIVEDISPLAYNAME,
-                    wszName, 
-                    ARRAYSIZE(wszName)) 
+                rLanguage.strCulture.c_str(),
+                LOCALE_SNATIVEDISPLAYNAME,
+                wszName,
+                ARRAYSIZE(wszName))
                 ? wszName : rLanguage.strCulture;
         }
 
         // Compare native labels using the user's Windows sort order. Preserve enumeration order for equal labels.
         std::stable_sort(rgLanguages.begin(), rgLanguages.end(), [](const Language& rLeft, const Language& rRight)
-        {
-            return CSTR_LESS_THAN == CompareStringEx(
-                LOCALE_NAME_USER_DEFAULT, 
-                NORM_IGNORECASE, 
-                rLeft.strDisplayName.c_str(), -1,
-                rRight.strDisplayName.c_str(), -1, 
-                nullptr, nullptr, 0);
-        });
+            {
+                return CSTR_LESS_THAN == CompareStringEx(
+                    LOCALE_NAME_USER_DEFAULT,
+                    NORM_IGNORECASE,
+                    rLeft.strDisplayName.c_str(), -1,
+                    rRight.strDisplayName.c_str(), -1,
+                    nullptr, nullptr, 0);
+            });
 
         return rgLanguages;
     }
@@ -342,11 +342,11 @@ namespace
 /// @return Windows Installer's result, ERROR_INSTALL_USEREXIT if the picker is cancelled,
 /// or ERROR_INSTALL_FAILURE if the launcher cannot prepare or display the installer.
 int WINAPI wWinMain(
-    HINSTANCE hInstance, 
+    HINSTANCE hInstance,
     [[maybe_unused]] HINSTANCE hPreviousInstance,
-    [[maybe_unused]] PWSTR pwszCommandLine, 
+    [[maybe_unused]] PWSTR pwszCommandLine,
     [[maybe_unused]] int nShowCommand
-    )
+)
 {
     module = hInstance;
 
@@ -360,12 +360,12 @@ int WINAPI wWinMain(
         const auto rgLanguages = ReadMsiLanguages(temporaryMsi.Path());
 
         // pickerState carries the catalog, initial selection, and any font created by the dialog.
-        Picker pickerState{rgLanguages, PreferredLanguage(rgLanguages)};
+        Picker pickerState{ rgLanguages, PreferredLanguage(rgLanguages) };
 
         // nChoice is the modal dialog result. A negative value signals failure.
         const INT_PTR nChoice = DialogBoxParamW(
-            module, 
-            MAKEINTRESOURCEW(LanguageDialog), 
+            module,
+            MAKEINTRESOURCEW(LanguageDialog),
             nullptr, PickLanguage,
             reinterpret_cast<LPARAM>(&pickerState));
 

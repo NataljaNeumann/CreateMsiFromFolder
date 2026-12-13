@@ -1,5 +1,5 @@
 <Wix xmlns="http://wixtoolset.org/schemas/v4/wxs" xmlns:ui="http://wixtoolset.org/schemas/v4/wxs/ui">
-  <Package Name="CreateMsiFromFolder" Language="!(loc.ProductLanguage)" Codepage="!(loc.ProductCodepage)" Version="1.1.4.0" Manufacturer="NataljaNeumann@gmx.de" UpgradeCode="B0C7BFBE-4F66-4C6D-B6A4-3A77A7A8F5A2" Scope="perMachine">
+  <Package Name="CreateMsiFromFolder" Language="!(loc.ProductLanguage)" Codepage="!(loc.ProductCodepage)" Version="1.2.0.0" Manufacturer="NataljaNeumann@gmx.de" UpgradeCode="B0C7BFBE-4F66-4C6D-B6A4-3A77A7A8F5A2" Scope="perMachine">
     <MajorUpgrade IgnoreLanguage="yes" DowngradeErrorMessage="!(loc.DowngradeError)" />
     <MediaTemplate EmbedCab="yes" />
     <Directory Id="TARGETDIR" Name="SourceDir">
@@ -40,6 +40,10 @@
     </Feature>
   </Package>
 </Wix>
+
+
+
+
 
 
 

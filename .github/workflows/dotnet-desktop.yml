@@ -289,9 +289,10 @@ jobs:
         run: |
           $setup = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Setup"
           $msi = Join-Path $setup "bin/x86/Release/${{ env.APP_NAME }}.Setup.msi"
-          $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}.Bundle"
-          $bundleProject = Join-Path $bundleDirectory "${{ env.APP_NAME }}.Bundle.wixproj"
-          $bundle = Join-Path $bundleDirectory "bin/x86/Release/${{ env.APP_NAME }}.Setup.exe"
+          $bundleName = "${{ env.APP_NAME }}.MsiBundleUncompressed"
+          $bundleDirectory = Join-Path $env:GITHUB_WORKSPACE $bundleName
+          $bundleProject = Join-Path $bundleDirectory "$bundleName.vcxproj"
+          $bundle = Join-Path $bundleDirectory "bin/Win32/Release/$bundleName.exe"
           $signed = $env:IS_MAIN_PUSH -ceq 'true' -and $env:HAS_SIGNING_SECRETS -ceq 'true'
           $env:SETUP_SIGNING_CERTIFICATE = Join-Path $env:GITHUB_WORKSPACE "${{ env.APP_NAME }}/MyCert.pfx"
           try {
@@ -299,8 +300,14 @@ jobs:
               & signtool.exe sign /f $env:SETUP_SIGNING_CERTIFICATE /p $env:SETUP_SIGNING_PASSWORD /tr http://timestamp.digicert.com /td sha256 /fd sha256 $msi
               if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
             }
-            & msbuild $bundleProject /restore /p:Configuration=Release /p:Platform=x86 /p:BuildProjectReferences=false "/p:SignOutput=$signed"
+            # Embed the final MSI after signing it. Sign the completed native launcher separately.
+            & msbuild $bundleProject /p:Configuration=Release /p:Platform=Win32 /p:BuildProjectReferences=false "/p:LocalizedMsi=$msi"
             if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+            if ($signed) {
+              & signtool.exe sign /f $env:SETUP_SIGNING_CERTIFICATE /p $env:SETUP_SIGNING_PASSWORD /tr http://timestamp.digicert.com /td sha256 /fd sha256 $bundle
+              if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+            }
 
             $release = Join-Path $setup 'bin/x86/Release'
             $version = '${{ steps.increment.outputs.version }}'
@@ -310,7 +317,10 @@ jobs:
             Copy-Item -LiteralPath $bundle -Destination (Join-Path $release "${{ env.APP_NAME }}_Setup_v$version.exe") -Force
             # Stamp the adjacent MSI filename into the CMD and append the PS1 in full.
             [string]$strSourcePath = Join-Path $release 'InstallMsiLocalized.ps1'
-            [string]$strOutputPath = Join-Path $release 'InstallMsiLocalized.cmd'
+            [string]$strLauncherName = "InstallMsiLocalized_v$version"
+            [string]$strVersionedPs1 = Join-Path $release "$strLauncherName.ps1"
+            [string]$strOutputPath = Join-Path $release "$strLauncherName.cmd"
+            Copy-Item -LiteralPath $strSourcePath -Destination $strVersionedPs1 -Force
             [string]$strPowerShell = [IO.File]::ReadAllText($strSourcePath)
             # Pass paths via environment variables. CMD stops before the marker, and PowerShell
             # executes the text below it with the absolute path to the adjacent MSI.
@@ -418,8 +428,8 @@ jobs:
           path: |
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_v${{ steps.increment.outputs.version }}.msi
             ${{ env.APP_NAME }}.Setup/bin/x86/Release/${{ env.APP_NAME }}_Setup_v${{ steps.increment.outputs.version }}.exe
-            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.ps1
-            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized.cmd
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized_v${{ steps.increment.outputs.version }}.ps1
+            ${{ env.APP_NAME }}.Setup/bin/x86/Release/InstallMsiLocalized_v${{ steps.increment.outputs.version }}.cmd
 
       - name: Generate release notes (commits since last tag and same major.minor)
         if: env.IS_MAIN_PUSH == 'true'
@@ -650,8 +660,8 @@ jobs:
 
           $files = Get-ChildItem -Path $pattern -File -ErrorAction SilentlyContinue
           $bundlePath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/${app}_Setup_v$version.exe"
-          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.ps1"
-          $commandLauncherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized.cmd"
+          $launcherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized_v$version.ps1"
+          $commandLauncherPath = Join-Path -Path "${app}.Setup" -ChildPath "bin/x86/Release/InstallMsiLocalized_v$version.cmd"
           $files2 = Get-ChildItem -LiteralPath $pattern2, $bundlePath, $launcherPath, $commandLauncherPath -File -ErrorAction SilentlyContinue
 
           if ((-not $files -or $files.Count -eq 0) -and

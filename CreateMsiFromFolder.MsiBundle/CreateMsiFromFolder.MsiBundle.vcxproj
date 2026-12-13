@@ -42,7 +42,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.cpp" />
-    <ClInclude Include="$(MSBuildThisFileDirectory)MsiLauncher.inl" />
+    <ClInclude Include="MsiLauncher.inl" />
     <ResourceCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.rc" />
     <ResourceCompile Include="$(MsiResourceFile)" />
     <None Include="$(MSBuildThisFileDirectory)CompressMsiPayload.ps1" Condition="'$(CompressEmbeddedMsi)' == 'true'" />

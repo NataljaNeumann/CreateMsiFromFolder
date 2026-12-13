@@ -29,7 +29,7 @@
       <WarningLevel>Level4</WarningLevel>
       <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
       <PreprocessorDefinitions>CMF_STANDALONE_MSI;%(PreprocessorDefinitions)</PreprocessorDefinitions>
-      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.MsiBundle;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(MSBuildThisFileDirectory);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -38,7 +38,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <ClCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.cpp" />
-    <ClInclude Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.MsiBundle\MsiLauncher.inl" />
+    <ClInclude Include="MsiLauncher.inl" />
     <ResourceCompile Include="$(MSBuildThisFileDirectory)..\CreateMsiFromFolder.BundleLanguageUi\BundleLanguageUi.rc" />
     <ResourceCompile Include="$(MsiResourceFile)" />
   </ItemGroup>

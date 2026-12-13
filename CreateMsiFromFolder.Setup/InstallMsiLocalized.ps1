@@ -2,15 +2,36 @@
 .SYNOPSIS
 Starts Windows Installer in the best available language for the current Windows UI culture.
 
+Skript for starting localized MSI in best matching language
+Copyright(c) 2026 NataljaNeumann@gmx.de
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files(the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and /or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions :
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
 .DESCRIPTION
 Reads the embedded transforms from the selected MSI. At each level of the Windows locale
 hierarchy, it checks for an exact match, an explicit alternative, and a sole regional variant.
 English uses the base MSI without a transform.
 
 .PARAMETER strPath
-Optional MSI path, also accepted as -Path or as the first positional argument. If omitted,
-the launcher looks beside itself for the standard MSI or a single versioned MSI, then checks
-the local Release build. Multiple versioned candidates require an explicit path.
+Optional MSI path, also accepted as -Path or as the first positional argument. A versioned
+launcher looks for the MSI of the same version beside itself. The unversioned launcher
+looks for the standard MSI or a single versioned MSI, then checks the local Release build.
 
 .EXAMPLE
 .\InstallMsiLocalized.ps1
@@ -185,6 +206,16 @@ function Get-MsiLanguageSelector {
 
 try 
 {
+    [string]$strVersionedMsiPattern = 'CreateMsiFromFolder_v*.msi'
+    [string]$strLauncherName = [IO.Path]::GetFileNameWithoutExtension($PSCommandPath)
+
+    # A release launcher selects its matching MSI even when other versions share the directory.
+    if (!$strPath -and $strLauncherName -cmatch '^InstallMsiLocalized_v([0-9A-Za-z.+-]+)$')
+    {
+        [string]$strVersionedMsiName = $strVersionedMsiPattern.Replace('*', $Matches[1])
+        $strPath = Join-Path $PSScriptRoot $strVersionedMsiName
+    }
+
     if (!$strPath) 
     {
         # Prefer the standard filename over any versioned packages in the same directory.
@@ -199,7 +230,7 @@ try
             [System.IO.FileInfo[]]$aoVersionedMsi = @(
                 Get-ChildItem `
                     -LiteralPath $PSScriptRoot `
-                    -Filter 'CreateMsiFromFolder_v*.msi' `
+                    -Filter $strVersionedMsiPattern `
                     -File
             )
 
