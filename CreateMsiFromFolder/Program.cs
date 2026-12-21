@@ -780,7 +780,7 @@ namespace CreateMsiFromFolder
                                 new XElement(oComponentElement2.Name.Namespace + "Shortcut",
                                     new XAttribute("Id", strId + "_pfx"),
                                     new XAttribute("Directory", "WindowsMenuFolder"),
-                                    new XAttribute("Name", SplitCamelCase(strFile.Substring(strFile.LastIndexOf('\\') + 1).Replace(".exe", ""))),
+                                    new XAttribute("Name", "!(loc.ShortcutName)"),
                                     new XAttribute("Target", "[INSTALLFOLDER]" + strFile),
                                     new XAttribute("WorkingDirectory", "INSTALLFOLDER")
                                 ));
@@ -788,7 +788,7 @@ namespace CreateMsiFromFolder
                                 new XElement(oComponentElement2.Name.Namespace + "Shortcut",
                                     new XAttribute("Id", strId + "_2_pfx"),
                                     new XAttribute("Directory", "DesktopFolder"),
-                                    new XAttribute("Name", SplitCamelCase(strFile.Substring(strFile.LastIndexOf('\\') + 1).Replace(".exe", ""))),
+                                    new XAttribute("Name", "!(loc.ShortcutName)"),
                                     new XAttribute("Target", "[INSTALLFOLDER]" + strFile),
                                     new XAttribute("WorkingDirectory", "INSTALLFOLDER")
                                 ));
